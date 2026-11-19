@@ -43,7 +43,7 @@ Other bids:
             3H = min 5--5
             3S = max 5--5
         3C = 5--5+ minors, NF
-    2N = natural invitational ~(11)--12(13), no 4 card major, usually very flat 4--4--3--2/4--3--3--3, normally no 5 card minor. Can bid 2!d to rightside NT with one major stop. With zero major stops probably look to bid 2!c with a 4 card !c suit or 2!d.
+    2N = natural invitational, 12 hcp (11 bids 1N, 13+ bids 3N), no 4 card major, usually very flat 4--4--3--2/4--3--3--3, normally no 5 card minor. Can bid 2!d to rightside NT with one major stop. With zero major stops probably look to bid 2!c with a 4 card !c suit or 2!d.
         3CD = natural, NF
         3HS = shortage, maximum 5--4+ both minors
         4C = minor two-suiter, GF, *unlikely* as 6--5 hands can open 2!c/2!d
@@ -59,7 +59,7 @@ Other bids:
         4D = big !d fit invite, denies a singleton, NF
         4HS = 6!d--5M+
     3HS = preempt
-    3N = natural, good 12--17, no 4 card major, stops
+    3N = natural, 13--17, no 4 card major, stops
         4CD = natural, forcing, slam try
             4N = to play
         4HS = 6!d--5M
@@ -443,6 +443,7 @@ so 15 hcp) may have to open 1C to show their strength, potentially without a sto
 Natural, up to 11 hcp, no 4 card major
 
 - fairly catchall if not suitable for other bids
+- flat 11 counts bid 1N, not 2N: opposite 11--15 the 2N level is often too high and game is rare (simulated about +14 IMPs per 100 1!d openings, with or without major stops); 2N is then 12, 3N 13+
 
 2CD = natural, 5 cards, unknown other minor length, often maximum 5--4--2--2 (often pass part score hands)
     2D = natural, weak, dislikes !cs (beware 3 suiters with both majors though)
@@ -465,6 +466,7 @@ Natural, up to 11 hcp, no 4 card major
 Invitational plus.
 
 - 2C then immediate 3C is the only invite
+- game forcing from 12 hcp, with or without a singleton; below that a 5 card minor bids 1N (up to 11), and a 6 card minor invites via 2!c then 3!c. The 1!d--2N invite is for the flat hands, not an unbalanced 12 with a 5 card minor. A singleton does not count as a point: forcing with 11 costs about 2 IMPs a board with 5 cards and 0.8 with 6, and shading the threshold for a shortage never wins, as most of these auctions end in 3N (simulated)
 - 6!c--4M/5M GF with major bids 2C first
 - 5!c--4M GF with major bids 1HS first
 - rare non-GF and 6!c–5!h/!s probably bid 1!h!s
@@ -579,6 +581,7 @@ Invitational plus.
 Invitational plus.
 
 - 2D then immediate 3C/3D is only invite
+- game forcing from 12 hcp; below that a 5 card minor bids 1N (up to 11), and a 6 card minor invites via 2!d then 3!d (see [1D--2C](#1D--2C))
 - 6!d--4M GF with major bids 2D first
 - 5!d--4M GF with major bids 1HS first
 - rare non-GF and 6!d–5!h/!s probably bid 1!h!s
@@ -1095,6 +1098,16 @@ By responder example:
 
 - rule 19, but can downgrade some 10 hcp hands
 - a minimum 5!h and 6!c/!d may show a 5--5 hand bidding !h first
+- playing tricks (PT) for a long suit hand: count the long suit opposite a small singleton with a normal break of the
+  missing cards (the most likely split: 4--2 with six missing, 3--2 with five), plus side suit honour tricks (A 1, AK 2,
+  AQ 1.5, KQ 1, Kx 0.5). Partner will often have more than a singleton, so the count is cautious on purpose. Examples
+  of the suit opposite a singleton: AKQJxx 6, AKJ10xx 5.3, AKQxxx 5, KQJ10xx 5, AKxxxx 4, AK10xxxx 6, Q109xxxx 4.4
+- one-suited means no 5 card side suit and any 4 card side suit is bad (Q10xx or worse; Kxxx/Axxx/QJxx are worth
+  showing as a 6--4)
+- upgrade to a strong [1!c](#1C Weak Strong) with a one-suiter of 7+ cards and 7.5+ PT (8+ PT with 6 cards, which needs
+  16+ hcp anyway)
+- otherwise a one-suiter with 6.5+ PT whose suit loses at most one trick opposite a singleton opens 1!h and jumps to 3!h
+  over 1!s or 1N
 
 1H = 10+--15, 5 card Major
   (any) = [interference](#1H interference)
@@ -1105,8 +1118,8 @@ By responder example:
   2H = [single raise, constructive ~7--10 total points (passed hand weaker)](#1H--2H)
   2S = [6+!ss, ~6--9 hcp, semi-weak, no !h fit](#1H--2S)
   2N = [4+ card major raise, limit plus or GF (combined with mini-splinters)](#1H--2N)
-  3C = [6+ !cs, invitational ~10--12, no major](#1H--3C)
-  3D = [6+ !ds, invitational ~10--12, no major](#1H--3D)
+  3C = [6+ !cs, invitational ~10--12 (9 with 7 cards), no major](#1H--3C)
+  3D = [6+ !ds, invitational ~10--12 (9 with 7 cards), no major](#1H--3D)
   3H = [mixed raise, 4+ cards](#1H--3H)
   3S = [singleton splinter, ~13--15 hcp](#1H--3S)
   3N = [void-splinter !s, ~13--15 hcp, Passed hand - !s Fit Jump](#1H--3N/4C/4D)
@@ -1123,18 +1136,30 @@ By responder example:
 - maybe weak minor canapé
 - in-between hands uncertain of level likely to show 3 card !h support immediately
 - 5+ cards when GF, balanced hands should use nebulous 2C, with or without 3 card !h support
+- opener's 6--4 only counts as a 6--4 with a good 4 card side suit, Kxxx/Axxx/QJxx or better; with Q10xx or
+  worse rebid as a one-suiter, the values are probably in the short suits
+- the 6--4 2N rebid (after 1!h--1!s, 1!h--1N, 1!s--1N) is judged on playing tricks, not hcp or losers: 7+ PT, or
+  6.5+ PT with 14--15 hcp. Count both long suits opposite a small singleton on a normal break plus honour tricks in
+  the short suits (e.g. AKQJxx Kxxx x xx is 7+ PT at 13 hcp: 2N; a 14--15 6--4 with soft long suits and its values
+  in the short suits rebids the major). Simulated: about +1 to +2 IMPs per 100 boards of the auction over the 14--15 hcp rule; a loser count
+  alone is much worse, nearly every 6--4 has 6 losers
 
 
 1N = [11--13(14) NT interest, i.e. !s singleton / 5--3--3--2 / semi-balanced with 4 card minor, values spread out](#1H--1S--1N)
 2C = [Gazilli variant, minimum 6!hs or various good !h / !s hands or medium plus 5--5](#1H--1S--2C)
+2C = [Bart variant, natural 4+ !cs, 11--15, any strength (2!d reply is Bart)](#1H--1S--2C Bart)
+2C = [Lisa variant, natural 4+ !cs, 11--15, any strength (2!d reply is a weak puppet, simulated best)](#1H--1S--2C Lisa)
 2D = [natural, 11--15, without extra shape](#1H--1S--2D)
 2H = [!cs and !hs, 11--15, without extra shape](#1H--1S--2H)
+2H = [Bart/Lisa variant, natural 6+ !hs, 11--15, not suitable for 2N or 3!h](#1H--1S--2H Bart)
 2S = [natural, minimum ~11--13, 3 or 4 cards - will often raise with 3 card support + singleton](#1H--1S--2S)
-2N = [6(7)–4 with a minor, maximum, 6 losers](#1H--1S--2N)
+2S = [Bart/Lisa variant, natural 11--15, 3 or 4 cards, includes the 14--15 3 card raise with 6 losers](#1H--1S--2S)
+2N = [6(7)–4 with a good minor (Kxxx/Axxx/QJxx+), 7+ PT (6.5+ PT with 14--15 hcp)](#1H--1S--2N)
 3C = [6--5+ (rebid 3!c over 2!h preference with 5--5), maximum](#1H--1S--3C)
 3D = [6--5+ (rebid 3!d over 2!h preference with 5--5), maximum](#1H--1S--3D)
-3H = [natural invite long offensive suit, singleton support usually ok](#1H--1S--3H)
-3S = [invitational 4--5--2--2 maximum, 6 losers, 14--15 hcp](#1H--1S--3S)
+3H = [natural invite long offensive suit, 6.5--7.5 PT, singleton support usually ok](#1H--1S--3H)
+3S = [invitational 4 card raise, support points 17+ (15 hcp, or 14 with a singleton)](#1H--1S--3S)
+3S = [Bart/Lisa variant, invitational 4 card raise, support points 17+, including the minor mini-splinter](#1H--1S--3S)
 3N = [singleton splinter with !s support, extra shape, maximum, 6--4+](#1H--1S--3N/4*)
 4CD = [void-splinter with !s support](#1H--1S--3N/4*)
 4H = [to play, ~8.5 PT, too strong to open 4H (e.g. 8 cards and 10 hcp)](#1H--1S--3N/4*)
@@ -1196,7 +1221,7 @@ Gazilli variant includes:
         2H = minimum 6!hs
             2S = natural, invitational, maybe 5!ss
             2N = NF, natural invitational
-            3CD = sign off
+            3CD = GF, natural (1M--3m with invite values good suit)
             3H = invite
             3S = GF natural
         2S = max, 3 card !s support
@@ -1228,11 +1253,74 @@ Gazilli variant includes:
     4H = to play, was testing !s
     4S = to play, was testing !s, too strong for 4!s response
 
+*** 1H--1S--2C Bart
+
+Bart variant includes (compare the Gazilli 2!c above, and [Lisa](#1H--1S--2C Lisa) below, which simulated better
+here):
+
+- natural 5!hs + 4+ !cs, 11--15, minimum or maximum 5--4 and 5--5
+- 6--4 with a good 4 card !c suit (Kxxx/Axxx/QJxx+) when short of 2N's playing tricks
+- not 6!hs one-suiters (rebid 2!h) and not 3 card !s raises (raise 2!s)
+
+2C = Bart variant, natural, 11--15
+    P = rare, weak with long !cs and no !h preference
+    2D = Bart, artificial, invitational or better (no 3 card !h support, so ~10+), opener shows the hand naturally
+        2H = minimum, no 3 card !s support (5--4, or 6--4 with 6!hs)
+            2S = NF, invitational, 5+ !ss
+            2N = NF, natural invitational
+            3C = NF, invitational !c raise
+            3D = GF, fourth suit
+            3H = NF, invitational, Hx
+        2S = 3 card !s support, not good enough for the direct 2!s raise (minimum, flat)
+            3S = invite
+        2N = maximum 5--4, !d stop
+        3C = 5--5, minimum
+        3D = 5--5 maximum, !d values, short !s
+        3H = maximum, 6!hs + 4 good !cs (6 losers)
+    2H = NF, weak preference, Hx
+    2S = NF, weak, 6+ !ss
+    2N = NF, natural invitational, !d stop (alternative to Bart 2!d)
+    3C = NF, weak raise, 5+ !cs
+    3D = GF, natural / fourth suit
+    3S = natural, forcing, 6+ !ss, good hand
+    3N = to play
+    4H = to play, Hx, good !ss
+    4S = to play
+
+*** 1H--1S--2C Lisa
+
+Lisa (Whipple and Radcliffe, The Bridge World 2007) turns Bart inside out: the weak hands use the artificial 2!d,
+and the invitational hands bid directly so that opener, who knows their own hand, decides. Opener's 2!c is the
+same as Bart's. This is the Fourth Suit Lisa version, which also replaces fourth suit forcing.
+
+Simulated against Bart after 1!h--1!s--2!c it gains ~3--5 IMPs per 100 (Lisa with invitations from 10), nearly all
+on the 10 counts: the strong 2!h preference lets an invitational hand with two hearts invite at the two level,
+where Bart has only a weak 2!h or the relay. The game forcing hands were not simulated. After 1M--1N--2C, Lisa
+simulated worse than Bart, so play Bart there.
+
+2C = Lisa variant, natural 4+ !cs, 11--15
+    P = weak, long !cs and no !h preference
+    2D = artificial puppet to 2!h: weak hands (~5--9), or an invitation with 4+ !cs
+        2H = forced
+            P = weak preference
+            2S = NF, weak, 6+ !ss
+            2N = NF, invitational, 4+ !cs
+            3C = NF, moderate values, 4+ !cs
+            3D = NF, natural, invitational
+            3H = NF, invitational, 3 card !h raise
+            3S = NF, invitational, 5+ !ss
+    2H = exactly two !hs, strong preference, invitational ~10--12 (opener passes, bids 2N or 3!c, invites with 3!h or bids game)
+    2S = artificial game force, any game forcing hand (replaces fourth suit forcing, does not show !ss)
+    2N = NF, invitational, fewer than 4 !cs
+    3CDHS = natural, game force (3!s a good !s suit)
+    3N = to play
+    4HS = to play
+
 *** 1H--1S--2D
 
 - 11--15 hcp
 - minimum if 5--5
-- unlikely max with 3 card !s support (use Gazilli instead)
+- unlikely max with 3 card !s support (use Gazilli instead; Bart raises 2!s)
 
 2D = natural, NF
     2H = natural, NF, preference, hoped for !s raise
@@ -1276,9 +1364,34 @@ Gazilli variant includes:
     4HS = to play
     4N = RKB for !h
 
+*** 1H--1S--2H Bart
+
+Bart variant (compare the Gazilli 2!h above, which shows !cs):
+
+- natural 6+ !hs, 11--15, the minimum and the extra-values one-suiters alike (no Gazilli 2!c to split them)
+- includes the 6--4 with a bad side suit (Q10xx or worse) and the 6--4 short of 2N's playing tricks (7+ PT, or 6.5+ PT with 14--15 hcp, bids 2N)
+- not the 6.5+ PT one-suiters, which jump to [3!h](#1H--1S--3H)
+
+2H = Bart variant, natural 6+ !hs, 11--15
+    P = weak, to play
+    2S = NF, weak, 6+ !ss
+    2N = natural invitational, asks opener to describe
+        3C = minimum, !c values
+        3D = minimum, !d values
+        3H = minimum, sign off
+        3N = maximum, values outside !hs
+        4H = maximum, 6 losers
+    3CD = natural, forcing (1M--3m with invite values good suit)
+    3H = NF, invitational, Hx
+    3S = natural, forcing, 6+ !ss
+    3N = to play
+    4CD = splinter, !h support, slam try
+    4H = to play
+
 *** 1H--1S--2S
 
 2S = natural, minimum ~11--13, 3 or 4 cards - will often raise with 3 card support + singleton
+2S = Bart variant, natural 11--15, 3 or 4 cards, includes the 14--15 3 card raise with 6 losers (Gazilli's 2!c-2!d-2!s)
     2N = natural, invitational
         3C = !c fragment
         3D = !d fragment
@@ -1303,9 +1416,10 @@ Gazilli variant includes:
 
 *** 1H--1S--2N
 
-Maximum, 6 loser, 6(7)--4 with a minor. The reasonable alternative is a good max 6/7--3 (3 card !s support).
+6(7)--4 with a good minor and 7+ PT, or 6.5+ PT with 14--15 hcp (see [1H--1S](#1H--1S)). The alternative of 2N as a
+good max 6/7--3 (3 card !s support) simulated worse: the 6--4s lose more rebidding 2!h than the 6--3s gain.
 
-2N = 14--15, 6 loser, 6+ !hs with 4 card minor suit
+2N = 7+ PT (6.5+ PT with 14--15 hcp), 6+ !hs with good 4 card minor suit
     3C = ask
         3DH = !d/!c
             3H = to play, preferred !cs
@@ -1350,6 +1464,11 @@ Maximum, 6 loser, 6(7)--4 with a minor. The reasonable alternative is a good max
 
 *** 1H--1S--3H
 
+- one-suited, 6.5+ playing tricks counted opposite a singleton, and the !h suit loses at most one trick opposite a
+  singleton (e.g. AKQxxx, AKJ10xx, AQJ10xx, KQJ10xx; not AKxxxx, KQJ9xx or Q109xxxx)
+- usually near a maximum, but the tricks decide rather than the hcp
+- more (7+ cards and 7.5+ tricks) upgrades to a strong 1!c opening instead, see [1H Opening](#1H Opening)
+
 3H = natural invite long offensive suit, singleton support usually ok
     3S = forcing, 6+ !ss, could even have 5/6 card minor
         3N = natural
@@ -1360,12 +1479,23 @@ Maximum, 6 loser, 6(7)--4 with a minor. The reasonable alternative is a good max
 
 *** 1H--1S--3S
 
-- specifically 4--5--2--2 maximum 14--15 hcp, 6 losers
+- support points 17+: hcp, plus 3 for a singleton and 1 for each doubleton. So 15 hcp with any shape, or 14 hcp
+  with a singleton; 14 hcp 4--5--2--2 raises 2!s (it does better there, ~0.6--0.8 IMPs a board)
+- simulated (1!h--1!s, opener 4--5 in the majors, responder 5--12): 17+ support points beats 14--15 hcp with 6 losers
+  by ~2--2.5 IMPs per 100; counting losers adds nothing, inviting from 13 or on 6 losers alone loses 5--18, and a
+  direct 4!s with 5 losers is worse than inviting
 - 2C Gazilli includes mini-splinter max raises (otherwise we'd include shortage raises with a shortage ask)
+- Bart variant: no Gazilli 2!c, so 3!s also includes the 4 card mini-splinter raise, with a shortage ask
 
-3S = natural, invitational 4--5--2--2 maximum
+3S = natural, invitational 4--5--2--2 maximum, 15 hcp (a 14 hcp 4--5--2--2 raises 2!s; Gazilli sends the singleton raises through 2!c)
     3N = serious
     4H = last train
+3S = Bart/Lisa variant, invitational 4 card raise, support points 17+ (15 hcp, or 14 with a singleton: the minor mini-splinter)
+    3N = shortage ask
+        4C = short !c
+        4D = short !d
+        4H = no shortage, 4--5--2--2
+    4S = to play
 
 *** 1H--1S--3N/4*
 
@@ -1420,9 +1550,32 @@ Responding:
 
 - The 2!c Gazilli variant response makes it impossible to play 2!c
 - Gazilli also makes a 2!d sign off over 2!c impossible, though a 3!c/!d signoff is available
-- minimum 5!h + 4!c hands should usually pass, given the lack of space after the artificial 2H rebid
+- minimum 5!h + 4!c hands, flat ones included, rebid the artificial 2H rather than pass 1N, despite the lack
+  of space (simulated: passing 1N with the flat club minimum costs ~9--12 IMPs per 100 after 1!h--1N, as 1N often goes down where a
+  club or major partscore makes)
+- a 6--4 shows the 4 card minor only when it is good, Kxxx/Axxx/QJxx or better; with Q10xx or worse rebid as a
+  one-suiter in !hs
+- Bart variant: 2!c is natural and playable, 2!h is 6+ !hs, the minimum 5!h + 4!c rebids 2!c rather than passing,
+  and over 2!c the 2!d reply is the Bart relay (so no 2!d sign off, 3!d is weak)
 
 
+2C = Bart variant, natural 4+ !cs, 11--15
+    P = to play
+    2D = Bart, artificial, invitational ~10--11, including 3 card !h support
+        2H = minimum (5--4 or 6--4)
+            2N = NF, natural invitational
+            3C = NF, invitational !c raise
+            3H = NF, invitational, Hx or 3 cards
+        2S = maximum 5--4, !s values, no !d stop
+        2N = maximum 5--4, !d stop
+        3C = 5--5, minimum
+        3D = 5--5 maximum, !d values
+        3H = maximum, 6!hs + 4 good !cs (6 losers)
+    2H = NF preference
+    2N = NF, natural invitational, !d stop
+    3C = NF, weak raise
+    3D = weak, long !ds
+    3H = rare, the 3 card invite goes through 2!d (inviting directly simulated worse)
 2C = Gazilli variant:
     - minimum 6!hs rebid
     - extras 6!hs, 6 losers, not worth 3!h rebid
@@ -1431,7 +1584,7 @@ Responding:
     2D = artificial maximum, ~10/11 hcp
         2H = minimum 6!hs
             2N = NF, natural invitational
-            3CD = sign off
+            3CD = GF, natural (1M--3m with good invite)
         2S = catchall values semi-balanced
         2N = 14--15, 6+ !hs, values outside suit
         3CD = 5--5, natural
@@ -1462,6 +1615,16 @@ Responding:
     3C = invitational with !c support
     3D = NF, mild invite (use 2N escape with signoff)
     3HS = invite
+2H = Bart variant, natural 6+ !hs, 11--15, the minimum and extra-values one-suiters alike (6--4 with a bad side included)
+    P = to play
+    2S = artificial 5--5 minors (cannot have !ss)
+    2N = natural invitational, asks opener to describe
+        3CD = minimum, values in the suit
+        3H = minimum, sign off
+        3N = maximum, values outside !hs
+        4H = maximum, 6 losers
+    3CD = NF, to play
+    3H = natural, invitational, Hx
 2S = 6--5
     3CD = sign off, (6)7+ suit
     2N = F1, invite plus
@@ -1470,7 +1633,7 @@ Responding:
         3S = extras
         3N = runnable !h suit
         4H = extras
-2N = 14--15, 6 losers, 6+ !hs with 4 card minor suit
+2N = 7+ PT (6.5+ PT with 14--15 hcp), 6+ !hs with good 4 card minor suit (Kxxx/Axxx/QJxx+), see [1H--1S](#1H--1S)
     3C = ask
         3DH = !ds/!cs
             bid = sign off
@@ -1482,7 +1645,7 @@ Responding:
     4new = shortage, minor slam try
     4m = natural, invitational, no 3N hope
     4H = to play
-3H = natural invite long offensive suit, singleton support usually ok
+3H = natural invite long offensive suit, 6.5--7.5 PT, singleton support usually ok (as [1H--1S--3H](#1H--1S--3H))
     3S = !s values, stop
     4CD = !h slam try, long suit trick source, e.g. Kxx/Kx/xx/KQxxx hope !c honour support
 3S = best 6--5+ majors, still NF, rare as not opening 1!c e.g. KQJ10x/AQJxxx/x/x
@@ -1874,6 +2037,10 @@ defensive hand than a strong expectation of making a big profit
 Limit jump shift, 6 card suit invitational, denying major support, denying !ss
 
 - exact values depend on how easy it is for the suit to run in 3N
+- simulated: 10--12 is right, and suit length and quality move it far more than the major holding does
+- with 7 cards jump from 9; a 10 count with a poor 6 card suit (3+ losers opposite a singleton, e.g. Jxxxxx) bids 1N then signs off
+- jump with 12 rather than forcing with 2m (forcing costs about 0.5 IMPs a board)
+- a 13 count with a solid suit (0--1 losers opposite a singleton) or Hx in the major can still jump; otherwise 2m forcing
 - possibly used with weak long suits like x/x/xxx/KQJ10xxxx, bid suit again over 3N
 - bad long suits might bid 1N, then signoff, or just pass
 - solid suit has more risk of not making 3N, but always drive to game with 7 cards solid and be more aggressive VUL IMPs
@@ -2179,6 +2346,8 @@ at the 3 level.
 
 - rule 19, but can downgrade some 10 hcp hands
 - a minimum 5!s and 6!h may show a 5--5 hand bidding !s first
+- one-suiters upgrade to [1!c](#1C Weak Strong) or jump to 3!s over 1N on playing tricks as in [1H Opening](#1H Opening):
+  7+ cards and 7.5+ PT upgrade, 6.5+ PT with the suit losing at most one trick opposite a singleton jumps
 
 1S = 10+--15, 5 card Major
   (any) = [interference](#1S interference)
@@ -2188,8 +2357,8 @@ at the 3 level.
   2H = [GF 5+ !hs natural (passed hand 9--10)](#1S--2H)
   2S = [single raise, constructive ~7--10 total points (passed hand weaker)](#1S--2S)
   2N = [4+ card major raise, limit plus or GF (combined with mini-splinters)](#1S--2N)
-  3C = [6+ !cs, invitational ~10--12, no major](#1S--3C)
-  3D = [6+ !ds, invitational ~10--12, no major](#1S--3D)
+  3C = [6+ !cs, invitational ~10--12 (9 with 7 cards), no major](#1S--3C)
+  3D = [6+ !ds, invitational ~10--12 (9 with 7 cards), no major](#1S--3D)
   3H = [6+ !hs, invitational ~10--12, no major support](#1S--3H)
   3S = [mixed raise, 4+ cards](#1S--3S)
   3N = [singleton splinter, ~13--15 hcp (~9--10 by passed hand)](#1S--3N)
@@ -2209,9 +2378,39 @@ Responding:
 
 - The 2!c Gazilli variant response makes it impossible to play 2!c
 - Gazilli also makes a 2!d sign off over 2!c impossible, though a 3!c/!d signoff is available
-- minimum 5!s + 4!c hands should usually pass, given the lack of space after the artificial 2S rebid
+- minimum 5!s + 4!c hands, flat ones included, rebid the artificial 2S rather than pass 1N, despite the lack
+  of space (simulated: passing 1N with the flat club minimum costs ~6--7 IMPs per 100 after 1!s--1N, as 1N often goes down where a
+  club or major partscore makes)
+- a 6--4 shows the 4 card suit only when it is good, Kxxx/Axxx/QJxx or better; with Q10xx or worse rebid as a
+  one-suiter in !ss
+- Bart variant: 2!c is natural and playable, 2!h is natural (any strength), 2!s is 6+ !ss, the minimum 5!s + 4!c
+  rebids 2!c rather than passing, and over 2!c the 2!d reply is the Bart relay (so no 2!d sign off, 3!d is weak).
+  Regular Bart keeps 2!h to play over 2!c; Modified Bart (2!h = weak preference OR invite, 2!s = good hand) loses
+  the weak 2!h. Simulated after 1M--1N--2C, Regular Bart with the relay from 10 beats every alternative tried: Modified
+  Bart (~7--12 IMPs per 100 worse), Lisa (~5--9), inviting 3M directly with 3 card support (~5--9), and relaying from 9
+  or 11 (~3--11)
+- the 3 card invitational raise relays too: 2!d then 3M over a minimum
 
 
+2C = Bart variant, natural 4+ !cs, 11--15
+    P = to play
+    2D = Bart, artificial, invitational ~10--11, including 3 card !s support
+        2H = minimum 5--4, 3 card !h support (an invitational 5!h responder can play 3!h)
+        2S = minimum, otherwise (5--4, or 6--4 with 6!ss)
+            2N = NF, natural invitational
+            3C = NF, invitational !c raise
+            3S = NF, invitational, Hx or 3 cards
+        2N = maximum 5--4, !d stop
+        3C = 5--5, minimum
+        3D = 5--5 maximum, !d values
+        3S = maximum, 6!ss + 4 good !cs (6 losers)
+    2H = to play, 5 cards with 0--1 !ss / 6 cards
+    2S = NF preference
+    2N = NF, natural invitational, !d stop
+    3C = NF, weak raise
+    3D = weak, long !ds
+    3H = invitational, 6+ suit (not quite worth 1S--3H)
+    3S = rare, the 3 card invite goes through 2!d (inviting directly simulated worse)
 2C = Gazilli variant:
     - minimum 6!ss rebid
     - extras 6!ss, 6 losers, not worth 3!s rebid
@@ -2223,7 +2422,7 @@ Responding:
             3H = invite
         2S = minimum 6!ss
             2N = invite
-            3CDH = sign off, misfit
+            3CDH = GF, natural (1M--3x with good invite)
         2N = 5!s--4!h--2--2, something in doubletons
         3CD = 5--5, natural
         3H = 5--5 natural
@@ -2246,7 +2445,8 @@ Responding:
     3N = to play
     4C = (mini)splinter for !d
     4D = !d game invite, long fit (though usually splinter if can)
-2H = minimum ~11--13, including 6--4 (usually show 4!hs before 6 !ss)
+2H = Bart variant, natural 4+ !hs, 11--15, minimum or maximum (no Gazilli 2!c for the 14--15 5--4)
+2H = minimum ~11--13, including 6--4 (usually show good 4!hs before 6 !ss)
     2S = NF preference (2!s and 3!h normally should prefer 2!s in case 6--4)
         2N+ = game try structure as [1!h--2!h raise](#1H--2H) or [1!s--2!s raise](#1S--2S)
     2N = natural, invitational
@@ -2262,7 +2462,17 @@ Responding:
     3C = invitational with !c support
     3DH = NF, mild invite (use 2N escape with signoff)
     3S = invite
-2N = 6--4 max, any lower rank 4 card side suit
+2S = Bart variant, natural 6+ !ss, 11--15, the minimum and extra-values one-suiters alike (6--4 with a bad side included)
+    P = to play
+    2N = natural invitational, asks opener to describe
+        3CDH = minimum, values in the suit
+        3S = minimum, sign off
+        3N = maximum, values outside !ss
+        4S = maximum, 6 losers
+    3CD = NF, to play
+    3H = NF, 6+ !hs, to play
+    3S = natural, invitational, Hx
+2N = 6--4, 7+ PT (6.5+ PT with 14--15 hcp), any lower rank good 4 card side suit (Kxxx/Axxx/QJxx+), see [1H--1S](#1H--1S)
     3C = ask
         3DHS = !d/!h/!c suits
             bid = sign off
@@ -2276,7 +2486,7 @@ Responding:
     4m = natural, invitational, no 3N hope
 3H = invitational NF, good non-minimum hand, 6--5+
     4CD = slam try !h, control bid
-3S = natural invite long offensive suit, singleton support usually ok
+3S = natural invite long offensive suit, 6.5--7.5 PT, singleton support usually ok (as [1H--1S--3H](#1H--1S--3H))
     4CDH = !s slam try, long suit trick source, e.g. Kxx/Kx/xx/KQxxx
 3N = (same as 4!h but lower, less memorable) 7--5 !ss + !hs, [Flag Bidding](#Flag Bidding)
 4C = 7--5 !ss + !cs, [Flag Bidding](#Flag Bidding) assume 1N bidder flattish
@@ -2695,6 +2905,10 @@ may usefully be played as a general balanced slam try (quantitative / last train
 Limit jump shift, 6 card suit invitational, denying major support, denying !hs
 
 - exact values depend on how easy it is for the suit to run in 3N
+- simulated: 10--12 is right, and suit length and quality move it far more than the major holding does
+- with 7 cards jump from 9; a 10 count with a poor 6 card suit (3+ losers opposite a singleton, e.g. Jxxxxx) bids 1N then signs off
+- jump with 12 rather than forcing with 2m (forcing costs about 0.5 IMPs a board)
+- a 13 count with a solid suit (0--1 losers opposite a singleton) or Hx in the major can still jump; otherwise 2m forcing
 - possibly used with weak long suits like x/x/xxx/KQJ10xxxx, bid suit again over 3N
 - bad long suits might bid 1N, then signoff, or just pass
 - solid suit has more risk of not making 3N, but always drive to game with 7 cards solid and be more aggressive VUL IMPs

@@ -167,18 +167,26 @@ Responding:
 
 ** 2HS interference
 
+After a double, keep it simple, as it does not come up often: only XX and 2N are forcing. XX shows values, 2N is
+the usual ask (system on), and a new suit is non-forcing, so responder can escape or direct the lead. An
+invitational raise goes through 2N, which gets in before the opponents can raise; a weak raise is pre-emptive at once.
+
 2HS
     (X) takeout usually
-        XX = 2N system
+        XX = values, any good hand (often defensive, or a strong hand with its own suit)
+            P = usual, opener has nothing extra to say; if 4th hand bids, pass then a responder double is penalty
+            any = responder's next bid is natural and forcing
         P = later penalty double
-        2S = NF, natural
-        2N = !c transfer, unbreakable, weak sign off OR constructive OR 4+ card lead directing with weak raise
-        3C = !d transfer, unbreakable, ...
-        3D = !h transfer, invite (often distributional mixed like) if transfer to 3M,
-        3H = !s transfer, invite (often distributional mixed like) if transfer to 3M
-        3M = weak limit raise
+        newSuit = NF, natural, an escape or lead directing with some support
+        2N = Vinny asking bid, system on, invitational or better
+            (any) = 4th hand competes, responder has shown invitational values so opener only shows min/max
+                P = minimum (responder may double for penalty or bid game)
+                X = maximum, defensive
+                4M = maximum, offensive
+                3N = maximum, stopper in their suit
+        3M = pre-emptive raise
+        jump = fit jump
         3N = to play
-        4CD = fit jumps
         4HS = to play
     (2S)
         X = penalty

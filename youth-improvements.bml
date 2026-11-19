@@ -2188,6 +2188,31 @@ which over 2H looks like...
 A 3rd option is to use XX as asking partner to respond to the 2N asking bid system (pretend we bid 2N as the usual ask)
 with a direct 2N bid being a !c transfer. This just flips the XX and 2N from the 1st solution.
 
+** Simple Alternative
+
+As the auction does not come up often, the transfers may not be worth remembering. The simple alternative, as played
+in the main system: only XX and 2N are forcing. XX shows values, 2N is the usual ask (system on) and a new suit is
+non-forcing, so responder can still escape or direct the lead. There is no tension between a forcing new suit and an
+escape: the forcing hands start with XX. An invitational raise goes through 2N, which gets in before the opponents
+can raise, and if the 4th hand then competes, opener only has to show a minimum or a maximum.
+
+2HS--(X)
+  XX = values, any good hand (often defensive, or a strong hand with its own suit), next bid natural and forcing
+  newSuit = NF, natural, an escape or lead directing with some support
+  2N = usual asking bid, system on, invitational or better
+  3M = pre-emptive raise
+  jump = fit jump
+  3N = to play
+
+2HS--(X)--2N--(any)
+  P = minimum
+  X = maximum, defensive
+  4M = maximum, offensive
+  3N = maximum, stopper in their suit
+
+Compared with the transfers, it loses the two ways (weak or constructive) of bidding a new suit and the immediate
+invitational raise, but keeps every meaning familiar.
+
 2S--(X)
   XX = 2N system on
   2N = !c transfer
@@ -4474,7 +4499,8 @@ differences in costs and benefits. In this variant the 2C rebid shows one of:
 - roughly 17+ hcp strong hand
 - minimum 6 card major rebid, ~11--13 hcp
 
-You could play 16+ hcp for the strong range depending on your style and opening aggression. The strong bid is used for
+You could play 16+ hcp for the strong range depending on your style and opening aggression (simulated: 16+ is
+slightly better after 1!h--1!s, about level after 1M--1N). The strong bid is used for
 all 17+ hands except for a 1H--1N--2S reverse being a strong 16+ hand with 6+ !hs (showing !ss via 2!c means 5!hs only).
 
 *** Continuations
@@ -4578,7 +4604,7 @@ all 17+ hands except for a 1H--1N--2S reverse being a strong 16+ hand with 6+ !h
       3D = !d natural
       3H = !c
     other = natural, non-forcing
-  3CD = 5--5 two suiter, ~14--16
+  3CD = 6--5 two suiter, ~14--15, see [the jump shift](#Gazilli Jump Shift) (5--5 rebids like a 5--4)
   3H = ~14--16, good 6+ suit
 
 1S--1N
@@ -4591,7 +4617,7 @@ all 17+ hands except for a 1H--1N--2S reverse being a strong 16+ hand with 6+ !h
       3DH = !d/!h natural
       3S = !c
     other = natural, non-forcing
-  3CDH = 5--5 two suiter, ~14--16
+  3CDH = 6--5 two suiter, ~14--15, see [the jump shift](#Gazilli Jump Shift) (5--5 rebids like a 5--4)
   3S = ~14--16, good 6+ suit
 
 Remember that your 18--19 NT rebid now goes via 2!c, 2NT is artificial! You could keep playing it naturally if it's
@@ -4610,9 +4636,27 @@ If you play Gazilli after 1H--1S then the responses focus on the !s support. The
     3N = minimum, semi-balanced
     4CDH = splinter, !ss agreed
     4S = minimum, semi-balanced
-  3CD = 5--5 two suiter, ~14--16
+  3CD = 6--5 two suiter, ~14--15, see [the jump shift](#Gazilli Jump Shift) (5--5 rebids like a 5--4)
   3H = ~14--16, good 6+ suit
   3S = intermediate raise, some minor singleton
+
+*** Gazilli Jump Shift
+
+What should the 3 level jump shift (1M--1N--3m, 1S--1N--3!h, 1H--1S--3m) show? A double dummy simulation of a wide
+range 1M opening (rule of 20, up to 21 hcp, 2-over-1 responses, Gazilli with a 16+ strong range) compared four uses,
+in IMPs per 100 boards of each auction (none vulnerable / both vulnerable), against the 5--5 ~14--15 jump:
+
+| 3 level jump shift shows | 1!h--1!s | 1!s--1N | 1!h--1N |
+| 6--5, ~14--15 (5--5 rebids like a 5--4) | +0.8 / +0.9 | +2.0 / +3.1 | +0.5 / +1.2 |
+| nothing, all 5--5 and 6--5 rebid like a 5--4 | +0.5 / +0.7 | +1.1 / +2.0 | +0.2 / +0.8 |
+| after 1!h--1!s: ~14--15 4 card !s raise with that minor short (3!s without a shortage), 1M--1N no jump | +0.6 / +0.7 | +1.1 / +2.0 | +0.2 / +0.8 |
+
+- the 5--5 jump costs because opposite a weak partner it forces the 3 level, where the 2 level contract was better
+- the 6--5 has the extra trick that makes the 3 level safe, and the jump finds the major game opposite a fit
+- the splinter use is barely better than no jump at all (+0.1)
+- recommended: 3m (3!h after 1!s) = 6--5, ~14--15; 5--5 hands rebid like a 5--4 (2M with !cs, else the suit at the two
+  level), and 16+ go through 2!c
+- not modelled: East--West bidding, 7--5 hands
 
 A slightly more artificial improvement includes 16+ !s raises, allowing direct void-splinters and a lighter
 mini-splinter like 3S raise:
@@ -4689,6 +4733,7 @@ Naturally there are multiple options for responses with different drawbacks.
 This ("Scanian") set of responses cannot transfer to a major to play at the 2 level. As opener is often not a GF hand,
 the responses consider what works best opposite the 18--19 balanced hand.
 
+
 2C = 18--19 balanced (optionally bad 20 etc.) OR GF hand
     (Dbl)
       P = weak
@@ -4706,14 +4751,14 @@ the responses consider what works best opposite the 18--19 balanced hand.
     (5x)
         P = F1, opener doubles with balanced hand type
         X = not interested in higher contracts
-  2D = relay, most hands
-    (Dbl)
-      P = balanced 18--19, no stop
-          XX = ask, continue with system on
-      XX = weak !ds, better NT hand
-          3D = majors ask
-          others = natural, 5+ suit
-      other = system on
+    2D = relay, most hands
+      (Dbl)
+        P = balanced 18--19, no stop
+            XX = ask, continue with system on
+        XX = weak !ds, better NT hand
+            3D = majors ask
+            others = natural, 5+ suit
+        other = system on
     2H = 18--19 balanced OR GF 5+ !hs
       2S = relay, common bid, may still be weak if no 5+ card suit
           2N = 18--19 balanced, 2N system follows
