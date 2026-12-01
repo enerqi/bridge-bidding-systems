@@ -6,7 +6,7 @@
 - 19--20 NT
 - roughly same shape as [1NT Opening](#1NT Opening), but singleton Ace too powerful, singleton K/Q maybe OK
 - unlikely to open a very good 5--4/6 card minor for fear of missing slam, but may have upgraded a 6 card minor or
-  prefer have the lead come round to us
+  prefer to have the lead come round to us
 
 2N
     (any) = [2N interference defence](#2N interference)
@@ -48,10 +48,11 @@ Transfer breaks, revision style:
 
 - more scientific and information revealing than over 1N given the lack of space to explore slam or invite game
 - usually 4+ cards, but 3 cards HHx (2/3 top) + control heavy hand + some doubleton ok
-- 3N (only available over the 3!d !h transfer) for flat 4--3--3--3
+- 3N (only available over the 3!d !h transfer) is the catchall super accept, including flat 4--3--3--3, as it leaves
+  more room
 - 4x side suit to show a side source of tricks / concentration of values. Responder will know that their shortage in
   that suit is less valuable
-- 4M as catchall accept
+- 4M as catchall accept (over 3!d, 3N is preferred but 4!h is fine too)
 
 Accepting slam tries in general suggests values in the right place, controls and fit etc.
 
@@ -77,7 +78,7 @@ Accepting slam tries in general suggests values in the right place, controls and
             4H = 5--5 in !h + !s, mild slam interest (3!h -> 3!s transfer weak 5--5, immediate 4H forcing 5--5)
             4S = to play, 6!s--4!h typically
         4CDH = super accepts, as transfer break, (3)4 card !s support, good hand, trick source / concentrated values
-        4S = cathcall 3+ card !s support
+        4S = catchall 3+ card !s support
     4C = natural slam try, may also have !ds
         4D = natural!, 4 or 5 !ds, no club support, opener offers other minor
             4H = !d RKB (responder bidding Redwood)
@@ -141,7 +142,8 @@ Accepting slam tries in general suggests values in the right place, controls and
     4CD = natural slam try, 4/5 card minor  (e.g. 5!h + 4/5 m)
         others = see [Flag Bidding](#Flag Bidding)
     4H = NF, !h slam try
-    5CDH = splinter
+    4S = !s splinter, !h slam try
+    5CD = splinter, !h slam try
 3S = 5!ss + 2 !hs, usually 5--2--3--3 (so responder can bid 3!d !h transfer with 3!s and 5!h safely and fit find)
     4CD = [Q-Minorwood](#Q-Minorwood)
     4H = NF, !h slam try
@@ -158,6 +160,7 @@ Accepting slam tries in general suggests values in the right place, controls and
 4D = super accept (3)4+ card support, trick source 3+ top 5 honours
     4H = to play
     other = !h slam try
+4H = super accept, catchall (3N preferred)
 
 
 **** 2N--3H
@@ -165,10 +168,11 @@ Accepting slam tries in general suggests values in the right place, controls and
 - if wish to sign off with 5/6!ss then risk playing 3N if opener has 5oM + 2!ss
 
 3S = NOT 5!hs and 2 !ss, else normal transfer completion
-    4CD = natural slam try, 5!ss + 4/5!cs
+    4CD = natural slam try, 5!ss + 4/5 card minor
         others = see [Flag Bidding](#Flag Bidding)
     4H = 5--5 majors, NF (would start with muppet stayman if 5--5 slam interest)
     4S = NF, !s slam try
+    5CDH = splinter, !s slam try
 3N = 5!hs + 2 !ss, 2--5--3--3 (so responder can bid 3!h !s transfer with 3!h and 5!s safely and fit find)
     4CD = [Q-Minorwood](#Q-Minorwood)
     4H = to play
@@ -190,7 +194,7 @@ Accepting slam tries in general suggests values in the right place, controls and
 As !cs is the potential single suiter we focus on !c length and go from there. There are more complicated versions that
 can show the major shortage with both minors, but these auctions are rare
 
-3N = less than 4!cs
+3N = less than 4!cs, or 4+ !cs not keen (poor controls)
     4C = 5--4+ minors
         4D = 4+ !ds, reasonable controls
             4H = !d RKB
@@ -200,7 +204,7 @@ can show the major shortage with both minors, but these auctions are rare
         4N = to play
         5D = 4+ card support, poor controls (e.g. max 6 CP with 20hcp NT)
     4D = !c RKB, 6+ !cs
-    4H = !d RKB, rare 6+ !ds and !cs (i.e 6--5 minors, possibly 6--4)
+    4H = !d RKB, rare 6+ !ds and !cs (i.e. 6--5 minors, possibly 6--4)
 4C = 4+ !cs, good controls
     4D = !c RKB
 

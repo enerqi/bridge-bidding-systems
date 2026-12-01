@@ -2,13 +2,13 @@
 
 * 2C Intermediate Opening
 
-2!c = 10+--15 hcp, 6+ card !c suit. Maybe leading directing 5 card !c suit in 3rd.
+2!c = 10+--15 hcp, 6+ card !c suit. Maybe lead directing 5 card !c suit in 3rd.
 
 - good 10 hcp only, working honours
 - By judgement, open 1!c with 5--4--2--2, 5!c + 4 card major and 14--15.
 - By judgement, Open 1!c with 6--3--2--2 semi-balanced max without 2/3 top honours
 - Open 1!d with 5--4--2--2 and both minors, by judgement possibly 1!c with honours in the doubletons and (13)--15.
-- By judgement, Open 1NT with 5--4--2--2, 5!c + 4 card major and 16 hcp, possibly with 17--18 aswell.
+- By judgement, Open 1NT with 5--4--2--2, 5!c + 4 card major and 16 hcp, possibly with 17--18 as well.
 - Open 1!d with 5!c and a two or three suiter without a 5 card major
 - 6!c and 5!d (probably a maximum) may choose to open 1!d to use the extra bidding space
 - 6!c and 5!h/!s too weak for 2!c (9, poor 10) may open 1!h/1!s and bid like a 5--5 hand (2!c rebid, never a jump)
@@ -18,7 +18,8 @@ Responding:
 - 2!h/2!s are NF natural bids. Beware opener may rebid their suit with a singleton over 2!h/!s and take
   the auction to the 3 level - pass can be safer though looking for a major can score better at match points
 - 2N includes some good GF major hands and the 3!c transfer bid is for any !d focussed hand. Most other
-  *invitational plus hands* including the !c slam try use the *2!d enquiry*
+  *invitational plus hands* including the !c slam try use the *2!d enquiry*; the jump 4!d Q-Minorwood is the quick
+  route when only opener's accept or reject and the keycards matter
 - !d slam tries can be systemically difficult as the 3C !d transfer is nominally no major (hard to show one), whereas
   after the 2D enquiry the follow on 3D bids are used as !c slam tries, therefore may have to go to 4D to try the suit
 - hands with one or both majors and invitational plus values can use 2!d but be willing to go to game despite potential
@@ -146,7 +147,6 @@ Responding:
         4D = !h flag general slam try (good minor two suiter normally starts 1!d)
         4H = fast arrival, natural
         4S = void-splinter, !h slam try
-    3HS = (passed hand) 6--4 majors invitational
     3H = 6+ !ss, invite plus, maybe good !c support
         3S = decline
             4C = [Q-Minorwood](#Q-Minorwood), flag bidding like
@@ -167,7 +167,7 @@ Responding:
         4N = !s RKB, freak hand
     3N = to play, opener can bid on with lots shape and strength
     4C = mixed, not purely obstructive, opener can raise with good shape + extras
-    4D = Redwood for clubs (too high for Q-Minorwood)
+    4D = [Q-Minorwood](#Q-Minorwood) for !cs (a jump after the NF 2!c)
     4HS = to play (passed hand = fit jump), opener can bid on with super fit and controls
     4N = quantitative (2!d enquiry often more informative though)
     5C = to play
@@ -220,21 +220,13 @@ Responding:
             4D = splinter, major slam try
             4oM = (jump) splinter, major slam try
     3C = !c constructive raise, NF
-    3D = !c slam trys
+    3D = !c slam tries
         3HS = shortage
             3N = NF, opener can bid more with extra strength
             4D = Redwood
             4N = quantitative
         3N = !d shortage with !hs
         4C = !d shortage with !ss
-        3N = no shortage, not good for slam (fix must have a shortage)
-            4D = Redwood
-            4N = quantitative
-        4C = no shortage, good hand
-            4D = Redwood
-            4N = quantitative
-        4D = short !d, good hand
-            4N = Redwood
     3HS = 5 cards natural, GF
         new = shortage, support
         3N = misfit, unsure !d stop
@@ -302,7 +294,7 @@ Responding:
 
 **** 2C--2D--2N
 
-2N = semi-balanced good stops, either medium ~12/13 hcp good !cs or max
+2N = semi-balanced good stops, either medium (minimum with 2 of the top 3 !c honours) or max
     3C = waiting, stop checking, some hole
     3D = !c slam try
         3HS = control, not shortage
@@ -349,7 +341,7 @@ Responding:
     4C = [Q-Minorwood](#Q-Minorwood), despite no prior agreement or jump, expected to choose a game
     4D = major flag, slam try
     4M = to play
-3N = 2--2--2--7 or 6--3--2--2 shape, maximum, solid clubs, no guaranteed side stoppers
+3N = 2--2--2--7 or 6--3--2--2 shape, maximum, solid clubs, some side stop
     4C = forcing, slam try !c
     4D = !c RKB
     4HS = natural, NF
@@ -430,7 +422,8 @@ Responding:
         3S = !d GF
     2D = enquiry
         (X) whether !d or !h/!s
-            XX = extras, no 4 card major, not 2N suitable
+            P = minimum, no 4 card major (with 7+ !cs bid 3!c)
+            XX = extras, no 4 card major, not 2N suitable (e.g. weak majors)
             2HS = natural
             2N = max, NT suitable
             3C = 7+ !cs, minimum
@@ -442,7 +435,7 @@ Responding:
             3C = 7+ !cs, minimum
             cue = shortage, max good hand
         (3x)
-             X = penalty
+            X = penalty
     2N = puppet
         (X)
             P = sub-minimum, system on

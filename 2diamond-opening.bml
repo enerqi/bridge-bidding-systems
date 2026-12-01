@@ -19,7 +19,7 @@ There are space limitations compared to the [2!c Opener](#2C Intermediate Openin
 - 2!h/2!s responses are forcing, invite plus, so there is no NF signoff at the 2 level
 - 2!h/2!s can be used to look for a 4--4 fit
 - Bid 2!h with 4--4 majors or 5--5 majors
-- 2N !d support covers various hands from miminal !d support looking for 3N, to good !d support or even a !d slam try
+- 2N !d support covers various hands from minimal !d support looking for 3N, to good !d support or even a !d slam try
 - 2N can quantify opener's strength before stopper/control bids, whilst a 3!d slam try asks for shortages specifically before RKB
 - No weak !cs sign off response available
 - No special responses for 6+!cs + 5!h/!ss nor a dedicated 5--5 majors invite, so GF hands bid 3x naturally instead of going by an enquiry
@@ -28,9 +28,16 @@ There are space limitations compared to the [2!c Opener](#2C Intermediate Openin
     (any) = [interference defence](#2D Intermediate Interference)
     2H = natural, F1, 4+ !hs
         2S = 4!ss, natural, expect 0--2 !h support
-            3C = FSF
-                3x = ...
-                    3S/4C = !s slam try
+            3C = FSF, GF
+                3D = no !c stop, 0--2 !h support
+                    3S = !s slam try, 4!ss
+                    4S = to play
+                3H = Hx !h support, no !c stop
+                    3S = !s slam try, 4!ss
+                    4S = to play
+                3N = !c stop
+                    4C = !s slam try, 4!ss
+                    4S = to play
             3D = NF
             3H = NF, 6+ suit, invitational
             3S = invitational
@@ -99,10 +106,10 @@ There are space limitations compared to the [2!c Opener](#2C Intermediate Openin
                 4N = to play
             4D = [Q-Minorwood](#Q-Minorwood)
             4N = quantitative
-        3S = maximum (max lower), splinter, 4 card !h support
+        3S = maximum (max lower), !c splinter, 4 card !h support
         3N = maximum, !s stopper, NO !c stopper, xx !h support or worse, not 4!ss
             4S = 5--5 majors, gambling on 3 card support or good 5--2 fit
-        4C = maximum, splinter, 4 card !h support
+        4C = maximum, !s splinter, 4 card !h support
         4D = minimum, (rank order if no natural ordering) !c splinter, 4 card !h support
         4H = minimum, (rank order if no natural ordering) !s splinter, 4 card !h support
     2S = natural, F1, 4+ !ss, shorter !hs
@@ -112,7 +119,7 @@ There are space limitations compared to the [2!c Opener](#2C Intermediate Openin
                 3H = natural, 4!hs
                 3S = Hx !s support, NO !c stopper
                 3N = !h stopper, NO !c stopper, xx !s support or worse
-                4N = quantitative
+                    4N = quantitative
             3D = NF
             3H = NF, 6--5 majors (start with 2!h when 5--5)
             3S = NF, 6+ !ss
@@ -164,7 +171,7 @@ There are space limitations compared to the [2!c Opener](#2C Intermediate Openin
         4H = minimum, (natural ordering) !h splinter, 4 card !s support
         4S = minimum, (leftover after natural ordering) !c splinter, 4 card !s support
     2N = !d support or tolerance, constructive invite plus, no major interest
-        3C = sub-minimum, up to bad 11hcp, no game versus invite
+        3C = sub-minimum, up to bad 11 hcp, no game versus invite
             3D = sign off
             3M = stopper showing
             4C = natural, 5 or 6 !cs
@@ -178,7 +185,7 @@ There are space limitations compared to the [2!c Opener](#2C Intermediate Openin
             3M = stopper showing
                 3S = !s stop, !c concern
                 3N = oM stop, unsure !c over 3S
-                4C = lacks other major stop, control bid incase slam hunting
+                4C = lacks other major stop, control bid in case slam hunting
                 4D = no major stop, no !c control bid
             4C = natural, 5 or 6 !cs
                 4D = natural own long suit
@@ -297,7 +304,6 @@ There are space limitations compared to the [2!c Opener](#2C Intermediate Openin
             P = as 2N, without stop
             2N = as system, but stop implication
             others = system on
-
         (2S)
             X = penalty interest
             others = system on

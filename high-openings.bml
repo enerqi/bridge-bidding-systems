@@ -50,7 +50,7 @@
         NewSuit = NF
         3N/game = to play
         4C = [Preempt RKB](#Preempt RKB)
-    3HS = forcing, maybe 5 only cards, may raise with Hx
+    3HS = forcing, maybe only 5 cards, may raise with Hx
     3N = to play
     4C = [Preempt RKB](#Preempt RKB)
     4D = obstructive
@@ -180,7 +180,6 @@ Note [3N Alternatives](alternatives.html#3N_Opening_Alternatives)
     4N = [RKB](#RKB 4N)
     5CDH = [control asking bids](#5x Control Asking Bids Over Preempts)
     5S = [quality ask](#Free 5x Major Raise)
-    5N = no, just use RKB
     slam = to play
 
 5CD
@@ -193,7 +192,7 @@ Note [3N Alternatives](alternatives.html#3N_Opening_Alternatives)
 
 *** 5x Control Asking Bids Over Preempts
 
-- no room to bid 4N RKB, so after game level preempt of 4S+
+- over game level preempts; over 4!h/4!s 4N is still RKB, a new suit at the 5 level asks for control
 
 Specific control suit asks. What do you have in this suit?:
 

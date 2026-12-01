@@ -12,7 +12,7 @@
 - constructive (no more than one Ace weaker than opening hand)
 - most 6 hcp hands should have a shortage (except KQJxxx/AQ109xx)
 - NV can [play mixed 5 or 6 cards](#NV 1st/2nd 5 or 6 card Extension)
-- Good 10 hcp hands consider opening 1HS , e.g. beware 2 aces, ~Kxx+ in the side major or a singleton. Spread out
+- Good 10 hcp hands consider opening 1HS, e.g. beware 2 aces, ~Kxx+ in the side major or a singleton. Spread out
   defensive values (not so good preempts) are more likely to open 1HS. 2nd VUL partner expects a good hand so upgrading
   is less important, so 1st is more likely to upgrade
 - Ace in a preempt suit may have more value in defense if partner is short due to ruffs
@@ -30,7 +30,7 @@
 
 Responses to expected 6 card majors uses the Vinny 2N, Preempt RKB and nothing else. After showing rare 6--4 hands
 via Vinny 2N the next two suit bids are slam tries (in most natural order) for those 6--4 suits.
-New suits are forcing. There maybe some merit in playing 2S as NF over 2H, but the 2H openings should be reasonable
+New suits are forcing. There may be some merit in playing 2S as NF over 2H, but the 2H openings should be reasonable
 quality.
 
 **** 2H Opening Responses
@@ -60,6 +60,8 @@ quality.
         3N = 6--4 with !cs
             4C = !c slam try, [Q-Minorwood](#Q-Minorwood) despite no prior agreement or jump
             4D = !h slam try
+        4CD = 6--5 natural, maximum
+            4M = to play
     3m = forcing
         3x = natural
             4m = [Q-Minorwood](#Q-Minorwood)
@@ -98,6 +100,8 @@ quality.
         3N = 6--4 with !cs
             4C = !c slam try, [Q-Minorwood](#Q-Minorwood) despite no prior agreement or jump
             4DH = control, !s slam try
+        4CD = 6--5 natural, maximum
+            4M = to play
     3m = forcing
         3x = natural
             4m = [Q-Minorwood](#Q-Minorwood)
@@ -148,6 +152,7 @@ Responding:
         4HS = to play
         4N = [RKB](#RKB 4N)
     3H = medium (hcp or bad suit issues), 6 carder NV
+        3S = sign off (2!s opening)
         4C = !h slam try
         4D = !s slam try
         4HS = to play
@@ -198,5 +203,5 @@ invitational raise goes through 2N, which gets in before the opponents can raise
         X = penalty
         newSuit = NF
         cue = slam try
-    P--(P)--(2!s/3!c!d!h)--P--P = opps balancing bid passed out
+    (P)--P--(2!s/3!c!d!h)--P--(P) = opps balancing bid passed out
         X = re-opening takeout
