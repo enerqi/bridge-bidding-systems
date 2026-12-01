@@ -20,11 +20,11 @@
   [1HS](#1C--1HS) 8+ hcp, 4+ card suit, unbal if 12+, maybe longer minor when 8--11
   [1N](#1C--1N) 8+ hcp, !c transfer, when 8--11 denies 1HS canapé, when 12+ 5--4 minors either way
   [2C](#1C--2C) 8+ hcp, !d transfer, when 8--11 denies 1HS canapé response
-  [2D](#1C--2D) balanced GF 10+--13 hcp no 5cM, when 12--13 maybe 4!hs/!ss
+  [2D](#1C--2D) balanced GF 10+--13 hcp (a 10 needs OPC 10+ NV) no 5cM, when 12--13 maybe 4!hs/!ss
   [2H](#1C--2H) balanced GF, 14--15/19+ hcp, no 5cM
   [2S](#1C--2S) ~9--11 hcp invitational !cs + !ds, minors + any short major, does not want to play 2N
   [2N](#1C--2N) 16--18 hcp, natural maybe 5 card major, [2NT system on](#2NT Opening)
-  3CD invitational ~7--9 hcp, good 6+ card minor, continue as if opened [3CD preempt](#3CD Openings)
+  3CD ~7--9 hcp invite, 6+ card minor, 3 honours, no side A/K, continue as if opened [3CD preempt](#3CD Openings)
   3HS ~3--6(7) hcp, weak not worth 4HS, continue as if opened [3HS preempt](#3HS Openings)
   [3N](#1C--3N) Any 6 card Solid AKQJ suit, no outside A/K, max one extra Q
   [4CD](#1C--4CD) 8 card !h/!s suit, exactly AQJ or KQJ, no outside A/K, max one outside Q
@@ -41,11 +41,11 @@
     2H = 5!ss + 4--5!hs, weak (~5--9), two way reverse flannery
     2S = 5!ss + 4--5!hs, invitational (~10--12), two way reverse flannery
     2N = natural invitational, 12 hcp (11 bids 1N, 13+ bids 3N), no 4 card major, usually very flat 4--4--3--2/4--3--3--3
-    3C = 5--4(+) minors, either minor longer, 5--9 hcp, usually a singleton major
+    3C = 5--4(+) minors, either minor longer, ~3--9/5--9 hcp NV/VUL, any shape
     3D = weak jump shift, 6+ !ds, 0--9 hcp, NF
     3HS = preempt
     3N = natural, 13--17, no 4 card major, stops
-    4C = 5--5 minors, 5--9 hcp
+    4C = 5--5+ minors, 5--9 hcp
     4D = preempt
     4HS = natural, to play, obstructive, sets suit as trumps (passed hand fit jump e.g. 6--6 shape!)
     4N = quantitative

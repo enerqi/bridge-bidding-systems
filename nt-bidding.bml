@@ -5,10 +5,10 @@
 
 - 1N = 16--18 hcp, maybe 5 card major or 5--4--2--2 long !c/!d.
 - 2N = 19--20 hcp, maybe 5 card major or 5--4--2--2 long !c/!d.
-- 1N balancing (1x)--P--(P)--1NT = ~11--14 hcp, balancing/protective
+- 1N balancing (1x)--P--(P)--1NT = 11--14 hcp NV, 12--14 VUL, balancing/protective
 - X balancing then NT (1x)--P--(P)--X = ~15--17 hcp
 - 2N balancing (1x)--P--(P)--2NT = 18--20 hcp, balancing/protective
-- 1N overcall (1x)--1N = 15--18
+- 1N overcall (1x)--1N = 15--18 (14 at favourable vulnerability with partner unpassed)
 - X then overcall (1x)--X then free NT bid = 18--20 hcp
 - X then jump overcall (1x)--X ... jump NT = 21+ hcp
 - (2x)--2N = 16--18
@@ -343,7 +343,8 @@ Stayman, promissory
             3N = other suits stopped
                 4S = to play, probably 6--4
                 4N = quantitative
-            4C = [Double Fit RKB](#Double Fit RKB), min (2+Q+Q or 3)/6 keycards, unknown !d control
+            4C = double fit, min (2+Q+Q or 3)/6 keycards, unknown !d control
+                4D = [Double Fit RKB](#Double Fit RKB)
         3C = transfer, 4+ !ds, GF, later 4C set minor as trump, 4D RKB, 4S minor RKB if no 4D free
             3D = (1)2 card !s support, unsure 3N, maybe good minor support
                 3H = either 5--1--4--3, !h shortage or 5--1--5--2 slam forcing
@@ -358,7 +359,7 @@ Stayman, promissory
                         4S = good 5!ss prefer try 5--2 fit
                     4H = (advanced) artificial, !d fit, usually 5 cards, slammish
                         4S = good 5!ss prefer try 5--2 fit
-                    4S = Hx/HH !s 5--2 tolerance, no good stop
+                    4S = fast arrival, Hx/HH !s 5--2 tolerance, no good stop, no slam interest
                 3S = either 5--3--4--1, !c shortage OR 5--2--5--1 slam forcing
                     3N = good stop
                         4D = slam forcing 5--5, [Double Fit RKB](#Double Fit RKB)
@@ -404,6 +405,7 @@ Stayman, promissory
             P = maybe 3 card support, Q/J heavy hands
         4CDH = weaker splinter, want support and fitting values
         4S = to play, very mild slam interest implied, perhaps over transfer break
+        4N = quantitative
 
 **** Transfer breaks
 
@@ -430,10 +432,12 @@ Stayman, promissory
 
 *** 1N--2S/2N
 
-- decline/accept invite is about the minor fit (Qx+), not HCP, similar to 3!c/!d opening
+- over 2!s opener answers on strength: 2N minimum, 3!c maximum (range ask or !c invite alike)
+- over 2N, declining or accepting the !d invite is about the !d fit (Qx+), not HCP, similar to a 3!d opening
 
 2S = range ask OR transfer to !cs, 6+ cards, weak or invite plus
-    2N = decline an invite
+    2N = minimum, declines the range ask or !c invite
+        P = balanced invite, to play
         3C = signoff
         3DHS = singleton, finding right game or slam
             major = no stop, good 4+ card major
@@ -444,7 +448,7 @@ Stayman, promissory
             4N = natural
         4C = slam try, [Q-Minorwood](#Q-Minorwood)
         4DHS = void
-    3C = accept an invite
+    3C = maximum, accepts the range ask or !c invite
         3DHS = singleton, finding right game or slam
             major = no stop, good 4+ card major
             3N = stopped
@@ -503,16 +507,12 @@ Muppet Stayman
                 4CD = 4 card minor slam try, [Q-Minorwood](#Q-Minorwood) (always reject with no fit)
         3S = 4!hs, paradox
             3N = natural, no major fit
-                4CD = 4 card minor slam try
-                    next = reject
-                        4N = to play
-                            5m = have length, poor keycards (i.e. 2 + no queen)
-                    others = optional RKB
+                4CD = 4 card minor slam try, [Q-Minorwood](#Q-Minorwood) (always reject with no fit)
         3N = to play
         4CD = 5 card minor slam try, no side 4 card major, [Q-Minorwood](#Q-Minorwood)
         4S = serious quantitative
         4N = quantitative
-    3H = 5 card !h suit, (note removed any follow up 5 card bal minor slam tries)
+    3H = 5 card !h suit
         3S/4CD = control bid, !h slam try
         3N = to play
         4H = to play
@@ -544,7 +544,7 @@ Muppet Stayman
 
 3H = singleton, 3 card !s suit, 5--4 minors
     3S = 4 card major, offering a 4--3 fit
-      3N = a singleton top honour
+        3N = a singleton top honour
     3N = to play, stops
     4CD = natural, slam interest
     4S = to play, prefer 5--3/4--3 fit
@@ -575,7 +575,7 @@ Gerber is not very useful, so we keep this style.
     4H = excellent support, maximum, good controls
     4S = normal transfer completion
 
-4CD--(Dbl) leading directing usually
+4CD--(Dbl) lead directing usually
     P = no control, offering partner to play it with Kx etc.
         XX = retransfer
         4M = to play
@@ -636,7 +636,7 @@ immediately or the final option is to bid a suit without any invitational nuance
 
 *** Over a balanced hand
 
-1CD/1N--(2!d)
+1C/1N--(2!d)
     Dbl = negative, staymanic, later !c suit competitive
     2HS = weak
     2N = puppet, weak or GF !cs or slow 3N
@@ -712,7 +712,7 @@ immediately or the final option is to bid a suit without any invitational nuance
             XX = maximum/strong opener
         (3!s) = more interference
             P = opener should pass not knowing what responder has
-                X = GF !cs
+                X = penalty
                 3N = natural, stop
                 4CD = competitive
         (3x) = new suit interference
@@ -813,7 +813,7 @@ immediately or the final option is to bid a suit without any invitational nuance
     3N = to play, stop implied, no other major
     4CD = natural, GF, unsuitable for 3N
     4H = game values
-    4S = !ss + minor 5--5+ slam try
+    4S = !hs + minor 5--5+ slam try
 
 How do we describe this variant's details, where slow means bid via 2N? "Slow denies / fast shows".
 
@@ -917,7 +917,7 @@ both majors vs one major slam try later
     2N = F1, invite plus with suitable NT stop, possibly 4!hs exact invite
         3CD = better minor, minimum ~11--13(14)
             3D = invitational, natural
-            3H = NF, invitational, 4 !hs (not forcing as over 1H--X--2H)
+            3H = NF, invitational, 4 !hs (not forcing as over (1H)--X--(2H))
             3S = cue, 4!hs GF (possibly stronger 5+ card slam try)
             3N = natural, was waiting before with 2N
             4CD = forcing, natural
@@ -935,7 +935,7 @@ both majors vs one major slam try later
     4S = [EKB](#EKB Voidwood), 5+ !h suit
     Dbl = [responsive](#Responsive Doubles Style), maybe 4!hs some values or 5!hs invite
         2N = artificial, 4!hs
-            3H = invitational, usualy 4!hs not 5!hs
+            3H = invitational, usually 4!hs not 5!hs
         3CD = NF natural, denies 4!hs
             3H = invitational, often 5!hs
         3H = GF 5!hs
@@ -969,14 +969,14 @@ for 2 and 3 level interference:
 
 1. two specific suits, e.g. 2C/2D majors, 2N minors -- values, system off even over 2C
 2. over double or 2!c interference -- system on, stolen bid double
-3. artificial, may show some other suit, e.g. transfer overcall, (X) major + minor, or 2C !h + any, or 2C any single suiter, or 2D multi -- biddable natural suit
-3. natural catchall, e.g. 2D !d + any, 2H !h + any -- negative
+3. artificial, may show some other suit, e.g. transfer overcall, (X) major + minor, or 2C !h + any, or 2C any single suiter -- biddable natural suit (Multi 2!d and both-majors overcalls have their own special defence, which overrides this)
+4. natural catchall, e.g. 2D !d + any, 2H !h + any -- negative
 
 - values means we want to take ownership of the auction. At that point partner will double for penalty or pass
   and let us double for penalty, otherwise we bid on having shown invitational plus values with the inability to penalise
 - after a natural (values in suit / stolen) double of an ambiguous bid, e.g. 2!c showing some single suiter and double
   showing !cs, our side can double again as if they were making their first bid (presumably something more natural)
-- we focus on penalty / value doubles of artificial specific two suiters as they are less like to have a "safe" 6 card
+- we focus on penalty / value doubles of artificial specific two suiters as they are less likely to have a "safe" 6 card
   suit to play in compared to single suiter overcalls and it's easy to be specific about cue bids
 
 *** What is a redouble?
@@ -1008,7 +1008,7 @@ Where the cue bid does not have a specific meaning (such as *directly* over 2C s
 
 *** NT Interference
 
-Note, after *opening 1C* and using this structure for 3+ level inteference, then bids by responder are *GF* (regardless of the NT specific comments)
+Note, after *opening 1C* and using this structure for 3+ level interference, then bids by responder are *GF* (regardless of the NT specific comments)
 
 
 1N
@@ -1040,12 +1040,12 @@ Note, after *opening 1C* and using this structure for 3+ level inteference, then
     (2!d!h!s) natural
         X = negative of natural
             2HS = 4 cards
-            2N = invite
+            2N = natural, good or double stop (over 2!d); scrambling over 2!h/!s, e.g. minors ([negative double responses](#negative double responses))
             3C = NF constructive
         2x = NF
         2N+ = [Lebensohl System](#1NT Interference and Lebensohl)
     (2x transfer overcall)
-        X = values (possible penalty interest)
+        X = shows the suit they bid, biddable
         2-Cue = takeout
         others = as if bid the real suit
     (2!d !s + ?)  rare unanchored e.g. astro
@@ -1059,8 +1059,8 @@ Note, after *opening 1C* and using this structure for 3+ level inteference, then
     (2!h both majors) awkward to defend, but rare
         X = penalty / values, awkward, partner needs 3+ !hs to pass
         2S = minors, competitive
-        2N/3CD = REGULAR Lebensohl, invitational minor (not need transfers to majors)
-        3CD = REGULAR Lebensohl, competitive minor
+        2N = REGULAR Lebensohl puppet to 3!c, then P/3D = competitive minor
+        3CD = invitational minor (no need for transfers to majors)
         3HS = stop showing
     (2N) usually minors, maybe some strong variant
         P = maybe takeout hand (e.g. 4--4 majors) or later balancing weak major
@@ -1092,7 +1092,7 @@ Note, after *opening 1C* and using this structure for 3+ level inteference, then
         4C = both majors 5--4+
             4D = longest ask
         4DH = Texas transfers (no slam interest or will go RKB)
-    (3!d artifical, both majors)
+    (3!d artificial, both majors)
         3HS = show stop, looking for 3N
     (3!h) natural
         3S = GF, natural
@@ -1246,7 +1246,7 @@ This is a *Lebensohl* situation.
 
 - The *1st double* is takeout
 - The *2nd+ double* is penalty
-- unclear, forcing pass up to 2!h
+- Pass is unclear, forcing pass up to 2!h
 - 2x competitive
 - 2N+ Lebensohl system, with the penalty doubler possibly breaking the relay with hand too good to overcall
 
@@ -1254,13 +1254,13 @@ This is a *Lebensohl* situation.
 
 For example, 2C scurry with no 5 card major.
 
-- The *1st double* is *values*, then forcing pass up to 2!h, then resets to the "when the bid naturally" rules
+- The *1st double* is *values*, then forcing pass up to 2!h, then resets to the "when they bid naturally" rules
 - Then *Resets* to *next double takeout* then *double penalty* (by either partner)
 - Pass is implied weak, not forcing, but could have later values to show
 
 *** when opponents run immediately with transfer escape
 
-- The *1st double* is *values*, then forcing pass up to 2!h, then resets to the "when the bid naturally" rules
+- The *1st double* is *values*, then forcing pass up to 2!h, then resets to the "when they bid naturally" rules
 - Then *Resets* to *next double takeout* then *double penalty* (by either partner)
 - Standard double rules apply
 - A *Pass then double of transfer by advancer is 4+ card penalty*

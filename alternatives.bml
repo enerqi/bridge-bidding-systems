@@ -17,6 +17,18 @@ pre-emptive. It also pre-empts partner though, so perhaps better played NV in 3r
 opponents will declare more often over a mini NT and shape/strength information has been given away. Having two systems
 for VUL and NV is possible but a chore.
 
+Simulated (a strong only 1!c ladder, balanced 11--21 hands, see [Auby-Ebenius Club openings](#Auby-Ebenius Club openings)):
+a low 1N (11--13, or 11--12) against a 14--16 1N is specifically good at favourable vulnerability and bad otherwise.
+
+- IMPs per 100 balanced boards: favourable +16 to +17, neither vulnerable about level (-0.8), both vulnerable -9,
+  unfavourable -23
+- matchpoints (two tables, head to head): favourable 50.7%, neither vulnerable 49.5%, both 49.0%, unfavourable 48.3%,
+  so slightly good at favourable only, and not the non vulnerable matchpoint weapon it is often taken to be
+- the swing comes from responder's 0--5 hands: the low 1N keeps vulnerable opponents out, but is doubled when we are
+  vulnerable
+- the opponents' entry and penalty double rules are crude, the matchpoint figures reuse choices tuned for IMPs, and in
+  a weak strong club a low 1N would also push 16--18 through 1!c, which is not counted
+
 * NT Opening Responses
 
 Even some fairly basic stayman + transfer responses will go a long way. However, the 1N and 2N responses have been
@@ -168,8 +180,9 @@ using 3C as 5--4--2--2 minimum maybe the best compromise.
 * Forcing vs "semi"-forcing 1NT over 1HS openings
 
 It makes sense if playing 2/1 GF, as we are, that the bidding with more limited hands is more difficult. Note, this is
-why many playing 2/1 GF in natural systems employ Gazilli after the wide ranging 1N response. We also use Gazilli even
-in a limited opening system.
+why many playing 2/1 GF in natural systems employ Gazilli after the wide ranging 1N response. We used Gazilli even in
+a limited opening system, but now play Bart after 1M--1N--2!c, see
+[Gazilli and Bart After 1M Openings](#Gazilli and Bart After 1M Openings).
 
 The semi-forcing 1NT response (really just non-forcing) allows opener to pass with a
 flat(ish) 11/12 (maybe bad 13) hand. Typically 5--3--3--2 or maybe 4!s--5!h--2--2 after 1!h--1N. As the 5--3--3--2
@@ -187,6 +200,189 @@ invitational hand with 4!s may often go too high in the bidding after 1!h--1!s--
 3 cards and a singleton, responder with 4 cards will have to bid 2N even if 2!s was the best spot or even pass 2!s with
 a 7 card fit and a weak hand. It's also possible to push 4--4--4--1 hands (short in partner's major), or other esoteric
 GF bids, through a forcing NT which makes the 2/1 suit bids clearer.
+
+* Gazilli and Bart After 1M Openings
+
+The main notes play Lisa after 1!h--1!s--2!c and Bart after 1M--1N--2!c, so no Gazilli. Simulated, Lisa gains
+~3--5 IMPs per 100 over Bart after 1!h--1!s--2!c, while after 1M--1N--2!c Bart beats Lisa and Modified Bart. The
+Gazilli structures, and Bart after 1!h--1!s, are kept here.
+
+Gazilli's artificial 2!c rebid takes the minimum 6 card major, the extras 6 card major with 6 losers and the medium
+or maximum 5--5; after 1!h--1!s also the 14--15 3 card !s raise with 6 losers and the mini-splinter !s raise. The
+other rebids change with it:
+
+- 1!h--1!s--2!h shows !cs and !hs without extra shape, so the minimum 5!h + 4!c hand rebids 2!h
+- 1!h--1!s--2!s is a minimum ~11--13 raise, 3 or 4 cards, often with 3 card support and a singleton
+- 1!h--1!s--3!s is the 4--5--2--2 maximum, 15 hcp, as the singleton raises go through 2!c
+- 1!h--1N--2!h and 1!s--1N--2!s show !cs and the major, so the minimum 5M + 4!c hand rebids there rather than pass
+  1N; 1!s--1N--2!h is a natural minimum ~11--13
+- after 1M--1N the artificial 2!c cannot be played, nor can 2!d over it, though a 3!c/!d signoff is available
+
+** 1H--1S--2C Gazilli
+
+Gazilli variant includes:
+
+- minimum 6!hs rebid
+- extras 6+ !hs, 6 losers, not worth 3!h rebid
+- 5--5 medium/max
+- 14--15 3 card !s raise, 6 losers, with or without (very sound with singleton) 6!hs
+- mini-splinter !s raise, 6 losers (maybe lighter on hcp, but working values)
+
+2C = Gazilli variant
+    2D = artificial, ~10/11+, GF v.s. stronger 14--15 hands
+        2H = minimum 6!hs
+            2S = natural, invitational, maybe 5!ss
+            2N = NF, natural invitational
+            3CD = GF, natural (1M--3m with invite values good suit)
+            3H = invite
+            3S = GF natural
+        2S = max, 3 card !s support
+        2N = max, 6+ !hs, values outside suit
+        3CD = 5--5 natural
+        3H = max, 6+ !hs, 6 losers
+        3S = max, 6+ !hs AND 3 card !s support
+        3N = solid 6 card suit
+        4CD = !s support, mini-splinter
+        4S = !s support mini-splinter, hiding shortage, limited honour controls
+    2H = NF, ~6--(10), natural preference
+        2S = natural, 3 card support, possible 4--3 fit ok
+            2N = NT suggestion, only 4 !ss
+                3CD = 5 card minor 3--5--(5--0)
+        3CD = !s support, mini-splinter (do not show 5--5 with minor here!)
+        3H = 14--15, 6+ !hs AND 3 card !s support, maybe risky
+    2S = 6+ !ss invitational, ~9--12 (not weak when opener could be showing a 2nd suit)
+        3CD = escaping opposite minimum to !c/!d or !h, slightly invitational (otherwise pass)
+            3S = really good !s (maybe facing a void)
+    2N = both minors, weak, 4!ss only
+        3CD = sign off
+        3S = unknown mini-splinter !s support
+    3CD = weak
+        3S = !s support, unknown mini-splinter hand
+    3H = 14+ slam try, 3(+) card !h support
+    3S = natural, forcing, 6+ !ss, good hand
+    3N = ~12--17, good minor stops
+    4CD = splinter, !h support, was trying !ss
+    4H = to play, was testing !s
+    4S = to play, was testing !s, too strong for 4!s response
+
+** 1H--1S--2C Bart
+
+Bart includes (Lisa, in the main notes, simulated better here):
+
+- natural 5!hs + 4+ !cs, 11--15, minimum or maximum 5--4 and 5--5
+- 6--4 with a good 4 card !c suit (Kxxx/Axxx/QJxx+) when short of 2N's playing tricks
+- not 6!hs one-suiters (rebid 2!h) and not 3 card !s raises (raise 2!s)
+
+2C = Bart variant, natural, 11--15
+    P = rare, weak with long !cs and no !h preference
+    2D = Bart, artificial, invitational or better (~10+), including the 3 card !h invite, opener shows the hand naturally
+        2H = minimum, no 3 card !s support (5--4, or 6--4 with 6!hs)
+            2S = NF, invitational, 5+ !ss
+            2N = NF, natural invitational
+            3C = NF, invitational !c raise
+            3D = GF, fourth suit
+            3H = NF, invitational, Hx or 3 cards
+        2S = 3 card !s support, not good enough for the direct 2!s raise (minimum, flat)
+            3S = invite
+        2N = maximum 5--4, !d stop
+        3C = 5--5, minimum
+        3D = 5--5 maximum, !d values, short !s
+        3H = maximum, 6!hs + 4 good !cs (6 losers)
+    2H = NF, weak preference, Hx
+    2S = NF, weak, 6+ !ss
+    2N = NF, natural invitational, !d stop (alternative to Bart 2!d)
+    3C = NF, weak raise, 5+ !cs
+    3D = GF, natural / fourth suit
+    3H = GF, 3+ card !h support, slam interest (the 3 card invite via 2!d)
+    3S = natural, forcing, 6+ !ss, good hand
+    3N = to play
+    4H = to play, was testing !s
+    4S = to play, was testing !s, too strong for 4!s response
+
+** 1H--1S--2H Gazilli
+
+- artificial showing !cs (2!c Gazilli)
+- 3 card !s support often directly raises instead (e.g. if have a singleton)
+- very unlikely max with 3 card !s support (use Gazilli instead)
+
+2H = !cs and !hs, 11--15, without extra shape
+    2S = invitational, 6+ !ss
+    2N = puppet to 3C, either escape or !c signoff
+    3C = invitational with !c support
+    3D = GF quasi-natural 4th suit (passed hand NF 6 card minor canapé)
+    3H = natural, invitational, probably 5!ss + 3!hs
+    3S = forcing
+    4C = Q-Minorwood
+    4D = splinter !h support
+    4HS = to play
+    4N = RKB for !h
+
+** 1H--1S--3S Gazilli
+
+3S = natural, invitational 4--5--2--2 maximum, 15 hcp (a 14 hcp 4--5--2--2 raises 2!s; Gazilli sends the singleton raises through 2!c)
+    3N = serious
+    4H = last train
+
+** 1H--1N Gazilli
+
+2C = Gazilli variant:
+    - minimum 6!hs rebid
+    - extras 6!hs, 6 losers, not worth 3!h rebid
+    - 5--5 medium/max
+    P = gamble, long weak !cs
+    2D = artificial maximum, ~10/11 hcp
+        2H = minimum 6!hs
+            2N = NF, natural invitational
+            3CD = GF, natural (1M--3m with good invite)
+        2S = catchall values semi-balanced
+        2N = 14--15, 6+ !hs, values outside suit
+        3CD = 5--5, natural
+        3H = 14--15, 6+ !hs, 6 losers
+        3N = solid 6 card suit
+    2H = NF preference
+        3CD = 5--5, extras (maybe minimum 5--6), maybe risky
+    2S = artificial 5--5 minors (cannot have !ss)
+    2N = both minors, weak
+    3CD = weak
+    3H = natural, 3 card invite
+2H = !cs and !hs, 11--15, without extra shape
+    2S = artificial, invite impossible major Hx support and !c support
+    2N = puppet to 3C, !d escape or !c signoff
+    3C = invitational with !c support
+    3D = NF, mild invite (use 2N escape with signoff)
+    3HS = invite
+
+** 1S--1N Gazilli
+
+2C = Gazilli variant:
+    - minimum 6!ss rebid
+    - extras 6!ss, 6 losers, not worth 3!s rebid
+    - extras with 4+ !hs
+    - 5--5 medium/max
+    P = gamble, long weak !cs
+    2D = artificial maximum, ~10/11 hcp
+        2H = 14--15 5!ss/6!ss and 4 !hs, 6 losers, not worth 2N rebid
+            3H = invite
+        2S = minimum 6!ss
+            2N = invite
+            3CDH = GF, natural (1M--3x with good invite)
+        2N = 5!s--4!h--2--2, something in doubletons
+        3CD = 5--5, natural
+        3H = 5--5 natural
+        3S = 14--15, 6+ !ss, 6 losers
+        3N = solid 6 card suit
+    2H = 5 cards with 0--1 !ss / 6 cards 2 !ss, weak
+    2S = NF preference
+    2N = both minors, weak
+    3CD = weak
+    3H = invitational, 6+ suit (not quite worth 1S--3H)
+    3S = natural, 3 card invite
+2S = !cs and !ss, 11--15, without extra shape
+    2N = puppet to 3C, !d / !h escape or !c signoff
+    3C = invitational with !c support
+    3DH = NF, mild invite (use 2N escape with signoff)
+    3S = invite
+
 
 * Multi 2D, Weak 2D opener, 5--4+ Major/Minor Weak Openers
 
@@ -290,8 +486,9 @@ mini splinters and showing 6--5 shapely hands (though not in the most natural in
 After 1H--1S we keep 2N as 6--4 with a minor and 3CD rebids as 6--5 hands. No space has been left for direct mini
 splinters even though they are more frequent. Having the jump rebids be shapely hands works with a limited opening
 system to show offensive hands with limited points. In a natural wide ranging strength system Gazilli covers
-the 16+ hands. We do play Gazilli over 1H--1S so it can be used to show a max 14--15 mini-splinter like raise --
-opposite the NF responses opener going to the 3 level in a new suit often makes little sense.
+the 16+ hands. Gazilli over 1H--1S can show a max 14--15 mini-splinter like raise; playing Lisa instead, the 3!s
+invitational raise includes the minor mini-splinter. Opposite the NF responses opener going to the 3 level in a new
+suit often makes little sense.
 
 * Negative Free Bids With Competition
 
@@ -1713,8 +1910,10 @@ card minor).
 5--4--3--1 is common (3rd most likely hand shape at 12.9%) and when we deny a 4 card major it is also
 preemptive. 1N may still have been the best contract at matchpoints, but we may also shut the opponents out of a major.
 
-Aubey Ebenius 2C + 2D openings show 6 cards OR 5--4 minors without a 4 card major. A 5--4--2--2 may still be bid as
-balanced though. It maybe unclear whether to stay in the opened minor or correct to the other minor.
+Auby-Ebenius (AEC, see [below](#Auby-Ebenius Club openings)) 2C + 2D openings show 6+ cards OR 5--4 minors without a 4
+card major, and the 5 card version must be 12--15 with 4 in the other minor, i.e. 5--4--3--1. A 5--4--2--2 may open 1N
+instead. Responder's 2!d enquiry over 2!c (2!h over 2!d) sorts out whether to stay in the opened minor or correct to the
+other minor.
 
 Denying a 4 card major in the 2CD opening puts more load on the 1D opening, so using the 2N opening as intermediate with
 5--5+ minors seems prudent. 2N minors opening loses the more common natural 2N opening and there's a lot of
@@ -1727,6 +1926,77 @@ maybe even more unsure about whether to rescue to a major (hence this style woul
 The responses I've seen over 1D use 1H as a relay, maybe natural, maybe balanced game try or general GF. How this copes
 with competitive pressure is unclear. Unlike most systems the 1D opening includes 6!c or 6!d with some 4cM and a whole
 load of other hands.
+
+** Auby-Ebenius Club openings
+
+From "AEC The Auby-Ebenius Club -- The Uncontested Auction", Fredrik Nyström and Peter Bertheau (2010). zz is their
+control count: A = 3, K = 2, Q = 1. 1st and 2nd seat:
+
+P = 0--12, an uncomfortable 11--12 may pass (4--4--4--1, 5m--4m, 5--5 minors with 2--1)
+1C = 16+ any, or unbalanced / 5M--3--3--2 with 11+ zz, or less with very good playing strength (16 hcp 4--4--4--1 may open 1!d, 16 balanced opens 1N unless favourable)
+1D = 11--15 unbalanced with 4!h/!s and a 5+ minor; or 4--4--4--1 12--15(16); or balanced outside the 1N range (13--15 NV vs V, else 11--13)
+1HS = 10--15, 5--10 zz, 5+ cards (10 hcp 5M--3--3--2 passes), 5M--6m opens the major
+1N = 10--12 NV vs V, else 14--16, balanced or optionally 5m--4om--2--2, even 6m--3--2--2 or 4--4--4--1 / 5m--4--3--1 with a singleton honour
+2CD = 11--15, 5--10 zz, unbalanced 5+ suit without a 4 card major; with only 5 cards 12--15 (6--10 zz) and 4 in the other minor
+2HS = weak 5--9, 6 cards (V vs NV maybe a bad to medium 7 carder)
+2N = 12--15, 5--5+ minors
+3x = natural preempts
+3N = solid 7+ minor, ~3--6 hcp outside, at most one control
+4N = preempt, both minors
+
+- 3rd seat: 3N to play, preempts may be weaker or stronger
+- 4th seat: 1N 15--16, 2!h/!s 9--12 with 6+, 3 level preempts ~13--15 and a good 7 carder
+- must open with 9+ zz on shapes that need 12 hcp (4--4--4--1, 5m--4m, 5--5 minors), otherwise with 8+ zz
+
+2C--
+    2D = enquiry, asks for hand type
+        2H = both minors, 5--10 zz
+        2S = minimum one suiter, 5--8 zz
+        2N = maximum one suiter, 7--10 zz (higher bids also maximum one suiters)
+    2HS = natural, F1, game try plus
+
+The structure hangs together as one piece. 2!c/2!d can deny a 4 card major because 1!d takes the 4 card major with a
+longer minor, and 1!d can afford that because it always has either a 4 card major or a balanced hand. The 5--5 minors
+then need 2N, which AEC can spare because its strong balanced hands go through 1!c and its variable 1N covers the rest.
+
+In the Weak Strong Club those pieces do not transfer together:
+
+- 1!d already holds the 3 suiters and both minors (5--4 / 5--5), so it has no spare room for 6m + 4M hands. Keep our 2!c/2!d
+  with a 6 card minor and a possible 4 card major.
+- 1!c holds the 14--15 balanced hands and 2N is the natural 19--20, so a 5--5 minors 2N opening would push 19--20
+  through the strong 1!c, which is already doing double duty with the weak notrump. Not comfortable or practical; keep
+  the 5--5 minors in 1!d.
+- The piece that can be borrowed on its own is the 5--4--3--1 both minors (3--1 in the majors) opening 2!c/2!d at 12--15.
+  It takes hands out of 1!d rather than pushing any in. Simulated frequency (4 million deals): about 5.5 hands per 1000
+  deals move, 1!d drops from 14.3% to 13.8% of deals and becomes slightly more balanced (hands with a singleton or void
+  26% to 23%), while 2!c/2!d become 12% more frequent and only 89% of them hold a 6 card suit.
+  Simulated, with the notes' enquiry over 2m (its 2!h shows a 4 card major) and the opponents competing only when they
+  have a bid over the opening: with clubs longer it is about level (-0.2 / +1.2 IMPs per 100 boards of these openings,
+  none / both vulnerable), with diamonds longer it loses (-2.5 / -4.3). The 5--4--3--1 hands themselves lose
+  0.5--1.5 per 100 in each hcp band: 1!d--1M--2!c shows the 5--4 and still lets responder stop in 2!c or 2!d, while
+  over a 2!c opening you cannot stop in 2!d (the enquiry) and over 2!d the clubs need 3!c. No reason to move the
+  5--4--3--1; keep it in 1!d.
+  The full AEC change (6m + 4M also opening 1!d, so 2m denies a major) is about level (+1.1 / +0.5 clubs, -0.3 / -0.6
+  diamonds): 1!d finds 4--4 major fits at the one level, but the 2m preempt is lost and a weak responder may leave a
+  6!c hand in 1!d.
+
+Like the 2!h/!s openings, what 2!c/2!d promise could depend on position and vulnerability. The 5--4--3--1 version is mainly
+preemptive (it denies a major and takes away the 1 level), so it fits best non-vulnerable in 1st and 3rd seat, keeping
+the more constructive 1!d (which still finds 1N and 4--4 major fits) vulnerable and in 2nd and 4th seat. AEC itself
+already varies 1N and 1!d by vulnerability and 2!h/!s by seat. The simulation found no vulnerability where the
+5--4--3--1 2!c/2!d clearly pays; seat is not modelled.
+
+AEC's variable 1N (10--12 NV vs V, else 14--16) was simulated for a strong only 1!c system, balanced 11--21 hands
+against AEC's ladder away from favourable (11--13 1!d then 1N, 14--16 1N, 17--19 1!c then 1N, 2N 20--21). A low 1N
+(11--13, or 11--12 with 13--15 going through 1!d) gained about 16--17 IMPs per 100 balanced boards at favourable,
+but lost about 23 at unfavourable and 9 both vulnerable, and was about level when neither side was vulnerable. The swing comes
+from responder's 0--5 hands: the low 1N keeps vulnerable opponents out, but gets doubled when we are vulnerable. So a
+variable notrump, low at favourable only, is the best of these ladders, as AEC plays it. In a weak strong club it
+would push a third balanced range (16--18) through 1!c, a cost the simulation does not cover. The opponents' entry
+and penalty double rules are crude, so the size of the swing is not reliable.
+
+Opening 2N with 19--20 (1!c then 1N 17--18) rather than 20--21 came out about level (+0.4 to -0.7 IMPs per 100). The simulation cannot value 2N's preemption, the lead directing overcalls it stops, or our
+problems after interference over 1!c, all of which favour 2N, so the 2N range stays a judgement call.
 
 
 * 2D Precision Style 3 Suiter
@@ -1745,6 +2015,12 @@ different constructive meanings into the 1!d/2!d openings.
 - The intermediate 2!d opening means 1!d is not for single suiters. So, with competition over 1!d an often defensive
   3 suiter (with no 5 card major) or rarely a 5--5 minors hand are often shapely hands opener is known to have, except for a maximum 6!d + 5!h/!s
   assuming that combination goes into a 1!d opening (it's easy to bid with).
+
+- Simulated against our 2!d = 6+ !ds: the 3 suiter itself does better opening 2!d (+3 to +10 IMPs per 100 of those
+  hands), but it is about four times rarer than the 6 card !d 2!d opener, whose preempt is worth more (about 9--14 per
+  100 of those hands when the opponents can only compete with a bid over the opening; level at par), and our
+  1!d--1M raises (the 2!d good raise and mini-splinters) are worth 0.4--3 per 100 raise boards. Net, about 2--3 IMPs
+  per 1000 deals for keeping 2!d as 6+ !ds; constructively the two are level.
 
 (11)12--15(16) hcp, short !d 3 suiter, 4--4--1--4, 4--4--0--5, 4--3--1--5, or 3--4--1--5
 
@@ -2005,6 +2281,19 @@ Either major, perhaps 5 cards NV or you can be more constructive and only open 6
 on the opponents as partner can pass the 2D opening. As with a normal multi, the stronger hand, the responder is more
 likely to declare.
 
+Against natural weak twos (simulated frequencies, weak only Multi with a 6 card major and 5--10 hcp, 1.5 million
+deals):
+
+- cost: with !ss (half of Multis) the direct seat holds a sound !h overcall (5+ cards, 2 honours, 10--15) about 9% of
+  the time, ~4% of all Multis, and can bid 2!h where a natural 2!s would have forced 3!h or a pass
+- cost: responder holds 3+ support for opener's major only, weak enough to want to preempt, on ~6% of Multis and can't
+  raise at once (with support for both majors, ~16%, pass or correct at the 3/4 level works fine)
+- gain: on 12--15% of Multi deals the defenders hold a hand type that has to wait (a takeout or values hand,
+  depending on their double), and about a quarter of those are raised out of the auction first; plus the general
+  uncertainty over which major
+- so the Multi must win clearly on the defenders' awkward hands; how much those cost them depends on their
+  defence and judgement, which double dummy simulation cannot measure
+
 Playable if a 2H opening is used to show the short !d 3 suiter with 11--15 hcp. These responses assume possible 5
 carders - the 3CD responses look for a fit in the other major with no way to bid constructively in a minor. As with any
 possible 5 card weak two, checking for a fit with your own 5/6 card suit and clarifying whether opener has 5/6 cards is
@@ -2072,6 +2361,16 @@ an aggressive minor suit overcall.
 
 Some may play a 3CD overcall as promising a stop in both majors. Others may use a jump 3HS bid as a stop ask instead of
 a strong jump overcall.
+
+Simulated frequencies against a weak only Multi (6 card major, 5--10 hcp; 1.5 million deals): each double leaves a
+similar sized hand type to pass and act later. Playing the !s double, the balanced 13--15/19+ hand without 4 !ss
+waits (6.6% of Multi deals); playing the values double, the unbalanced opening hand with 4+ !ss waits (5.8%). The
+balanced hand with 4 !ss doubles at once either way (2.8%). In both cases the 4th hand has 3+ card support and at most
+10 hcp, ready to bid 3M pass or correct before we act, about a quarter of the time. So the choice is which waiting
+hand copes better at the 3 level: the shapely takeout hand still doubles 3M comfortably, while the flat 13--15 hand
+risks a double of 3M and has lost the easy penalty that showing values early allows. That leans slightly to the values
+double against a weak only Multi; the !s double's strength is finding the !s fit at once. A double dummy simulation
+cannot separate them, as it doubles their failing contracts perfectly and never shuts us out.
 
 Whatever is played, some hands will just be awkward. Consider how you would handle the auction (2!d)--P--(3!h) with
 your agreements (takeout in of 4th position, or depends on what opener does?).

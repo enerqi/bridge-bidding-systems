@@ -4499,8 +4499,8 @@ differences in costs and benefits. In this variant the 2C rebid shows one of:
 - roughly 17+ hcp strong hand
 - minimum 6 card major rebid, ~11--13 hcp
 
-You could play 16+ hcp for the strong range depending on your style and opening aggression (simulated: 16+ is
-slightly better after 1!h--1!s, about level after 1M--1N). The strong bid is used for
+You could play 16+ hcp for the strong range depending on your style and opening aggression; 16+ is
+slightly better after 1!h--1!s, about level after 1M--1N. The strong bid is used for
 all 17+ hands except for a 1H--1N--2S reverse being a strong 16+ hand with 6+ !hs (showing !ss via 2!c means 5!hs only).
 
 *** Continuations
@@ -4715,6 +4715,13 @@ good trade off.
 How does this fit with playing [Gazilli](#Gazilli - Rebidding Good Hands)? Using 2C to show 18--19 balanced should deny
 a 5 card major, therefore playing Gazilli you open 1H/1S and rebid an artificial 2C with 18--19 balanced. Alternatively,
 you can ignore this style and experiment with opening 5 card majors.
+
+A further gain is that the jump 2N rebid no longer needs to show 18--19 balanced. With Gazilli the 2N rebid after a
+major opening is already free (the strong balanced hands rebid 2C), so the new space is after a minor opening:
+1m--1M--2N and 1m--1N--2N can show something artificial, such as a strong 6--4 judged on playing tricks, a big raise or a
+strong two suiter. A 6--4 2N rebid of that kind is worth having in our own system, and the same should hold here.
+Against that, the Multi 2D that takes the rare strong hands out of 2C costs a little as a weak two (the opponents get a
+cheap 2!h overcall after a !s weak two, and responder cannot raise one major directly).
 
 *** 2C Adjusted
 

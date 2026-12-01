@@ -61,6 +61,8 @@ Takeout style:
   game with 13+ and invite with ~10--12 on their own suit
 - perfect takeout double shapes e.g. 4--4--4--1 maybe light "opening" values, i.e ~10 hcp
 - 11 hcp doubles can be 4--4--3--2 without wasted values
+- over a major opening the double is more disciplined: (1!h)--X promises 4!ss and (1!s)--X promises 4!hs, unless
+  it is a power double (a non-bad 17+, will bid again)
 - a jump in the lower suit or forcing to a higher level implies a two suiter 5--5+ (that doesn't fit into any two suiter overcall convention)
 - concept may also apply to high level bids with limited space like 4N, e.g. (4!s)--4N, or a cue bid showing a two
   suiter when there are 3 unknown suits
@@ -115,7 +117,7 @@ Hand examples:
 
 ** We Open they Interfere Summary
 
-- 2 level simple bids are natural, F1 freebids, 8+ good suit or typical 9/10+, less than invite AFTER SUIT O/C
+- 2 level simple bids are natural, F1 freebids, 8+ good suit or typical 9/10+, less than invite AFTER MAJOR OPENING and SUIT O/C
 - 1N/2x simple bids are transfers AFTER TAKEOUT X
 - 2 level new suit jumps are weak after suit or takeout
 - a 1-under (3M--1) jump is mixed for a major
@@ -128,7 +130,7 @@ Hand examples:
 - 1!c/1!d--(2 level jump) use the [Lebensohl scheme](#1NT Interference and Lebensohl)
 - 1!c/1!d--(1N) use normal constructive [weak 1NT defence](#Opponents open 1NT) as we have no well defined suit
 - 1!h/!s--(1N) 2!c is a good 8--10 raise, 2!d artificial 5--3 other major with 3 card support, 2M natural, 2N usual limit+ raise system
-- Transfer bids after 1!c opening and 1HS O/C (not just over takeout X like 1!d!h!s openers)
+- Transfer bids after 1!c/1!d openings and 1HS O/C (not just over takeout X like 1!h!s openers)
 - Negative doubles to 4!h
 - XX after opponent's takeout double varies: values 10+ for a *major*, but next suit *transfer* after *minor* opening
 - Support doubles by *opener* for partner's *1x major* response and *weak 2x major* response
@@ -141,7 +143,7 @@ Hand examples:
 - 2 minor cue is always Michaels as sitting under any prepared minor
 - 2HS is a standard minimum opening good 6 carder
 - slightly more chance of 4 card suit at the 1 level, e.g. AQJ10/Axxx/xxxx/x or avoiding 1N vulnerable
-- 1N is ~11--14 (maybe 15 over 1!h/!s), use instead of a weak 4 card suit, no stopper guaranteed
+- 1N is ~11--14 NV, ~12--14 VUL (maybe 15 over 1!h/!s), use instead of a weak 4 card suit, no stopper guaranteed
 - X usual takeout, but lighter ~8+ depending on shape
 - jump cue bid is a stopper ask
 - 4x jumps are natural
@@ -500,13 +502,13 @@ Examples:
         2N = natural, invitational
         cue = F1, with Hx major support
         3new = GF
-    2N = F1, 10+ shapely, e.g. 6 card main suit and 4 card side suit, forcing to 3H
+    2N = F1, ~10--11 shapely, e.g. 6 card main suit and 4 card side suit, forcing to 3H
     3x = 8--11, 5--5
     3H = 8--11, excellent 6+ cards main suit (not mandatory with minimum)
 
 (1CD)--1S--2C
     2D = artificial, 12+ hcp
-        2H = forcing, 4 card !h suit (use transfer with 5 cards), e.g. xx KJxx AJx Axxx
+        2H = forcing, 4+ card !h suit, e.g. xx KJxx AJx Axxx
         2S = NF, ~9--11 Hx or real support
         2N = GF waiting, ~12+ hcp
         cue = F1, semi-natural or just forcing
@@ -519,7 +521,7 @@ Examples:
         2N = natural, invitational
         cue = F1, with Hx major support
         3new = GF
-    2N = F1, 10+ shapely, e.g. 6 card main suit and 4 card side suit, forcing to 3S
+    2N = F1, ~10--11 shapely, e.g. 6 card main suit and 4 card side suit, forcing to 3S
     3x = 8--11, 5--5
     3S = 8--11, excellent 6+ cards main suit (not mandatory with minimum)
 
@@ -539,6 +541,8 @@ RE-READ NEXT
 - Is it a standard maximal *competitive* double situation? Competitive X played to 3!s. Double of opponents' raised
   suit, both sides have a fit and game is possible, e.g 1H--(2D)--2H--(3D)--X. Note we have Good-Bad 2N if 4th chimes in
   with 2N by themselves
+- After we have shown a suit (opened !h/!s, overcalled or made a takeout double) and they bid at the 3 level, our double
+  is usually neither of these but a [Relay Lebensohl Double](#Relay Lebensohl Doubles)
 - Is it a standard [*responsive* double](#Responsive Doubles Style) situation showing the other two suits? Responsive X
   played to 3!s. Partner does takeout X or overcalls of opener and then we X the opponents' raise (OBAR). Their raise
   can be artificial.
@@ -582,8 +586,8 @@ Blanket rules apply up to 2!s - if not sure above 2!s assume penalty (others pla
 5. our side made a penalty double or penalty pass
 6. the bid doubled was artificial
 7. partner preempts
-8. our side are in a GF (1!h/!s + 2/1, 1!c--1N/2!s)
-9. our side invites 3N (1!c--2!s)
+8. our side are in a GF (1!h/!s + 2/1, 1!c--2!d/2!h)
+9. our side invites 3N or better (1!c--1N/2!c minor transfers 8+, 1!c--2!s)
 10. our side limits hand with no major (1!c--1N/2!c is no major OR maybe major but already in a GF)
 11. a passed hand doubles their solo rebid, (1H)--P--(P)--X--(2H)--X
 12. our side does a takeout double then doubles a 2 level+ different suit or 2NT+ (so not a responsive double)
@@ -608,9 +612,11 @@ partner should play NT (we have Axx they Qx)
 - Double of most 3 level bids, anything that's not specifically shortage showing, so fit jumps, new suits,
   natural raises or artificial raises. Doubling a shortage implies our own double fit or a very good suit with sacrifice interest
 - A later cue bid or 3N by doubler shows a normal negative double
+- After our 1!h/1!s opening, opener may pass the double for penalty with any four or more of their suit; good trumps
+  are not needed
 - Lebensohl like allowing a distinction between competitive bids and genuine GF new suits / support invitational raises
 
-Note, over 3S double can be competitive relay like, but we initially assume it's asking for a stop (Thrump).
+Over 3!s there is no room for the relay, so double asks for a stop (Thrump).
 
 It's conceivable to play this after we open 1C/1D/1N, but without a known long suit finding a stop or checking for a
 4 card major should be more frequent and useful than just having the option to compete, certainly for IMPs.
@@ -644,18 +650,6 @@ When they open a slam is very unlikely for our side and a penalty double will ra
     3S = natural limit raise
     4S = obstructive, ambiguous strength
 
-*** Optional Extension After 1C Opening or 1D Opening and Raises
-
-Given that a 1C and 1D opening can be ambiguous, the relay double can be extended to auctions such as:
-
-- 1C--(1H)--X--(3H) or any other 3 raise
-- 1C--(2H)--X--(3H)
-- 1C--(1S)--X--(3S)  (mixed thrump / competitive double over 3!s)
-
-Responder has shown a suit and the opponents have raised it to the 3 level. Given that 1C (and less so 1!d) are quite
-vague we can treat opener as having not bid.
-
-
 ** Responsive Doubles Style
 
 A standard responsive double is a form of takeout with focus on the unbid major(s). When partner makes a takeout double
@@ -679,7 +673,7 @@ to allow competing in partner's suit or a different suit.
   but played with [Relay Lebensohl Doubles](#Relay Lebensohl Doubles) 3S is invitational. A hand without a stop and
   limited !s may struggle with this style.
 - (1S)--2H--(3S), in standard style as forced to the 4 level this is a mainly values showing responsive double, but
-  we interpret it as Thrump OR [Relay Lebensohl Doubles](#Relay Lebensohl Doubles)
+  we interpret it as Thrump.
 
 The double is always more value showing as it gets high level, especially over 3!s. At the 4 level we just call our
 double "values" showing instead of responsive.
@@ -706,19 +700,20 @@ When we start with a takeout double:
   major (or less than an invite both majors), so 2N [RLEB](#Reversed Lebensohl RLEB) with both majors + stop and an
   exact invite is possible, though maybe clearer to punt the 3D GF cue
 - (1D)--X--(3D), similar but more pressure. [Relay Lebensohl Doubles](#Relay Lebensohl Doubles) + 3HS invitational.
-  Subject to further refinement, given that doubler may not have both majors. Perhaps double 3+ both majors + 3HS with 5
-  cards invitational is better.
+  Doubler may not have both majors, so with 6--8 compete in a major only with 5+ cards.
 
 Takeout over a major:
 
-- (1M)--X--(2M), no promise of a 5 card other major by doubler. [RLEB](#Reversed Lebensohl RLEB) is on here. Double can
-  show values with 4 card major support instead of maybe values and minors (similar to doubles after interference over
-  1NT). Bidding the other major directly or via Lebensohl at the 3 level should indicate 5 cards
+- (1M)--X--(2M), no promise of a 5 card other major by doubler. [RLEB](#Reversed Lebensohl RLEB) is on here. Double shows
+  values, maybe with the minors (similar to doubles after interference over 1NT). Bidding the other major directly or via
+  Lebensohl at the 3 level should indicate 5 cards
+- Over (1H)--X--(2H), 2!s shows 5 (or a good 4) !ss and double denies four !ss. Over (1S)--X--(2S) double may hold four
+  !hs, as there is no cheap 3!h
 - (1H)--X--(3H), [Relay Lebensohl Doubles](#Relay Lebensohl Doubles) + 3S invitational. Given that a takeout double is
   not as wide ranging as an overcall the standard alternative with double as "values", a competitive 3S and
   no invitational bid is reasonable
-- (1S)--X--(3S), double is Thrump OR [Relay Lebensohl Doubles](#Relay Lebensohl Doubles). Unsure of !h length, the
-  alternative standard double showing values (with 5!hs would probably just bid 4H) is reasonable.
+- (1S)--X--(3S), double is Thrump. Unsure of !h length, the alternative standard double showing values (with 5!hs
+  would probably just bid 4H) is reasonable.
 
 
 ** Activity Doubles and Splinters
@@ -965,14 +960,15 @@ With limited strength may want to hide distribution information and just bid the
 **** (1C)--X
 
 (1C)--X = Takeout
-    1D = usually 5+!ds (unless no 3 card major), playing offshape 4--4 major takeouts
-    1HS = rarely 3 cards with only 4!ds
-    1N = natural ~8--11
+    1D = no 4 card major, 3+!ds (a weak hand bids 1!d rather than a 3 card major), playing offshape 4--4 major takeouts
+    1HS = 4+ cards, ~0--11: with 8--11 bid the 4 card major rather than 1N (simulated: the major partscore beats 1N)
+        2M = 4 card support and ~16--17, a minimum passes (simulated: raising from 14--15 or by loser count loses)
+    1N = natural ~8--11, no 4 card major
         2D = to play, shape, improving the contract, must GF cue bid or jump (invitational) to show stronger minor hand
         2HS = normal, stronger than 1!h overcall
         (2C) = re-compete
             2D = shape, improving the contract
-            2HS = normal, stronger than 1!s overcall
+            2HS = normal, stronger than a one level overcall
     2C = cue 4--4 majors or strong, forcing, will rebid, not GF
     2DHS = ~8--11 5+ suit
       2N = GF, waiting
@@ -985,7 +981,8 @@ With limited strength may want to hide distribution information and just bid the
         2D = NF, play attempt e.g. 4--3--5--1
     CueOver = natural, sitting over
     3C = forcing hand cue, often !ds
-    3HS = invitational, 5+ card suit
+    3H = invitational, 5+ card suit (over 1!s: a single jump, as 2!h is limited)
+    3S = obstructive (over 1!h: a double jump)
 
 (1C)--X--(XX)
     pass = nothing to say, maybe quite strong
@@ -994,7 +991,7 @@ With limited strength may want to hide distribution information and just bid the
 (1C)--X--(1N)
     X = 4--4+ two suiter, including a major
 
-(1C)--X--(2x+)
+(1C)--X--(2x)
     X = penalty
 
 (1C)--X--(2N)
@@ -1008,8 +1005,15 @@ With limited strength may want to hide distribution information and just bid the
     X = [responsive](#Responsive Doubles Style) maybe one major
     others = [RLEB over 2C](#Reversed Lebensohl RLEB)
 
-(1C)--X--(3x)
-    X = [Relay competitive double](#Relay Lebensohl Doubles)
+(1C)--X--(3CDH)
+    X = [Relay competitive double](#Relay Lebensohl Doubles); over a raise 6--8 competes in a major only with 5+ cards (simulated: four loses)
+    3HS = invitational, 5+ cards
+    3N = to play, stopper
+    4HS = to play (over 3!h, 4!h is the cue bid)
+    4CueOver = GF, both majors or slam interest
+
+(1C)--X--(3S)
+    X = stop ask (Thrump) or responsive values, much the same after their 3!s; the doubler is assumed to hold some !hs (unless a power double), so with 5 !hs bid 4!h instead
 
 
 **** (1C)--Overcall
@@ -1063,7 +1067,7 @@ With limited strength may want to hide distribution information and just bid the
         4C = splinter
         4D = fit jump (no 3D fit jump available)
         4M = non-cooperative vague strength as responder passed
-    1N = usual ~15--18, maybe long !d, beware downgrade too many honours/length in the opponent's suit
+    1N = usual ~15--18 (14 at favourable vulnerability with partner unpassed), maybe long !d
         bid = system on
         2S = range ask or !c transfer, note !c transfer is shortage showing over natural 1!c
         (any)
@@ -1136,7 +1140,8 @@ With limited strength may want to hide distribution information and just bid the
     3C = mixed raise
     3x = invitational, 6+ new suit
     3S = (advancing 1!h) fit jump
-    4CD = fit jump
+    4C = splinter
+    4D = fit jump
 
 (1C)--1D--(1N)
     X = values ~9+, maybe moderate NF support
@@ -1144,10 +1149,9 @@ With limited strength may want to hide distribution information and just bid the
     2D = natural raise, ~6--10
     2HS = NF
     2N = invitational plus raise
-    3C = mixed raise
+    3C = splinter, long !ds (mixed raise has less value when looking for 5!c/5!d)
     3D = [cooperative](#HCR cue bids and 2N Raise in Competition)
     3HS = invitational, 6+ good new suit
-    4C = splinter
     4D = distributional preempt
     4HS = to play
 
@@ -1191,7 +1195,7 @@ With limited strength may want to hide distribution information and just bid the
     2Y = new suit, NF, often ~8--12 maybe 6--12 but expect a 12+ overcaller to bid on
     2N = [invitational plus support](#HCR cue bids and 2N Raise in Competition)
     3C = HCR, not as good as 2N (no room for jump mixed raise)
-    3D = invitational, 6+ new suit
+    3D = new suit, NF, often ~8--12 maybe 6--12 but expect a 12+ overcaller to bid on
     3M = [cooperative](#HCR cue bids and 2N Raise in Competition)
     3HS = other major invitational, 6+ new suit
     4C = splinter
@@ -1240,10 +1244,11 @@ With limited strength may want to hide distribution information and just bid the
     1HS = maybe 4 card avoiding 1NT
       (X) = reopening
           any = as 1D--(1M)--X (transfers)
-    1N = 11--14
+    1N = 11--14 NV, 12--14 VUL
     2C = Michaels
     2DHS = natural ~10--13
     2N = 18--20 natural
+    3C = jump cue bid, stopper ask
     3x = natural intermediate
     4x = natural
 
@@ -1253,13 +1258,14 @@ With limited strength may want to hide distribution information and just bid the
 **** (1D)--X
 
 (1D)--X = Takeout
-    1HS = rarely 3 cards with only 4!cs
-    1N = natural ~8--11
+    1HS = 4+ cards, ~0--11: with 8--11 bid the 4 card major rather than 1N; rarely 3 cards with only 4!cs (weak)
+        2M = 4 card support and ~16--17, a minimum passes (simulated: raising from 14--15 or by loser count loses)
+    1N = natural ~8--11, no 4 card major
         2C = to play, shape, improving the contract, must GF cue bid or jump (invitational) to show stronger minor hand
         2HS = normal, stronger than 1!h overcall
         (2D) = re-compete
             3C = shape, improving the contract
-            3HS = normal, stronger than 1!s overcall
+            3HS = normal, stronger than a one level overcall
     2C = usually 5+!cs (unless no 3 card major), playing offshape 4--4 major takeouts
     2D = cue 4--4 majors or strong, forcing, will rebid, not GF
     2HS = ~8--11 5+ suit
@@ -1273,7 +1279,8 @@ With limited strength may want to hide distribution information and just bid the
         3C = NF, play attempt
     CueOver = natural, sitting over
     3D = forcing hand cue, often !cs
-    3HS = obstructive
+    3H = invitational, 5+ card suit (over 1!s: a single jump, as 2!h is limited)
+    3S = obstructive (over 1!h: a double jump)
 
 (1D)--X--(XX)
     pass = nothing to say, maybe quite strong
@@ -1283,7 +1290,7 @@ With limited strength may want to hide distribution information and just bid the
 (1D)--X--(1N)
     X = 4--4+ two suiter, at least one major
 
-(1D)--X--(2x+)
+(1D)--X--(2x)
     X = penalty
 
 (1D)--X--(2N)
@@ -1297,8 +1304,15 @@ With limited strength may want to hide distribution information and just bid the
     X = [responsive](#Responsive Doubles Style) maybe one major
     others = [RLEB over 2D](#Reversed Lebensohl RLEB)
 
-(1D)--X--(3x)
-    X = [Relay competitive double](#Relay Lebensohl Doubles)
+(1D)--X--(3CDH)
+    X = [Relay competitive double](#Relay Lebensohl Doubles); over a raise 6--8 competes in a major only with 5+ cards (simulated: four loses)
+    3HS = invitational, 5+ cards
+    3N = to play, stopper
+    4HS = to play (over 3!h, 4!h is the cue bid)
+    4CueOver = GF, both majors or slam interest
+
+(1D)--X--(3S)
+    X = stop ask (Thrump) or responsive values, much the same after their 3!s; the doubler is assumed to hold some !hs (unless a power double), so with 5 !hs bid 4!h instead
 
 
 **** (1D)--Overcall
@@ -1340,7 +1354,7 @@ With limited strength may want to hide distribution information and just bid the
         4C = fit jump
         4D = splinter
         4M = non-cooperative vague strength as responder passed
-    1N = usual ~15--18, maybe long !c, beware downgrade too many honours/length in the opponent's suit
+    1N = usual ~15--18 (14 at favourable vulnerability with partner unpassed), maybe long !c
       bid = system on
       2N = !d transfer, note over natural !d shows shortage
       (any)
@@ -1424,22 +1438,21 @@ With limited strength may want to hide distribution information and just bid the
     3D = mixed raise
     3M = [cooperative](#HCR cue bids and 2N Raise in Competition)
     3H = (over 1!s overcall) invitational, 6+ new suit
-    3S = (over 1!h overcall) fit jump
-    3oM = fit jump
-    4CD = splinter
+    3S = (over 1!h overcall) invitational, 6+ new suit
+    4C = fit jump
+    4D = splinter
 
 (1D)--1HS--(higher)
     X = values ~9+, maybe moderate NF support
     2D = cue, HCR, not as good as 2N
     2M = natural raise, ~6--10
     2Y = new suit, NF, often ~8--12 maybe 6--12 but expect a 12+ overcaller to bid on
-    2S = (after 1H overcall) NF, ~10--12 and good 6 card suit
     2N = [invitational plus support](#HCR cue bids and 2N Raise in Competition)
     3C = invitational, 6+ suit
     3D = mixed raise, ~7--9 hcp / 10--12 total points, 4 card support
     3M = [cooperative](#HCR cue bids and 2N Raise in Competition)
     3H = (over 1!s overcall) invitational, 6+ new suit
-    3S = (over 1!h overcall) fit jump
+    3S = (over 1!h overcall) invitational, 6+ new suit
     4C = fit jump
     4D = splinter
 
@@ -1452,7 +1465,7 @@ With limited strength may want to hide distribution information and just bid the
     3D = HCR, not as good as 2N (no room for jump mixed raise)
     3M = [cooperative](#HCR cue bids and 2N Raise in Competition)
     3H = (over 1!s overcall) invitational, 6+ new suit
-    3S = (over 1!h overcall) fit jump
+    3S = (over 1!h overcall) invitational, 6+ new suit
     4C = fit jump
     4D = splinter
 
@@ -1483,7 +1496,7 @@ With limited strength may want to hide distribution information and just bid the
         2D = longest major ask
     2D = Michaels, both majors
     2N = Unusual (3 unbid suits so not better Michaels), !hs + !cs
-    3D = Majors, *strong* (even over 1M from 3rd hand)
+    3D = Majors, *strong*
 
 (1D)--P--(2D)
     any = as [Opponents weak 2D](#Opponents open Weak 2D 2H 2S)
@@ -1499,10 +1512,11 @@ With limited strength may want to hide distribution information and just bid the
     1HS = maybe 4 card avoiding 1NT
       (X) = reopening
         any = as 1D--(1M)--X (transfers)
-    1N = 11--14
+    1N = 11--14 NV, 12--14 VUL
     2D = Michaels
     2HS = natural ~10--13
     2N = 18--20 natural
+    3D = jump cue bid, stopper ask
     3x = natural intermediate
     4x = natural
 
@@ -1512,13 +1526,14 @@ With limited strength may want to hide distribution information and just bid the
 **** (1H)--X
 
 (1H)--X = Takeout
-    1N = natural ~8--11
+    1S = natural, 4+ cards, up to ~9 (8--9 with 5+ jumps to 2!s, 10--11 with four cue bids)
+    1N = natural ~8--11, denies 4!ss (simulated: with four spades 1!s or the cue beats 1N)
         2CD = to play, shape, improving the contract, must GF cue bid or jump (invitational) to show stronger minor hand
         2S = normal, stronger than 1!s overcall
         (2H) = re-compete
             3CD = shape, improving the contract
             3S = normal, stronger than 1!s overcall
-    2H = strong, forcing, will rebid, not GF
+    2H = strong, forcing, will rebid, not GF; also any 10--11 with 4!ss (simulated: the cue beats 1!s)
     2S = ~8--11 5+ suit
       2N = GF, waiting
     3CD = ~12--14
@@ -1539,7 +1554,7 @@ With limited strength may want to hide distribution information and just bid the
 (1H)--X--(1N)
     X = 4--4+ two suiter, including !ss
 
-(1H)--X--(2x+)
+(1H)--X--(2x)
     X = penalty
 
 (1H)--X--(2N)
@@ -1551,9 +1566,9 @@ With limited strength may want to hide distribution information and just bid the
     X = [responsive](#Responsive Doubles Style) denies !ss or [Relay over 3!H](#Relay Lebensohl Doubles)
     2S = 5+ !s suit (possibly 4 card e.g. AKJ9)
     Others = [RLEB over 2H](#Reversed Lebensohl RLEB)
-    3S = co-operative over (3!h)
+    3S = invitational over (3!h)
 
-(1H)--X--(3x)
+(1H)--X--(3CDH)
     X = [Relay competitive double](#Relay Lebensohl Doubles)
 
 (1H)--any--(cue) HCR typically
@@ -1582,7 +1597,7 @@ With limited strength may want to hide distribution information and just bid the
     4CD = fit jumps
     4H = splinter
     4S = obstructive wide range, non-cooperative as responder passed
-1N = usual ~15--18, beware downgrade too many honours/length in the opponent's suit
+1N = usual ~15--18 (14 at favourable vulnerability with partner unpassed)
       bid = system on
       2D = !h shortage (transfer to their suit)
       (any)
@@ -1614,7 +1629,7 @@ With limited strength may want to hide distribution information and just bid the
     3C = natural, invitational
     3H = splinter
     3S = fit jump
-    4CD = fit jump
+    4C = fit jump
 2CD = normal overcall, virtually deny !ss
     (2H) = opponents raise
         2S = natural, decent 6+ cards
@@ -1677,12 +1692,11 @@ With limited strength may want to hide distribution information and just bid the
     2D = transfer HCR ~11+ support points, 3+ card support
     2H = transfer raise, ~8--10 total points, 3 cards, worse than mixed raise
     2S = natural, very weak, ~4--7 useful support points
-    2S = (after 1H overcall) NF, ~10--12 and good 6 card suit
     2N = [invitational plus support](#HCR cue bids and 2N Raise in Competition)
-    3CD = fit jump
+    3CD = invitational, 6+ new suit
     3H = mixed raise
     3S = preempt, 4+ cards, ~4--7
-    3x = invitational, 6+ new suit
+    4CD = fit jump
 
 (1H)--1S--(higher) = 2 level+ bids, raise or new suit
     X = values 9+
@@ -1720,12 +1734,18 @@ With limited strength may want to hide distribution information and just bid the
     2N = invitational plus raise
     Cue = force, maybe stop looking or strong HCR
 
-(1H)--suit--(3x)
+(1H)--suit--(3CDH)
     X = [relay, Lebensohl like](#Relay Lebensohl Doubles)
+
+(1S)--suit--(3CDH)
+    X = [relay, Lebensohl like](#Relay Lebensohl Doubles)
+
+(1S)--2H--(3S)
+    X = stop ask (Thrump)
 
 (1H)--1S--(3H)
     X = [relay, Lebensohl like](#Relay Lebensohl Doubles)
-    3S = competitive
+    3S = invitational (a competitive raise doubles, then passes 3!s)
 
 (1H)--1S--(4H)
     X = general values
@@ -1791,10 +1811,11 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
     1S = maybe 4 card avoiding 1NT
       (X) = reopening
           any = as 1D--(1M)--X (transfers)
-    1N = 11--14
+    1N = 11--14 NV, 12--14 VUL
     2H = Michaels
     2S = natural ~10--13
     2N = 18--20 natural
+    3H = jump cue bid, stopper ask
     3x = natural intermediate
     4x = natural
 
@@ -1804,12 +1825,13 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
 **** (1S)--X
 
 (1S)--X = Takeout
-    1N = natural ~8--11
+    1N = natural ~8--11, denies 4!hs (simulated: with four hearts 2!h or the cue beats 1N)
         2CD = to play, shape, improving the contract, must GF cue bid or jump (invitational) to show stronger minor hand
-        2H = normal, stronger than 1!h overcall
+        2H = normal, stronger than 2!h overcall
         (2S) = re-compete
             3CD = shape, improving the contract
-            3H = normal, stronger than 1!s overcall
+            3H = normal, stronger than 2!h overcall
+    2H = natural, 4+ cards, up to ~9 (7--9 with 5+ jumps to 3!h, 10--11 cue bids 2!s)
     2S = strong, forcing, invite plus, will rebid, not GF
         2N = artificial F1, 4!hs exactly, any strength
         3C = NF, natural, without 4!hs
@@ -1819,7 +1841,7 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
         3N = natural, ~18--20
         4CD = GF, 5(6)+ minor
     3CD = ~12--14
-    3H = invitational ~10--11 (not double jump, so not ~6--8), usually 5 cards as 4 card invite can use 2!s cue
+    3H = ~7--9, 5+ cards (10--11 cue bids 2!s whatever the length) (simulated: beats 2!h with 7--9 and the 10--11 jump; a 4-card jump loses)
 
 (1S)--X--(XX)
     pass = nothing to say, maybe quite strong
@@ -1828,7 +1850,7 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
 (1S)--X--(1N)
     X = 4--4+ two suiter, including !hs
 
-(1S)--X--(2x+)
+(1S)--X--(2x)
     X = penalty
 
 (1S)--X--(2N)
@@ -1869,7 +1891,7 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
 (1S)
     1N = passed hand 5--5+ !h + minor, weaker than 2!s overcall
         !c+/!d+ = pass/correct, any level
-    1N = usual ~15--18, beware downgrade too many honours/length in the opponent's suit
+    1N = usual ~15--18 (14 at favourable vulnerability with partner unpassed)
         bid = system on
         2H = !s shortage (transfer to their suit)
         (any)
@@ -1908,7 +1930,7 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
             3S = splinter
             4CD = fit jump
         (3S) = competitive or invite
-            Dbl = Thrump primarily stop interested, but maybe relay competitive
+            Dbl = Thrump primarily stop interested
                 3N = stop
                     4CD = competitive, to play
                     4H = competitive
@@ -1923,7 +1945,7 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
         3H = to play
         3S = good 4!h bid, offensive e.g. !s shortage
         (3S) = competitive or invite
-            Dbl = Thrump primarily stop interested, but maybe relay competitive
+            Dbl = Thrump primarily stop interested
                 3N = stop
                     4CD = competitive, to play
             3N = to play
@@ -1986,7 +2008,7 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
 (1S)--P--(1N)
     2CD = natural, maybe 4 card !h suit with 6 card minor hoping to bid !h later
     2S = Michaels !hs + minor
-    2N = Unusual (3 unbid suits so not better Michaels)
+    2N = Unusual (3 unbid suits so not better Michaels), !cs + !ds
     3CD = normal jump overcall
 
 (1S)--P--(2CD)
@@ -2021,9 +2043,10 @@ When we - takeout doubler and advancer have PASSED (or just 2N bidder) it's also
 [Summary](#4th balancing of 1x openings)
 
 (1S)--P--(P)
-    1N = 11--14
+    1N = 11--14 NV, 12--14 VUL
     2S = Michaels
     2N = 18--20 natural
+    3S = jump cue bid, stopper ask
     3x = natural intermediate
     4x = natural
 
@@ -2228,7 +2251,7 @@ As [1NT Interference and Lebensohl](#1NT Interference and Lebensohl)
     2DHS = natural
         2x = NF
         3x = forcing
-    2N = 16--19, with system on
+    2N = 16--18, with system on
     3C = majors, any strength
     3DHS = natural, strong
     4C = !ds + !hs, GF
@@ -2285,7 +2308,7 @@ Frequently the Weak 2!d, or a standard strong 2C. Treat as [weak 2D defence](#Op
     2HS = natural, decent 5--6 card suit
         2N = natural
         3x = NF, invitational, ~7--11, no support
-    2N = natural, 16-18 balanced. Could have 4 card !h/!s, NT scheme follows.
+    2N = natural, 16--18 balanced. Could have 4 card !h/!s, NT scheme follows.
     3C = natural
 
 * Opponents open Artificial Strong 2C 2D
@@ -2373,7 +2396,7 @@ Treat as an [intermediate 2C](#Opponents open Intermediate 2C) opening, with car
         oM = other major is artificial, major HCR
         3M = roughly good 2 raise, shapely
         2N = natural
-    2N = 16--19 NT
+    2N = 16--18 NT
     3CD = natural, opening bid or better
     3HS = natural, strong
     3N = natural
@@ -2451,7 +2474,9 @@ Treat as an [intermediate 2C](#Opponents open Intermediate 2C) opening, with car
 - Balance overcall strength with vulnerability, length in their suit and overall shape
 - Shortage in their suit can be more aggressive, as partner may struggle to bid
 - 3M Strong jump overcalls
-- Leaping michaels
+- Michaels cue bid counted in losers rather than hcp, ~6 losers or better; over 2!h it can be lighter than over 2!s
+  as 3!s is still available
+- Leaping michaels GF, ~4 losers or fewer (a good 4½), whatever the hcp, the values being in the two suits
 
 Advancing partner's single suited overcall:
 
@@ -2459,7 +2484,7 @@ Advancing partner's single suited overcall:
 - 4N RKB. A HCR maybe used to control bid before hand
 
 (2D)
-    X = both majors takeout
+    X = takeout, one or both majors (simulated: passing a one-major hand loses heavily)
         any = [Weak 2D Lebensohl system](#Better Minor Lebensohl)
     2HS = natural, decent 5--6 card suit
         2N = natural
@@ -2497,10 +2522,10 @@ Advancing partner's single suited overcall:
     2S = natural
         2N = natural
         4CD = fit jump
-    2N = natural, 16-18 balanced. Could have 4/5 card !s, NT scheme follows.
+    2N = natural, 16--18 balanced. Could have 4/5 card !s, NT scheme follows.
     3CD = natural
         4D = (over 3C) fit jump
-    3H = michaels !s + minor, limited wide range
+    3H = michaels !s + minor, wide range, ~6 losers or better, can be lighter (3!s still available)
         3S = to play
         3N = to play
         4C = pass/correct
@@ -2510,7 +2535,7 @@ Advancing partner's single suited overcall:
         4N = strong, minor ask
             5HS = good !c/!d extras
     3S = natural, strong, ~16--18
-    4C = !cs + !ss, GF
+    4C = !cs + !ss, GF, ~4 losers or fewer
         4D = !ds, natural forcing, own suit
         4H = !c flag, above normal Redwood ask, but 3 steps available, so normal Auto RKB
             4S = 1/4
@@ -2522,7 +2547,7 @@ Advancing partner's single suited overcall:
         5C = to play
         5D = natural jump new suit, self-sufficient, slam interest
         5H = EKB
-    4D = !ds + !ss, GF
+    4D = !ds + !ss, GF, ~4 losers or fewer
         4H = !d flag, Auto RKB
             4S = 1/4
             4N = 3/0
@@ -2541,7 +2566,8 @@ Advancing partner's single suited overcall:
     5CD = natural, roughly 4 level strong jump overcall values
 
 (2H)--X--(3!h)
-    X = responsive, values, !s length unknown
+    X = [relay, Lebensohl like](#Relay Lebensohl Doubles)
+    3S = invitational
     4H = 4 card !s suit and a minor
 
 (2H)--P--(3!h)
@@ -2553,10 +2579,10 @@ Advancing partner's single suited overcall:
 (2S)
     X = takeout
         any = [Lebensohl system](#1NT Interference and Lebensohl)
-    2N = natural, 16-18 balanced. Could have 4/5 card !s, NT scheme follows.
+    2N = natural, 16--18 balanced. Could have 4/5 card !s, NT scheme follows.
     3CDH = natural
         4D = (over 3C) fit jump
-    3S = michaels !hs + minor, limited wide range
+    3S = michaels !hs + minor, forces to 3N/4 level, ~6 losers or better, a little sounder than over 2!h
         3N = to play
         4C = pass/correct
         4D = good 4!h bid
@@ -2570,7 +2596,7 @@ Advancing partner's single suited overcall:
             5C = pass/correct
             5D = good 5H bid, offensive e.g. !s singleton
             5H = competitive
-    4C = !cs + !hs, GF
+    4C = !cs + !hs, GF, ~4 losers or fewer
         4D = !c flag, Auto RKB
             4H = 1/4
             4S = 3/0 etc.
@@ -2578,7 +2604,7 @@ Advancing partner's single suited overcall:
         4N = !h RKB
         5C = to play
         5D = natural jump new suit, self-sufficient, slam interest
-    4D = !ds + !hs, GF
+    4D = !ds + !hs, GF, ~4 losers or fewer
         4H = to play
         4S = !d flag, Auto RKB
             4N = 1/4
@@ -2598,7 +2624,7 @@ Advancing partner's single suited overcall:
     any = as [Opponents open 3S](#Opponents open 3CDHS)
 
 (2S)--X--(3!s)
-    X = responsive, values, !h length unknown
+    X = stop ask (Thrump) or responsive values, much the same after their 3!s; the doubler is assumed to hold some !hs (unless a power double), so with 5 !hs bid 4!h instead
     4H = competitive
 
 (2S)--X--(4!s)
@@ -2671,7 +2697,7 @@ OR
     X = light !h takeout
         any = [Lebensohl, usual weak two defence](#1NT Interference and Lebensohl)
     2S/3S = natural normal/strong
-    2N = natural, ~16--19
+    2N = natural, ~16--18
         3CD = weak, natural (stayman or !h transfers inappropriate here)
         others = [2NT system](#2NT Opening)
     3CD = natural, decent for vulnerability
@@ -2747,7 +2773,7 @@ Advancing partner's single suited overcall:
 (3D)
     3N = natural, ~16+
       any = natural
-    4C = !cs + major, NF non-leaping
+    4C = !cs + major, NF non-leaping, ~6 losers or better
         4D = major ask
         4HS = to play
         4N = !c RKB, no known major, no space for Redwood
@@ -2772,13 +2798,13 @@ Advancing partner's single suited overcall:
                 5C = minors escape
         4S = to play
         4N = !s RKB
-    4C = !cs + !ss, NF non-leaping
+    4C = !cs + !ss, NF non-leaping, ~6 losers or better (simulated: beats a ~4 loser floor and the natural 3!s)
         4DH = !s/!c slam try
         4S = to play
         5C = to play
         5D = natural jump new suit, self-sufficient, slam interest
         5H = !s EKB
-    4D = !ds + !ss, NF non-leaping
+    4D = !ds + !ss, NF non-leaping, ~6 losers or better
         4H = !s slam try
         4S = to play
         5C = !d slam try
@@ -2801,14 +2827,14 @@ Advancing partner's single suited overcall:
     Dbl = takeout
         4S = !h slam try
         4N = quantitative
-    4C = !cs + !hs, NF non-leaping
+    4C = !cs + !hs, NF non-leaping, ~6 losers or better, a little lighter than over 3!h (simulated: beats a ~4 loser floor and the natural 4!h)
         4D = !h slam try
         4H = to play
         4S = !c slam try
         5C = to play
         5D = natural jump new suit, self-sufficient, slam interest
         5S = !h EKB
-    4D = !ds + !hs, NF non-leaping
+    4D = !ds + !hs, NF non-leaping, ~6 losers or better
         4H = to play
         4S = !h slam try
         5C = !d slam try
@@ -2864,8 +2890,18 @@ Advancing partner's single suited overcall:
 
 (4CD)
     X = takeout
+        4HS = to play; with both majors bid 4!h, a doubler with !ss converts to 4!s (same level)
+        4N = two-suited slam try, usually both majors: doubler bids its better major at the 5 level, or 6 with a fit and a maximum
+        cue = strong one-suited slam try
+        5N = pick a slam
     4N = natural
     Cue = 2 suited, unspecified over 4!c and both majors over 4!d
+
+(4CD)--X--(5CD)
+    pass = NF
+    X = values, mostly to defend
+    5x = natural, to play
+    5N = pick a slam
 
 * Opponents open 4CD SAT/Namyats
 
@@ -2910,9 +2946,23 @@ Advancing partner's single suited overcall:
 - game is NF play suggestion
 - 4N RKB
 
+Advancing partner's double:
+
+- pass for penalty is normal, and always with three or more of their trumps
+- with two or fewer of their trumps, when we are vulnerable and they are not, pull a long hand: a 7+ card suit, or 11+ hcp
+  with a 6+ card suit or 5--5. With two trumps this is clear over 4!h, marginal over 4!s
+- over (4!h)--X with at most one !h also pull with any 5+ card suit, except when they are vulnerable and we are not. Four
+  !ss alone are no reason to bid 4!s
+- over (4!s)--X otherwise pass, even with a singleton !s, as the double is often three trumps
+
 (4H)
     P = usually weak, maybe good defensively
     X = takeout
+        P = penalty, normal and always with 3+ !hs (simulated); when to pull with fewer, see the advancing notes above
+        4S = to play
+        4N = two places to play, usually the minors (not RKB: no suit agreed)
+        5CD = natural, to play
+        5H = strong slam try, spades or a strong two-suiter; doubler bids 6!s with 4!ss and a maximum
     4S = natural, wide hand variety
     4N = takeout, minors
     5CD = natural, maybe sacrifice at good vulnerability
@@ -2921,7 +2971,16 @@ Advancing partner's single suited overcall:
 (4S)
     P = usually weak, maybe good defensively
     X = values, expect to defend unless partner extra offense
+        P = normal, even with a singleton !s; with 0--2 !ss pull only when we are vulnerable and they are not, with a long hand as in the notes above (simulated)
+        4N = two places to play: minors, or !hs + minor (doubler bids 5!c, advancer corrects)
+        5CDH = natural, to play
+        5S = strong slam try
     4N = takeout, 2 suiter emphasis
+
+(4HS)--X--(5HS)
+    pass = NF
+    X = values, mostly to defend
+    5N = pick a slam
 
 * Opponents open 5CD
 

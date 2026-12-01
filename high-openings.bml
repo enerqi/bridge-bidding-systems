@@ -7,6 +7,10 @@
   stoppers. Suit expected to run with 0--1 loser opposite Hx (on normal percentage breaks) OR 1--2 losers if have side
   entry (Ace or King). E.g. AK109xx with no side entry OR KQ109xx, KJ109xx with side A/K. 6 or 7 cards does not matter,
   run potential and entries v.s. Hx does matter
+- 3D simulated (against passing, with the opponents competing to par): the suit rule matters most, as opening any 6 card
+  suit costs ~5 IMPs per 100 openings non vulnerable and ~26 vulnerable. Non vulnerable the rule as written is right.
+  Vulnerable also want a singleton or void (~5 IMPs per 100 better): a side entry alone is not enough. Points matter
+  little within ~4--9 once the suit qualifies
 
 3C
     (Dbl)

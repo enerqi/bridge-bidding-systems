@@ -5,13 +5,13 @@
 2!c = 10+--15 hcp, 6+ card !c suit. Maybe leading directing 5 card !c suit in 3rd.
 
 - good 10 hcp only, working honours
-- By judgement, open 1!c with 5--4--2--2, 5!c + 4 card major and (13)--15.
+- By judgement, open 1!c with 5--4--2--2, 5!c + 4 card major and 14--15.
 - By judgement, Open 1!c with 6--3--2--2 semi-balanced max without 2/3 top honours
 - Open 1!d with 5--4--2--2 and both minors, by judgement possibly 1!c with honours in the doubletons and (13)--15.
 - By judgement, Open 1NT with 5--4--2--2, 5!c + 4 card major and 16 hcp, possibly with 17--18 aswell.
 - Open 1!d with 5!c and a two or three suiter without a 5 card major
 - 6!c and 5!d (probably a maximum) may choose to open 1!d to use the extra bidding space
-- 6!c and 5!h/!s minimum may by judgement show a 5--5 hand opening 1!h/1!s before showing !cs
+- 6!c and 5!h/!s too weak for 2!c (9, poor 10) may open 1!h/1!s and bid like a 5--5 hand (2!c rebid, never a jump)
 
 Responding:
 
@@ -174,7 +174,7 @@ Responding:
 
 *** 2D enquiry
 
-- "minimum" openers are typically 7 losers and "maximums" 6 losers
+- "maximum" is 13--15 hcp, "minimum" 11--12 hcp, "sub-minimum" a good 10
 
 2H = [any major, any strength](#2C--2D--2H)
 2S = [no major, max with shortage OR minimum (not sub-minimum) with 2/3 top !c honours](#2C--2D--2S)
@@ -316,7 +316,7 @@ Responding:
 
 *** 2C--2D--3C+
 
-3C = no 4 card major, (sub)minimum, unless sub-minimum not 2 top 3 !c honours
+3C = no 4 card major: minimum without 2 of the top 3 !c honours, or any sub-minimum
     3D = !c slam try
         3HS = shortage
             3N = NF, opener can bid more with extra shape
