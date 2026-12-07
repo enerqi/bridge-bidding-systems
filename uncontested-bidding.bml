@@ -1097,7 +1097,7 @@ By responder example:
 * 1H Opening
 
 - rule 19, but can downgrade some 10 hcp hands
-- a minimum 5!h and 6!c/!d may show a 5--5 hand bidding !h first
+- a 5!h and 6!c/!d opens 1!h only at 9--10 hcp, then bids like a 5--5 (no jump rebid)
 - playing tricks (PT) for a long suit hand: count the long suit opposite a small singleton with a normal break of the
   missing cards (the most likely split: 4--2 with six missing, 3--2 with five), plus side suit honour tricks (A 1, AK 2,
   AQ 1.5, KQ 1, Kx 0.5). Partner will often have more than a singleton, so the count is cautious on purpose. Examples
@@ -1146,13 +1146,13 @@ By responder example:
 
 
 1N = [11--13(14) NT interest, i.e. !s singleton / 5--3--3--2 / semi-balanced with 4 card minor, values spread out](#1H--1S--1N)
-2C = [natural 4+ !cs, 11--15, any strength, Lisa responses (2!d reply is a weak puppet)](#1H--1S--2C)
-2D = [natural, 11--15, without extra shape](#1H--1S--2D)
+2C = [natural 4+ !cs, 11--15, Lisa responses (2!d reply is a puppet to 2!h, weak or invitational)](#1H--1S--2C)
+2D = [natural 4+ !ds, 11--15, 5--5s included](#1H--1S--2D)
 2H = [natural 6+ !hs, 11--15, not suitable for 2N or 3!h](#1H--1S--2H)
 2S = [natural 11--15, 3 or 4 cards, includes the 14--15 3 card raise with 6 losers](#1H--1S--2S)
 2N = [6(7)--4 with a good minor (Kxxx/Axxx/QJxx+), 7+ PT (6.5+ PT with 14--15 hcp)](#1H--1S--2N)
-3C = [6!h--5!c+, NF, 6.5+ PT or 12+ hcp (simulated better than 2!c then 3!c; 5!h--6!c opened 1!h only at 9--10 and rebids 2!c like a 5--5)](#1H--1S--3C)
-3D = [6!h--5!d+, NF, 6.5+ PT or 12+ hcp (simulated better than 2!d then 3!d; 5!h--6!d opened 1!h only at 9--10 and rebids 2!d like a 5--5)](#1H--1S--3D)
+3C = [6!h--5!c+, NF, 6.5+ PT or 12+ hcp](#1H--1S--3C)
+3D = [6!h--5!d+, NF, 6.5+ PT or 12+ hcp](#1H--1S--3D)
 3H = [natural invite long offensive suit, 6.5--7.5 PT, singleton support usually ok](#1H--1S--3H)
 3S = [invitational 4 card raise, support points 17+ (15 hcp, or 14 with a singleton), including the minor mini-splinter](#1H--1S--3S)
 3N = [singleton splinter with !s support, extra shape, maximum, 6--4+](#1H--1S--3N/4*)
@@ -1205,13 +1205,17 @@ By responder example:
 
 Opener's 2!c:
 
-- natural 5!hs + 4+ !cs, 11--15, minimum or maximum 5--4 and 5--5
-- 6--4 with a good 4 card !c suit (Kxxx/Axxx/QJxx+) when short of 2N's playing tricks
+- natural 5!hs + 4+ !cs, 11--15, 5--4 or 5--5
+- 6--4 with a good 4 card !c suit (Kxxx/Axxx/QJxx+) when short of 2N's playing tricks, usually without two !h honours
+  (see [1H--1S--2H](#1H--1S--2H))
 - not 6!hs one-suiters (rebid 2!h) and not 3 card !s raises (raise 2!s)
 
-Lisa (Whipple and Radcliffe, The Bridge World 2007) turns Bart inside out: the weak hands use the artificial 2!d,
-and the invitational hands bid directly so that opener, who knows their own hand, decides. Opener's 2!c is the
-same as Bart's. This is the Fourth Suit Lisa version, which also replaces fourth suit forcing.
+Lisa turns Bart's preferences inside out: the direct 2!h is the strong preference, exactly two !hs and invitational,
+so that opener, who knows their own hand, decides, while the weak preference goes through the artificial 2!d.
+Opener's 2!c is the same as Bart's. This is the Fourth Suit Lisa version: 2!d replaces fourth suit forcing and holds
+the weak hands and the natural invitations, which bid again over the forced 2!h; 2!s is the artificial game force
+and the direct 3 level bids are natural game forces. One change from Lisa: 2!d--2!h--3!d is weak, the sign off for
+the weak !d canapé, and the invitational !d hands bid 2N over 2!c instead.
 
 Simulated against Bart after 1!h--1!s--2!c it gains ~3--5 IMPs per 100 (Lisa with invitations from 10), nearly all
 on the 10 counts: the strong 2!h preference lets an invitational hand with two hearts invite at the two level,
@@ -1220,31 +1224,44 @@ simulated worse than Bart, so play Bart there. Bart and Gazilli after 1!h--1!s a
 
 2C = natural 4+ !cs, 11--15, Lisa responses
     P = weak, long !cs and no !h preference
-    2D = artificial puppet to 2!h: weak hands (~5--9), or an invitation with 4+ !cs
+    2D = artificial puppet to 2!h: weak hands (~5--9), or a natural invitation bid over 2!h
         2H = forced
             P = weak preference
             2S = NF, weak, 6+ !ss
-            2N = NF, invitational, 4+ !cs
+            2N = NF, invitational, 4+ !cs, with !d NT stop
             3C = NF, moderate values, 4+ !cs
-            3D = NF, natural, invitational
+            3D = weak, 6+ !ds, to play (the weak !d canapé; invitational !d hands usually bid 2N over 2!c)
             3H = NF, invitational, 3 card !h raise
             3S = NF, invitational, 5+ !ss
     2H = exactly two !hs, strong preference, invitational ~10--12 (opener passes, bids 2N or 3!c, invites with 3!h or bids game)
-    2S = artificial game force, any game forcing hand (replaces fourth suit forcing, does not show !ss)
-    2N = NF, invitational, fewer than 4 !cs
-    3CDHS = natural, game force (3!s a good !s suit)
+    2S = artificial game force, replaces fourth suit forcing, does not show !ss: game forcing hands that need opener to describe first (no clear strain, no !d stop for 3N, 2 card !h support, a 5 card !s suit), also the slow route to a !h slam try (going past 3N later agrees !hs)
+        2N = 5--4, !d stop
+        3C = 5--5 (shape before stops)
+        3D = 5--4, no !d stop (maybe a half stop) and not Hx in !ss
+        3H = 6--4 (shape before stops)
+        3S = 5--4, Hx in !ss, no !d stop
+    2N = NF, invitational, fewer than 4 !cs, including the invitational !d hands
+    3C = natural, game force, 4+ !c support, slam interest (with less: 3N, 5C or 2S)
+    3D = natural, game force, 5--5+ !ss and !ds
+    3H = natural, game force, 3+ !h support, slam interest (with less: 4H)
+    3S = natural, game force, good 6+ !ss, slam interest (with less: 4S)
     3N = to play
     4HS = to play
 
 *** 1H--1S--2D
 
-- 11--15 hcp
-- minimum if 5--5
-- unlikely with 3 card !s support, which raises 2!s
+Opener's 2!d:
+
+- natural 5!hs + 4+ !ds, 11--15, 5--4 or 5--5
+- 6--4 with a good 4 card !d suit (Kxxx/Axxx/QJxx+) when short of 2N's playing tricks, usually without two !h honours
+  (see [1H--1S--2H](#1H--1S--2H))
+- the weaker 6--5s and the 9--10 hcp 5!h--6!d (stronger 6--5s jump to [3!d](#1H--1S--3D))
+- not 6!hs one-suiters (rebid 2!h), and unlikely with 3 card !s support, which raises 2!s
 
 2D = natural, NF
     2H = natural, NF, preference, hoped for !s raise
         2S = N/A, with 3 card support opener raises 2!s at once
+        3D = NF, 5--5+ with some extras (the 3 level opposite a possible misfit)
     2S = 6+ !ss, invitational, ~9--12 (not weak after a second new suit)
         3C = grope asking for !c stopper, or back to 5--2 !h fit
         3D = NF, slight game hope
@@ -1269,7 +1286,8 @@ simulated worse than Bart, so play Bart there. Bart and Gazilli after 1!h--1!s a
 *** 1H--1S--2H
 
 - natural 6+ !hs, 11--15, the minimum and the extra-values one-suiters alike
-- includes the 6--4 with a bad side suit (Q10xx or worse) and the 6--4 short of 2N's playing tricks (7+ PT, or 6.5+ PT with 14--15 hcp, bids 2N)
+- a 6--4 short of 2N's playing tricks (7+ PT, or 6.5+ PT with 14--15 hcp) is a judgement: prefer 2!h when the !hs
+  hold two honours, otherwise show a good 4 card minor (Kxxx/Axxx/QJxx+) with 2!c/2!d
 - not the 6.5+ PT one-suiters, which jump to [3!h](#1H--1S--3H)
 
 2H = natural 6+ !hs, 11--15
@@ -1338,7 +1356,9 @@ good max 6/7--3 (3 card !s support) simulated worse: the 6--4s lose more rebiddi
 
 *** 1H--1S--3C
 
-3C = 6!h--5!c+, NF, 6.5+ PT or 12+ hcp (note: weaker 6--5s and 5--5s rebid 2!c, then 3!c over a 2!h preference)
+- note: weaker 6--5s and 5--5s rebid 2!c, then 3!c over a 2!h preference
+
+3C = 6!h--5!c+, NF, 6.5+ PT or 12+ hcp
     3D = FSF, mainly to further define responder's hand, so often 3H next bid
         3H = waiting
             3N = too strong for direct 3N over 3!c
@@ -1353,7 +1373,9 @@ good max 6/7--3 (3 card !s support) simulated worse: the 6--4s lose more rebiddi
 
 *** 1H--1S--3D
 
-3D = 6!h--5!d+, NF, 6.5+ PT or 12+ hcp (note: weaker 6--5s and 5--5s rebid 2!d, then 3!d over a 2!h preference)
+- note: weaker 6--5s and 5--5s rebid 2!d, then with some extras 3!d over a 2!h preference
+
+3D = 6!h--5!d+, NF, 6.5+ PT or 12+ hcp
     3S = forcing, maybe looking for !c stopper for 3N, but maybe raised aswell with xx
     3N = !c stoppers
         4H = slam try
@@ -1443,7 +1465,7 @@ Kokish two way game tries:
 
 Responding:
 
-- minimum 5!h + 4!c hands, flat ones included, rebid 2!c rather than pass 1N, as 1N often goes down where a club or
+- minimum 5!h + 4!c hands, flattish ones included, rebid 2!c rather than pass 1N, as 1N often goes down where a club or
   major partscore makes
 - a 6--4 shows the 4 card minor only when it is good, Kxxx/Axxx/QJxx or better; with Q10xx or worse rebid as a
   one-suiter in !hs
@@ -1454,23 +1476,23 @@ Responding:
 2C = natural 4+ !cs, 11--15, Bart responses
     P = to play
     2D = Bart, artificial, invitational ~10--11, including 3 card !h support
-        2H = minimum (5--4 or 6--4)
+        2H = minimum (5--4, 5--5 or 6--4)
             2N = NF, natural invitational
             3C = NF, invitational !c raise
             3H = NF, invitational, Hx or 3 cards
         2S = maximum 5--4, !s values, no !d stop
-        2N = maximum 5--4, !d stop
-        3C = 5--5, minimum
-        3D = 5--5 maximum, !d values
-        3H = maximum, 6!hs + 4 good !cs (6 losers)
+        2N = maximum otherwise: a 5--4 with a !d stop or without !s values, any 5--5 (simulated: better than showing the 5--5 with 3!c/3!d, or showing stops)
+        3H = maximum 6!hs + 4 !cs, a lesser maximum than an immediate 2N rebid (6 losers, short of 2N's playing tricks; simulated: better than 2!h)
     2H = NF preference
+        3C = NF, 5--5+ with some extras (the 3 level opposite a possible misfit)
     2N = NF, natural invitational, !d stop
     3C = NF, weak raise
     3D = weak, long !ds
-    3H = rare, the 3 card invite goes through 2!d (inviting directly simulated worse)
-2D = natural, 11--15, without extra shape
+    3H = N/A (the 3 card invite goes through Bart)
+2D = natural 4+ !ds, 11--15, 5--5s and the weaker 6--5s included
     2H = NF preference
-        2N+ = game try structure as [1!h--2!h raise](#1H--2H) or [1!s--2!s raise](#1S--2S)
+        2N+ = game try structure as [1!h--2!h raise](#1H--2H)
+        3D = NF, 5--5+ with some extras (the 3 level opposite a possible misfit)
     2S = artificial 5--5 minors (cannot have !ss), constructive
     2N = natural, invite, often stiff !h
         any = GF
@@ -1478,10 +1500,10 @@ Responding:
     3D = natural raise, NF
     3H = 3 card !h support, invitational
     3S = splinter !d support (may stop at 4!d)
-    3N = to play, rare
+    3N = to play
     4C = splinter for !ds  (may stop at 4!d)
     4D = !d game invite, long fit
-2H = natural 6+ !hs, 11--15, the minimum and extra-values one-suiters alike (6--4 with a bad side included)
+2H = natural 6+ !hs, 11--15, the minimum and extra-values one-suiters alike
     P = to play
     2S = artificial 5--5 minors (cannot have !ss)
     2N = natural invitational, asks opener to describe
@@ -2211,7 +2233,7 @@ at the 3 level.
 * 1S Opening
 
 - rule 19, but can downgrade some 10 hcp hands
-- a minimum 5!s and 6!h may show a 5--5 hand bidding !s first
+- a 5!s and a 6 card side suit opens 1!s only at 9--10 hcp, then bids like a 5--5 (no jump rebid)
 - one-suiters upgrade to [1!c](#1C Weak Strong) or jump to 3!s over 1N on playing tricks as in [1H Opening](#1H Opening):
   7+ cards and 7.5+ PT upgrade, 6.5+ PT with the suit losing at most one trick opposite a singleton jumps
 
@@ -2242,7 +2264,7 @@ at the 3 level.
 
 Responding:
 
-- minimum 5!s + 4!c hands, flat ones included, rebid 2!c rather than pass 1N, as 1N often goes down where a club or
+- minimum 5!s + 4!c hands, flattish ones included, rebid 2!c rather than pass 1N, as 1N often goes down where a club or
   major partscore makes
 - a 6--4 shows the 4 card suit only when it is good, Kxxx/Axxx/QJxx or better; with Q10xx or worse rebid as a
   one-suiter in !ss
@@ -2258,34 +2280,36 @@ Responding:
 2C = natural 4+ !cs, 11--15, Bart responses
     P = to play
     2D = Bart, artificial, invitational ~10--11, including 3 card !s support
-        2H = minimum 5--4, 3 card !h support (an invitational 5!h responder can play 3!h)
-        2S = minimum, otherwise (5--4, or 6--4 with 6!ss)
+        2H = minimum 5--4 or 5--5, with 3!hs
+        2S = minimum, otherwise (5--4, 5--5, or 6--4 with 6!ss)
             2N = NF, natural invitational
             3C = NF, invitational !c raise
             3S = NF, invitational, Hx or 3 cards
-        2N = maximum 5--4, !d stop
-        3C = 5--5, minimum
-        3D = 5--5 maximum, !d values
-        3S = maximum, 6!ss + 4 good !cs (6 losers)
+        2N = maximum 5--4 or 5--5, with or without a !d stop or 3!hs (simulated: better than showing the 5--5, the 3!hs or the !d stop at the 3 level)
+        3S = maximum 6!ss + 4 !cs, a lesser maximum than an immediate 2N rebid (6 losers, short of 2N's playing tricks; simulated: better than 2!s)
     2H = to play, 5 cards with 0--1 !ss / 6 cards
     2S = NF preference
+        3C = NF, 5--5+ with some extras (the 3 level opposite a possible misfit)
     2N = NF, natural invitational, !d stop
     3C = NF, weak raise
     3D = weak, long !ds
     3H = invitational, 6+ suit (not quite worth 1S--3H)
-    3S = rare, the 3 card invite goes through 2!d (inviting directly simulated worse)
-2D = natural, 11--15, without extra shape
+    3S = N/A (the 3 card invite goes through Bart)
+2D = natural 4+ !ds, 11--15, 5--5s and the weaker 6--5s included
     2H = natural, NF, usually 6 cards
     2S = NF preference
+        2N+ = game try structure as [1!s--2!s raise](#1S--2S)
+        3D = NF, 5--5+ with some extras (the 3 level opposite a possible misfit)
     2N = natural invite, 1--2 !ss
+        any = GF
     3C = NF, weak
     3D = natural raise, NF
-    3H = (mini)splinter !d support
+    3H = splinter !d support (may stop at 4!d)
     3S = 3 card support, invitational
     3N = to play
-    4C = (mini)splinter for !d
+    4C = splinter for !d (may stop at 4!d)
     4D = !d game invite, long fit (though usually splinter if can)
-2H = natural 4+ !hs, 11--15, minimum or maximum, including 6--4 (usually show good 4!hs before 6 !ss)
+2H = natural 4+ !hs, 11--15, including 6--4 (usually show good 4!hs before 6 !ss)
     2S = NF preference (2!s and 3!h normally should prefer 2!s in case 6--4)
         2N+ = game try structure as [1!h--2!h raise](#1H--2H) or [1!s--2!s raise](#1S--2S)
     2N = natural, invitational
@@ -2296,7 +2320,7 @@ Responding:
     3N = to play
     4CD = (void)splinter !h support
     4H = to play
-2S = natural 6+ !ss, 11--15, the minimum and extra-values one-suiters alike (6--4 with a bad side included)
+2S = natural 6+ !ss, 11--15, the minimum and extra-values one-suiters alike
     P = to play
     2N = natural invitational, asks opener to describe
         3CDH = minimum, values in the suit
