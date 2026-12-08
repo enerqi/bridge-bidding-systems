@@ -36,11 +36,14 @@ invitational NT hands ~9(10) hcp.
 
 Continuations are very similar to a modern precision majors first rebid style.
 
+- opener's GF rebids opposite the 0--7 negative (2!s, the 3 level jumps): roughly 10 playing tricks with a minor suit,
+  9 with a major, or around 22+ hcp
+
 1H = 14+ F1, majors first, usually 14--21 unless 4M--5m GF / 4!ss--5+!hs GF
     1S = 4+!ss 0--7 hcp, maybe 3!hs
         P = 3(+) card support, minimum, ~14--16(17) (simulated: the weak NT passing beats 1N with every shape)
         1N = catchall, either 14--15 or ~16--18 short !ss only 4!hs (when strong)
-            P = everything else, no invitation (simulated: even opposite ~16--18 the hands are a misfit, 1N is high enough)
+            P = everything else, no invitation (simulated: even opposite ~16--18 as the hands are a misfit)
             2CD = weak, ~0--7
                 3m = 5 card raise
                 other = some max
@@ -70,16 +73,18 @@ Continuations are very similar to a modern precision majors first rebid style.
                 3H = 6+ suit GF
                 3S = 6--5+ GF (partner cannot have 4!ss)
             2H = weak ~0--4, usually 2+!hs (yes maybe we are missing a shorter minor fit)
-            2S = impossible, no obvious meaning, perhaps weak 5--5 minors
+            2S = N/A
             2N = weak ~0--4, 4--4+ minors, !h shortage
             3CD = weak ~0--4 long minor
             3H = invite ~5--7 3!hs
-        2D = canapé, ~16--18 (extras means ~19--21 Acol 2 like)
+        2D = canapé, ~16--18
         2H = artificial longer !cs, ~16--18, similar to Gazilli
+            P = 2+ !hs, weak, no better spot
             2N = puppet to 3C, escape
+                3D = to play
         2S = 6--5 minimum
-        2N = artificial unknown minor GF canapé, 4!ss--5m
-        3CD = canapé, ~19--21
+        2N = artificial unknown minor GF canapé, 4!hs--5m
+        3CD = canapé, ~19--21, Acol 2 like
         3H = invite, ~8.5 tricks
         3S = 6--5 extras
     2C = artificial ~8--9 max (no major)
@@ -112,13 +117,12 @@ Continuations are very similar to a modern precision majors first rebid style.
     2H = 0--4, 4+ card support
         any = same as over artificial 5--7 2D support bid
     2S = NF, ~5--7 hcp, good 6!ss
-    2S = (alternative) ~5--7 hcp, 6!ss + 3!hs
     2N = any mini-splinter, 4/5 card support, 8+ support points
         3C = shortage ask
             3D = !ds
             3H = !cs
             3S = !s (forced passed 3M though)
-    3CD = NF, shapely 6+ suit, ~5--7 points in suit, not worth initial 3C/3D
+    3CD = NF, shapely 6+ suit, ~5--7 points in suit, not a 1!c--3!c/3!d suit (3 honour)
     3H = ~6--7 hcp, 5 card invite, flattish (i.e 5--4--2--2) no mini-splinter
     3S = ~5--7 hcp, void-splinter
     3N = 6 card support, slammish opposite strong club with extras (e.g. 1KC + singleton)
@@ -139,14 +143,14 @@ Continuations are very similar to a modern precision majors first rebid style.
             2S = weak ~0--4, usually 2 !ss (yes maybe we are missing a shorter minor fit)
             2N = weak ~0--4, 4--4+ minors, !s shortage
             3CD = weak ~0--4 long minor
-        2D = canapé, ~16--18 (extras means ~19--21 Acol 2 like)
+        2D = canapé, ~16--18
         2H = natural 5+!ss + 4+!hs ~16--18
         2S = artificial longer !cs, ~16--18, similar to Gazilli
             P = 2 !ss, weak, no better spot
             2N = puppet to 3C, escape
                 3D = to play
         2N = artificial unknown minor GF canapé, 4!ss--5m
-        3CD = canapé, ~19--21
+        3CD = canapé, ~19--21, Acol 2 like
         3H = 5--5 extras
         3S = invite, ~8.5 tricks, 6+ suit
     2C = artificial ~8--9 max (no major)
@@ -179,7 +183,10 @@ Continuations are very similar to a modern precision majors first rebid style.
         any = same as over artificial 5--7 2D support bid
     2N = any mini-splinter, 4/5 card support, 8+ support points
         3C = shortage ask
-    3CD = NF, shapely 6+ suit, ~5--7 points in suit, not worth initial 3C/3D
+            3D = !ds
+            3H = !hs
+            3S = !cs
+    3CD = NF, shapely 6+ suit, ~5--7 points in suit, not a 1!c--3!c/3!d suit (3 honours)
     3H = NF, ~6--7 hcp, good 6!hs + 3!ss + some singleton invite
     3S = ~6--7 hcp, 5 card invite, flattish (i.e 5--4--2--2) no mini-splinter
     3N = 6 card support, slammish opposite strong club with extras (e.g. 1KC + singleton)
@@ -192,49 +199,78 @@ Continuations are very similar to a modern precision majors first rebid style.
     3x = invitational
     (overcall) = as [Overcalls of our NT](#Overcalls of our NT)
 
-2C = ~16--21, natural, no 4 card major
+2C = ~16--21, natural 6(5)+ !cs (5 only with 4 !ds), no 4 card major
     2D = natural ~5--7 hcp, maybe !c support
-        2HS = quasi-natural (no major) 3rd suit forcing like, game values
-            3C = support
-        2N = minimum, NT suited e.g. (3--2)--2--6 3--3--1--6
-        3C = minimum natural
-        3D = invite
+        P = minimum with !d tolerance
+        2H = artificial, F1, any 18--21 without a natural bid
+            2S = artificial, forcing, minimum, no fit
+                2N = NF, to play
+                3CD = NF, to play
+            2N = max, no fit
+            3C = max, !c fit
+            3D = max, 6+ !ds, no !c fit
+        2S = not used
+        2N = NF, minimum, NT suited e.g. (3--2)--2--6 3--3--1--6
+        3C = NF, minimum, 6+ !cs
+        3D = NF, invite, !d support, ~17--18
     2H = natural ~5--7 hcp, maybe !c support
-        2S = artificial (no major) 3rd suit forcing like, game values
-            3C = support
-        2N = minimum, misfit e.g. 3--1--4--5
-        3C = minimum natural
-        3H = invite
+        2S = artificial, F1, any 18--21 without 3 !hs
+            2N = NF, any minimum, no fit
+                3CH = NF, to play
+            3C = max, !c fit
+            3H = max, 6+ !hs, no !c fit
+            3N = max, 5 !hs, no fit
+        2N = NF, minimum misfit e.g. 3--1--4--5
+        3C = NF, minimum, 6+ !cs
+        3H = NF, invite, 3 !hs
         4H = to play
     2S = natural ~5--7 hcp, maybe !c support
-        2N = minimum, misfit e.g. 1--3--4--5
-        3C = minimum natural
-        3D = natural GF
-        3S = invite
+        2N = NF, minimum misfit, 5!cs + 4!ds e.g. 1--3--4--5
+            3CDS = NF, to play
+        3C = NF, minimum, 6+ !cs
+            3S = NF, to play
+        3D = artificial, forcing one round, any 18--21 without 3 !ss
+            3H = artificial, any minimum, no fit
+                3S = NF, to play
+            3S = max, 6+ !ss, no !c fit
+            3N = max, 5 !ss, no fit
+            4C = game force, !c fit
+        3S = NF, invite, 3 !ss
         4S = to play
     2N = natural invite
     3C = natural invite, no 5+ card major
-    3DHS = ~6--7 good 2 honour 6 card suit / 1 honour 7 cards (not sound preempt)
+    3DHS = ~6--7 good 2 honour 6 card suit / 1 honour 7 cards (not sound 7 card preempt)
     3N = natural, usually the 8--9 no major / no reasonable 6 card minor hand
-2D = ~16--21, natural, no 4 card major
+2D = ~16--21, natural 6(5)+ !ds (5 only with 4+ !cs), no 4 card major
     2H = natural ~5--7 hcp, maybe !d support
-        2S = artificial (no major) 3rd suit forcing like, game values
-            3D = support
-        2N = minimum, misfit e.g. 3--1--5--4
-        3C = natural GF
-        3D = minimum natural
-        3H = invite
+        2S = artificial, F1, any 18--21 without 3 !hs
+            2N = NF, some minimum, no fit
+                3DH = NF, to play
+            3D = max, !d fit
+            3H = max, 6+ !hs, no !d fit
+            3N = max, 5 !hs, no fit
+        2N = NF, minimum misfit e.g. 3--1--5--4
+        3C = NF, minimum, 4+ !cs (choice of minors)
+        3D = NF, minimum, 6+ !ds
+        3H = NF, invite, 3 !hs
         4H = to play
     2S = ~5--7 hcp, natural 5+ !ss
-        2N = minimum, misfit
-        3C = natural 5!ds + 4+!cs, unclear wide ranging strength
-        3D = minimum natural
-        3S = invite
+        2N = artificial, F1, any 18--21 without 3 !ss
+            3C = artificial, any minimum, no fit
+                3DS = NF, to play
+            3D = max, !d fit
+            3S = max, 6+ !ss, no !d fit
+            3N = max, 5 !ss, no fit
+        3C = NF, minimum, 4+ !cs (choice of minors)
+            3DS = NF, to play
+        3D = NF, minimum, 6+ !ds
+            3S = NF, to play
+        3S = NF, invite, 3 !ss
         4S = to play
     2N = natural invite
-    3C = NF, 6+!cs
+    3C = NF, ~5--7 hcp, 6+ !cs, at most 2 !ds, not a 1!c--3!c suit (fewer than 3 of the top 4 honours), opener judges on the !c holding
     3D = invite, no 5+ card major
-    3HS = ~6--7 good 2 honour 6 card suit / 1 honour 7 cards (not sound preempt)
+    3HS = ~6--7 good 2 honour 6 card suit / 1 honour 7 cards (not sound 7 card preempt)
     3N = natural, usually the 8--9 no major / no reasonable 6 card minor hand
 2H = Kokish, either GF 5+ !hs without 4!ss OR GF 23+ balanced hands
     2S = relay
@@ -268,21 +304,27 @@ Continuations are very similar to a modern precision majors first rebid style.
         4CD = auto-splinter
         4N = 29--31 balanced
 2S = GF 5+ !ss
+    any = natural continuations, as after a natural strong 2!c--2!d--2!s
 2N = [21--22 balanced NT](#2NT Opening)
     any = [NT Scheme](#2NT Opening)
-3C = 6+ !cs GF, maybe 4cM
-    3D = waiting/relay
+3C = 6+ !cs GF, maybe 4cM (a 5 card !c suit with 4cM starts with 1M)
+    3D = waiting/relay, most hands (lets the strong hand play 3N)
         3HS = natural
+        3N = to play
     3HS = natural 5+ cards
+    3N = uncommon, tenaces that want the lead coming round to them
+    4C = support
 3D = 6+ !ds GF, no major
+    3HS = natural 5+ cards
+    3N = to play
     4D = natural, forcing
-3H = 6+ !ds GF, 4!hs
+3H = 6+ !ds GF, 4!hs (a 5 card !d suit with 4!hs starts with 1!h)
     3S = artificial other major, good !h raise
     3N = to play
     4C = artificial, bad !d support
     4D = good !d support, flags !ds
     4H = fast arrival raise
-3S = 6+ !ds GF, 4!ss
+3S = 6+ !ds GF, 4!ss (a 5 card !d suit with 4!ss starts with 1!s)
     3N = to play
     4C = artificial, bad !d support
     4D = good !d support
@@ -309,6 +351,8 @@ Continuations are very similar to a modern precision majors first rebid style.
 
 1S = (1!c--1!h--1!s) natural weak/strong, F1, 5+ *unbalanced* suit if strong (NOT canapé)
     1N = ~8--9 hcp
+        P = weak NT
+        2x/3x = strong, natural (as over 2!d)
     2C = puppet to 2!d v.s. weak NT, invite hands OR weak !ds OR choice of games
         2D = completed, weak NT
             P = !d canapé, not worth invite
@@ -397,13 +441,13 @@ Continuations are very similar to a modern precision majors first rebid style.
     (any) = as [Overcalls of our NT](#Overcalls of our NT), double of 2C NMF
 2C = Lakebeach, unbalanced strong with a 5+ card minor, not worth 3CD (20+ hcp and single suited)
     2D = ask
-        2M = artificial 20+ hcp, 5--4 minors
+        2M = artificial 20+ hcp, 5--4 or 6--4 minors
             2N = long minor ask
             3CD = natural 4+ card support
             other = natural, no 3 card minor
         2oM = natural, with longer minor, 16+ hcp
             2N = major support, extras ~12+ hcp
-            3C = ask
+            3C = ask (in the replies, oM is opener's major: !ss after 1!h, !hs after 1!s)
                 3D = natural, 5/6 cards minimum
                 3H = artificial !cs + oM 5--4, 20+ hcp
                 3S = artificial !ds + oM 5--4, 20+ hcp
@@ -420,16 +464,16 @@ Continuations are very similar to a modern precision majors first rebid style.
             4CD = raise, general force, not Q-Minorwood (assumed 8--11 hand)
         3HS = auto-splinter 5--5 minors, ~(19)20+ hcp
         4CD = natural extra long suit, ~8--9 PT, distributional, weaker than Acol two
-    2HS = natural 6+ suit
+    2M = natural 6+ suit
         3m = natural
             4m = general slam try, not Q-Minorwood (assumed 8--11 hand)
         4m = [Q-Minorwood](#Q-Minorwood)
-    2oM = natural 5--5 majors
+    2oM = natural 5--5+/5--6 majors
     2N = artificial, 3+ both minor, at least mild slam interest
     3CD = natural 5--5 major + minor
     3M = good 7+ suit, sets trumps
 2D = GF, 3+ support, but 6 card other major bids naturally, "Odwrotka",
-    2H = strong, ~12+, other bids are ~8--11
+    2H = strong, ~12+, other bids are ~8--11 (12+ relays first, then the 8--11 meanings below)
         2S = relay
             any = as immediate responses over "Odwrotka", but 12+ hcp
         others = natural, sound 6 card suit (use relay then sign off with bad 6 carder and 7 card major fit)
@@ -446,7 +490,7 @@ Continuations are very similar to a modern precision majors first rebid style.
             3D = natural
                 4D = [Double Fit RKB](#Double Fit RKB)
             3oM = natural
-                4oM = to play OR forcing? (not last train yet)
+                4oM = to play (3N is the serious bid)
             3M = 4 !cs
                 4C = [Double Fit RKB](#Double Fit RKB)
         4new = splinter
@@ -490,8 +534,8 @@ Continuations are very similar to a modern precision majors first rebid style.
     3M = invite
     3x = GF, natural 2+ honours
     3N = play suggestion even vs 4 card support
-2H = (over 1!s) 5+ !hs strong, maybe 6!h--3!s support
-    2S = 5 !ss, opposite ordering to usual 6+!ss bid to limit strength with less shape
+2H = (over 1!s) 16+, 5+ !hs strong, maybe 6!h--3!s support
+    2S = 5 !ss (6+ !ss bid 2N: reversed order, to limit strength with less shape)
         2N = ask, lacks extras !hs or limited
             3CD = 4+ cards, 8+ hcp
                 3N = natural
@@ -510,6 +554,7 @@ Continuations are very similar to a modern precision majors first rebid style.
     3CD = 5+ cards canapé OR 5-5, extras
         3S = 3 card support and 6 !hs
         4H = extra long suit, ~8--9 PT, distributional, weaker than Acol two
+    3H = 3+ !h support, forcing (4!h is the fast arrival)
     3N = natural, ~8--11 fast arrival including 5!ss with outside stops
     3S = self-sufficient suit, slam try interest
     4HS = to play, usually bad controls fast arrival
@@ -550,15 +595,15 @@ Continuations are very similar to a modern precision majors first rebid style.
 - note 5--5+ or 5--4--3--1 minors ~9--11 uses 1C--2S
 
 2C = Weak NT, transfer accept
-    P = ~8 hcp, or 9 NV with a poor suit (loses 3+ opposite a singleton), (5)6+ !cs weakish (not worth 1!c--3!c)
-    2D = GF, both minors 5--4+ either way
+    P = ~8 hcp, or 9 NV with a poor suit (3+ losers opposite a singleton, e.g. Q8xxxx), (5)6+ !cs weakish (not a 1!c--3!c suit)
+    2D = GF, both minors 5--4 or 5--5 either way (6!cs--4!ds bids 3D)
     2HS = natural, GF
     2N = 6+!cs GF without side suit, maybe a shortage
         3C = Hxx+ support
             3DHS = shortage, slam try
             4C = [Q-Minorwood](#Q-Minorwood)
-        4C = good 4+ support, good controls
-    3C = invite, 6 carder ~9--10 (or an 8 with a near-solid suit), not worth initial 3!c response (1 honour flawed suit)
+        4C = good 4+ support, good controls, general slam try
+    3C = invite, 6 carder ~9--10, or an 8 with a near-solid suit and a side A/K (1!c--3!c no side A/K), or a 9--10 5!c--4!d--2--2 (a good 10 or 11 treat as balanced GF)
     3DHS = 6--4 GF
     3N = to play, ~11 hcp (simulated with !ds: 11 bids game rather than invite)
     5C = to play, ~11 hcp, shapely without stops
@@ -567,7 +612,7 @@ Continuations are very similar to a modern precision majors first rebid style.
         3S = splinter
     2S = natural, 5--4+
         4H = splinter
-    2N = waiting maybe 12+ seeing if support
+    2N = waiting maybe 12+ seeing if support or just short !ds NT suited
     3C = natural often 8--11, follow on 4C good !cs
         4HS = delayed splinter, 3+ card !c support
             next = !c RKB
@@ -649,7 +694,7 @@ Continuations are very similar to a modern precision majors first rebid style.
 - note 5--5+ or 5--4--3--1 minors ~9--11 uses 1C--2S
 
 2D = Weak NT, transfer accept
-    P = ~8 hcp, or 9 NV with a poor suit (loses 3+ opposite a singleton), (5)6+ !ds weakish (not worth 1!c--3!d)
+    P = ~8 hcp, or 9 NV with a poor suit (3+ losers opposite a singleton, e.g. Q8xxxx), (5)6+ !ds weakish (not a 1!c--3!d suit: fewer than 3 of the top 4 honours, or a side A/K)
     2HS = natural, GF
     2N = 6+!ds GF without side suit, maybe a shortage
         3D = Hxx+ support
@@ -657,7 +702,7 @@ Continuations are very similar to a modern precision majors first rebid style.
             4D = [Q-Minorwood](#Q-Minorwood)
         4D = good 4+ support, good controls, general slam try
     3C = 6--4 GF
-    3D = invite, 6 carder ~9--10 (or an 8 with a near-solid suit), not worth initial 3!d response (1 honour flawed suit)
+    3D = invite, 6 carder ~9--10, or an 8 with a near-solid suit and a side A/K (1!c--3!d is only the 7--9 suit with 3 of the top 4 honours and no side A/K), or a 9--10 5!d--4!c--2--2 (a good 10 or 11 treats it as balanced: [1!c--2!d](#1C--2D) at once, or 3N here)
     3HS = 6--4 GF
     3N = to play, ~11 hcp (simulated: 11 bids game rather than invite)
     5D = to play, ~11 hcp, shapely without stops
@@ -753,19 +798,19 @@ Continuations are very similar to a modern precision majors first rebid style.
   1C--1M. 5--3--3--2 5cM 14--15 hcp can use a quantitative 4N
 
 2D = 10--13 balanced GF
-    2H = natural
+    2H = natural, strong (the weak NT waits with 2N)
         2S = NO, let opener bid if interested
         2N = waiting, 2!hs only
             3S = 5--4+ majors
         3CD = good 5 card minor, no support
         3H = 3+!hs
         4CD = good 5 card minor + 3 card support
-    2S = natural
+    2S = natural, strong (the weak NT waits with 2N)
         2N = waiting, 2!ss only
         3CD = good 5 card minor, no support
         3S = 3+!ss
         4CD = good 5 card minor + 3 card support
-    2N = waiting, Baron like, bid suits up the line
+    2N = waiting, Baron like, bid suits up the line: every weak NT hand (4 card majors included) and 21+ balanced (bids on over responder's suits)
     3C = natural
         3D = balanced 5 carder
         3HS = balanced 4 cards
@@ -811,6 +856,9 @@ Continuations are very similar to a modern precision majors first rebid style.
     2S = natural strong
     2N = artificial 5!hs / bad 6!hs, strong
     3C = Stayman, often weak NT hand, later 4C bid natural slam try [Q-Minorwood](#Q-Minorwood)
+        3D = no 4 card major
+        3H = 4 !hs, maybe 4 !ss too
+        3S = 4 !ss, not 4 !hs
     3D = natural strong
     3HS = 6+ suit, bad doubleton is fine trump support for slam
     3N = fast arrival, weak NT
@@ -973,7 +1021,8 @@ Compared to the [1D opening interference](#1D interference):
 
 - The 1D opening is limited, so opener's Good-Bad 2N is more extreme shape extras
 - 1C can be strong unlimited so 2N by opener is used for some 16+ hands
-- In competition the 1 level major response to 1C are 6+, so system is off
+- In competition after (X)/(1!d) the 1 level major responses to 1C are 6+ hcp, so system is off; over (1!h)/(1!s) the
+  double and 1!s keep system on without further interference
 - System remains on over 1D as the values don't really change and opener is limited
 - support doubles/redoubles by opener maybe weak iff we have the higher ranked suit (so we could compete and win the 2
   level or force the opponents to bid to the 3 level)
@@ -1004,13 +1053,14 @@ Compared to the [1D opening interference](#1D interference):
             2CD = Two Way NMF continuations
         2S = 4+ card support, weak NT
     1S = transfer to NT, no 4 card major
+        1N = weak NT
+        others = natural, strong
     1N = transfer, 5+ !cs, 8+ hcp, GF v.s. strong hand
         2C = complete, weak NT
         2x = strong
         3C = 4+ card support, weak NT
         3DHS = self-sufficient suit, extras
-    2CD = weak, ~5--7, sound weak two
-    2HS = weak, ~5--7, sound weak two
+    2CDHS = weak, ~5--7, sound weak two
         2N = Good-Bad, strong support or weaker other suit
         3CD = stronger natural bid
         raise = competitive
@@ -1148,7 +1198,7 @@ Compared to the [1D opening interference](#1D interference):
             others = ignore
     2S = stop ask, invite plus (0--3!s, no !h stop maybe 4 though, 3--3+ minors), or trying NT transfer (may bid !hs again)
         3CD = minimum weak NT, no stop
-    2N = natural
+    2N = natural invite
         3x = strong
     3CD = preempt, sound semi-constructive
     3H = !s + minor, mild GF 2 suiter
@@ -1298,7 +1348,7 @@ Compared to the [1D opening interference](#1D interference):
 1C--(1x)--P--(any)
     1N = strong balanced, NT scheme follows
     2N = strong balanced 22+, NT scheme follows
-    X = penalty (may change this)
+    X = takeout, as a double in 4th seat after they open
 
 1C--(1x)--P
     P = weak NT opening
@@ -1374,8 +1424,7 @@ Compared to the [1D opening interference](#1D interference):
 
 **** 1 level overcall by 4th:
 
-As it's 1 level should we make it generic system on????
-swap 2N for limit plus raise system??? but no defined point range unless assume 8 to 11, or 8 to 13 to have medium
+System on, with 2N the limit plus raise.
 
 1C--(1D)--1H--(1S)
     P = weak, no stop
