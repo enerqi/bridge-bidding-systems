@@ -1,0 +1,795 @@
+#+TITLE: System Research
+#+DESCRIPTION: In-progress research on structures we might adopt: other pairs' strong club methods and simulation plans. Nothing here is played.
+
+* System Research
+
+Research in progress, not agreements. Settled alternatives we considered and rejected live in
+[Alternatives](alternatives.html); the strong club system itself is the [Precision variant](precision-club.html).
+
+Sources: the WBF system cards of the 2025 Bermuda Bowl (systems.worldbridge.org) and the USBF 2024 USBC team
+profile pages (system summary forms and convention cards). Where a card's text extraction lost its suit symbols the
+reading is marked as an assumption.
+Also the system write-ups collected at bridgewithdan.com/resources, and books and notes in our own library.
+
+* Strong 1C Response Structures
+
+** Greco--Hampson
+
+The structure the [Precision variant](precision-club.html) uses. Zamir--Toldeano (Israel, 2025 Bermuda Bowl) play it
+almost verbatim.
+
+1C
+    1D = 0--7
+    1H = 8--11 any, or 16+, without 5 !ss
+    1S = 8+, 5+ !ss
+    1N = 12+, 5+ !hs
+    2CD = 12+, 5+ cards
+    2H = 12--13 or 16+ balanced
+    2S = 4--4--4--1
+    2N = 14--15 balanced
+
+** Zhang--Zhang Transfer Precision
+
+Brian Zhang -- Qiang Zhang ("Transfer Precision", 2024 Open USBC system summary form and convention card). Their card
+says only "transfers" for 1N/2!c/2!d: read here as each showing the next suit up (an assumption).
+
+1C
+    1D = 0--7 (as Greco--Hampson)
+    1H = 8+, !ss (G-H: 1!s natural)
+    1S = 8--11 catchall, or 8--13 balanced (G-H: 1!h 8--11 catchall, 2!h balanced 12--13/16+)
+    1N = 12+, transfer, !cs (G-H: 2!c)
+    2C = 12+, transfer, !ds (G-H: 2!d)
+    2D = 12+, transfer, !hs (G-H: 1N)
+    2H = 12+, some 4--4--4--1 shapes (G-H: 2!s any 4--4--4--1)
+    2S = 14+ balanced (G-H: 2N 14--15)
+    2N = 8+, !hs and a minor (no G-H equivalent)
+    3CD = 4--4--(5--0) types, 8--11 or 12+
+
+Gains:
+
+- every suit positive is a transfer, so the strong hand declares; the !s positive at 1!h lets opener accept at 1!s
+- one wide balanced response (1!s 8--13) and 2!s 14+, so no 2 level balanced bids split by strength
+- 2N gives 8--11 hands with !hs and a minor a positive; Greco--Hampson has no 8--11 !h positive, those go through 1!h
+
+Costs and open questions:
+
+- opener's rebids over the 1!s catchall start a step higher than over Greco--Hampson's 1!h (no natural 1!s rebid)
+- the 4--4--4--1 hands are split between 2!h and 3m: which shapes go where is not on the card
+- 8--11 one-suited !h hands presumably bid the 1!s catchall: to confirm
+- opener's continuations (relays or natural) are not public
+
+Sun Gang -- Cai Yang (China) and Kuo -- So (Chinese Taipei) also use a 1!s balanced catchall (8--13 or 16+) with
+transfer positives and 2!s 14--15 balanced; Kuo--So add 1!h = 8--10 any.
+
+** Scandinavian Transfer Positives
+
+Askgaard--Konow (Denmark) and Kvangraven--Tundal (Norway, "Relay Precision"), 2025 Bermuda Bowl. The major positives
+are transfers, the spade transfer also carries the strong balanced hand, and 1N stays natural for the middle
+balanced hands.
+
+1C
+    1D = 0--7 (Kvangraven--Tundal 0--8)
+    1H = 5+ !ss, or 14+ balanced
+    1S = 5+ !hs
+    1N = 8--13 balanced (Kvangraven--Tundal 9--13)
+    2CD = 5+ minor, unbalanced (Kvangraven--Tundal: 8+, which suit each shows not readable on the card)
+    2H = 5--4 or 4--5 minors
+    2S = 4--4--4--1 (Askgaard--Konow: black singleton; Kvangraven--Tundal: 8--11 any singleton)
+    2N = 4--4--4--1 (Askgaard--Konow: red singleton; Kvangraven--Tundal: 12+ any singleton)
+    3C = any solid suit (Askgaard--Konow)
+
+- 1!c--1!d--1!h is 20+ in both, so the 1!c--1!d--1M rebids are not natural in hearts
+- Kvangraven--Tundal: opener relays after a positive
+
+** Traditional Precision
+
+Li Jie -- Zhang Yongge (China, 2025 Bermuda Bowl): natural positives, close to classic Precision.
+
+1C
+    1D = 0--7 (a bad 8)
+    1H = 8+, 5+ !hs
+    1S = 8+, 5+ !ss
+    1N = 8--13 or 16+ balanced
+    2CD = 8+, natural
+    2H = 14--15 balanced
+    2S = 8+, 1--4--4--4
+    2N = 8+, 4--4--4--1 (one of the other shapes; 3m the rest)
+    3HS = 5--7, natural
+
+- 1!c--1!d--1N 17--19, 1!c--1!d--2N 22--24
+
+** Split Negatives
+
+De Roos--Arts (Belgium, 2025 Bermuda Bowl) split the weak hands 0--4 and 5--7, each negative also carrying a game
+forcing hand.
+
+1C
+    1D = 5--7 any, or GF with 5 !hs
+    1H = GF with 5 !ss
+    1S = 0--4 any, or GF with !cs
+    1N = 12+, balanced or minors
+    2C = GF with !ds
+    2D = 7--11 balanced
+    2H = 7--11 with the minors
+    2S = 4--4--4--1
+    2N = 4--4--4--1, 10--12
+    3x = 4--4--4--1, 7--9 or 16+
+
+Dwyer-Rimstedt -- Huang (2024 Open USBC system summary form) seem to share the strength split: 1!c--1!d an artificial
+8--11, 1!h 0--4, 1N 5+ in a suit the extraction lost.
+
+** Auby-Ebenius Club
+
+Nyström--Upmark (Sweden, 2025 Bermuda Bowl) play the Auby-Ebenius Club, whose openings (and the 2!c/2!d and variable
+1N ideas) are already in [Auby-Ebenius Club openings](alternatives.html#Auby-Ebenius_Club_openings). The book's 1!c is
+16+ any, or an unbalanced (or 5M--3--3--2) hand with 11+ zz; the 2025 card says 16+ except 16 balanced or 16
+4--4--4--1 (which open 1N / 1!d). The responses are graded in control-weighted points ("zz": A = 3, K = 2, Q = 1,
+J = 0, a singleton K = 1, a singleton Q = 0) and split by whether responder has a singleton. Opener then relays.
+
+1C
+    1D = 0--4 zz (may still be game forcing strength in queens and jacks)
+    1H = 5+ zz, most hands without a singleton
+    1S = 5--7 zz with a singleton
+    1N = 5+ zz, 5+ !hs without a singleton, or 5+ !ss with a singleton
+    2C = 8+ zz, 4+ !ds with a singleton
+    2D = 8+ zz, 5+ !hs with a singleton
+    2H = 8+ zz, 4+ !ss with a singleton
+    2S = 8+ zz, 5+ !cs with a singleton
+
+- 1!c--1!d--1!h is any 20+ or 5+ !hs 16--19
+- 1!c--1!h--1N and up: as 1!c--1N and up, but 9--13 zz; otherwise opener's one step is always the relay
+- relays survive interference that takes up at most two steps, then natural
+- the negative is graded on controls, not hcp, so a 0--4 zz hand with queens and jacks can still hold game values: an
+  AMBIGUOUS negative in the sense of [The Opponents' Side](#The Opponents' Side)
+
+From the book ("AEC -- The Uncontested Auction", Nyström and Bertheau, 2010):
+
+- every positive is game forcing from 5 zz; the 2 level suit responses are 8+ zz
+- with 5--7 zz unbalanced responder bids 1!s (balanced: 1!h), opener relays and responder then shows the long suit by
+  transfer, so the strong hand declares both notrump and responder's suit; with 8+ zz responder makes the same bids
+  directly
+- opener's rebids after 1!c--1!d are close to natural: 1!h 20+ any or 16--19 with 5+ !hs; 1!s 16--21 5+ !ss; 1N 16--19
+  balanced; 2m 16--19; 2M 16--19 with 4 in the major and a 5+ minor; 2N 16--19 5--5 minors
+
+** Revision Club
+
+Revision Club's 1!c (rev7, fourth edition) spreads the weak hands over natural NF responses instead of one negative:
+1!d is a catchall for most weak hands and most strong ones; 1!h/1!s/2!c/2!d are natural, weak and passable; 1N is 0--7
+with exactly 4--4 in the majors; 2!h 5--5 majors 3--7; 2!s any 4--4--4--1 9+. There are no natural NT positives (the
+balanced positives go through 1!d), and opener bids NT first with almost every balanced hand.
+
+** Transfer Responses with No Negative
+
+Nightmare (Buratti--Lanzarotti, translated by Neill) opens 1!c with 15--17 balanced or semi-balanced, 15+ three-suited
+or unbalanced with !cs, 11+ 6!c--5x of 16+ playing value, or any game forcing hand: much like our weak strong club,
+one point higher. There is no negative response; every hand bids its shape and responder tells the strength on the
+next round, at a low level.
+
+1C
+    1D = 0+, 4+ !hs
+    1H = 0+, 4+ !ss
+    1S = 0+, no major; or 8--13 three-suited; or a minor two-suiter, invitational or better
+    1N = game forcing, 4+ !cs
+    2C = transfer, 5+ !ds, weak or game forcing
+    2DH = 6+ !hs / !ss, 3--7 (or a solid suit, 11+)
+    2S = a !c preempt, a solid !c suit GF, or 6!c--4M 8--11
+    2N = the same with !ds
+    3CD = 5 card minor, 4--1 in the majors, GF
+    3HS = singleton, 5--4 minors, GF
+    3N = 6--5 minors with KQ--KQ, 1--1 in the majors
+
+- the transfers let a weak responder play 1!h or 1!s, and once opener rebids 1N a weak responder is placed as over a
+  1N opening, with the 2 level open for a suit
+- opener completes the transfer only with 15--16 balanced and 3 card support; with 4 card support bids the suit at the
+  2 level (15--17 with 5 !cs), 3 level (very unbalanced) or 2N (18--21 with 5+ !cs)
+- over fourth-hand interference opener's pass shows a balanced hand, double a !c one-suiter, a new suit !cs and
+  that suit, the cue a balanced hand without a stopper or any game force
+- the point the authors make: the strong hand, knowing more of the combined holding, should receive the information
+  and decide level, strain and side
+
+This is the structure of our [Weak Strong Club](bidding-system.html) 1!c responses taken further: no negative at all.
+For fourth hand every response may be weak or strong, so each one is an ambiguous response in the sense of
+[The Opponents' Side](#The Opponents' Side).
+
+** Woolsey Rebids after the Negative
+
+Transfer-Oriented Symmetric Relay (Abraham--Sher, 2009) is a heavy relay system, but two pieces stand on their own:
+
+- the positive is 9+ hcp with at least 2 AK controls; (5)6--8 shows a semi-positive later, weaker
+  hands a full negative; after a third or fourth seat 1!c the positive is lighter, since responder has already passed
+- after 1!c--1!d opener rebids as in a Woolsey defence to a 1N opening: 1!h 19+ (or 21+) any, the relay; 1!s
+  15--18 long minor(s) or a minor--major canape; 1N 15--18 balanced, systems on; 2!c both majors; 2!d one long major;
+  2!h/2!s 5 cards and a 4+ minor; 2N about 18--19 with a 6 card minor; 3x a long good suit; 3N a running suit
+- after 1!c--1!d--(overcall): double is takeout, or any very strong hand; a non-jump new suit is a minimum for the
+  level; 1N 17--19 balanced with good stoppers; 2N Good--Bad; pass non-forcing, a trap or no good bid
+
+KK Relay (McCallum--Woolsey, 2021) is not summarised here: too heavily relay based for what we want.
+
+** Precision Books and Write-ups
+
+The published Precision family, for the 1!c opening only. Our Weak Strong Club 1!c took its structure from a mix of
+Standard Modern Precision and Santa Fe Precision (books, no digital write-up here), and our 2!d intermediate opening
+from IMprecision (for our 1!d it is one influence among many); the 1!c differences between the sources were never
+analysed closely.
+
+*** Classic Precision and SuperPrecision
+
+Belladonna--Garozzo (summary on bridgewithdan.com). Natural positives on the longest suit, the 4--4--4--1 hands split
+by strength and singleton colour.
+
+1C
+    1D = 0--7
+    1H = 8+, 5+ !hs (1!s/2!c/2!d alike; longest suit, higher of equals)
+    1N = 8--13 balanced
+    2HS = 4--7, 6--7 cards, 2 of the top 4 (not AK)
+    2N = 14+ balanced
+    3CD = 8--13 4--4--4--1, black / red singleton
+    3HS = 14+, 1--4--4--4 / 4--4--4--1
+    3N = solid 6--7 card suit with a side control
+    4CD = 14+, 4--4--1--4 / 4--1--4--4
+
+- 1!c--1!d--1!h/1!s natural NF (5 cards, or 4 with a longer minor), 1N 16--19, 2N 20--22, 3N 25--27
+- after 1!c--1!d--1N responder's 2!c shows 6--7 hcp, 4--4--4--1 or balanced, then opener's rebids sort strength and
+  majors; 2!d/2!h are transfers
+
+*** Rigal Precision
+
+Barry Rigal, "Precision in the '90s" (Neill's summary). 1!c 16+.
+
+1C
+    1D = 0--7
+    1HS = 8+, 5+
+    1N = 8--13 balanced
+    2CD = 8+, 5+, game forcing
+    2H = any solid 6+ suit with no side control, or 5--5+ minors
+    2S = 4--4--4--1, 8--11 or 16+, game forcing (2N relays for the suit below the singleton)
+    2N = 14+ balanced
+    3CD = 12--15 4--4--4--1, black / red singleton
+    3HS = 3--6, 7 card suit with a top honour, NF
+    4x = semi-solid suit, no outside control
+
+- the interesting part is 1!c--1!d: opener's 1!h is FORCING (17+ balanced, or a two-suiter with !hs longest) and
+  responder then splits the weak hands: 1!s = 0--4 any or 5--7 balanced; 1N/2!c/2!d/2!h = 5--7 unbalanced transfers
+  to a 5(6)+ suit; 2!s 5--7 any 4--4--4--1; 2N 5--7 5--4--4--0 with 5 !ss. So the strength split of a split negative
+  is made on the SECOND round, after the opponents have had one chance to enter, and only when opener has the
+  forcing 1!h
+- 1!c--1!d--1!s is natural NF; 1N/2!c are transfers with a second negative as the first step
+- positives: opener can trump-ask by raising responder's suit (Gamma, then Epsilon control asks)
+- interference over 1!c: non-jump bids natural and GF, double 5--8, pass 0--4
+
+*** Power Precision
+
+Sontag--Weichsel (Hung's transcription). Positives from 9 hcp with controls; the negative is wider and opener's
+first rebid is almost always an artificial relay.
+
+1C
+    1D = 0--8 (or 9 with no control)
+    1HS = 5+, 9+, game forcing
+    1N = 9--14 balanced, game forcing
+    2CD = 5+, 9+, game forcing
+    2HS = 1--4--4--4 / 4--4--4--1, 9+ with a control
+    2N = 15+ balanced (4--3--3--3 or 4--4--3--2)
+    3CD = 4--4--1--4 / 4--1--4--4, 9+ with a control
+    3H = AKQJ sixth anywhere, 10+
+    3SN = AKQ seventh, without / with an outside control
+    4C = AKQ eighth
+
+- 1!c--1!d--1!s is artificial and forcing ("95% of the time"), responder then describes; 1!h is 5+ !hs or 20--23
+  balanced, forcing
+
+*** IMprecision
+
+Meyerson--Ieong (2009; ~/docs/bridge/IMprecision.pdf). The source of our 2!d intermediate opening, and one of many
+influences on our 1!d: 1!d 11--15 without a 5 card major or 6 card minor, 2!c/2!d 10--15 with 6+, 1N 13+--16. The 1!c is a relay structure
+designed around the in-between hands, graded in relay points (A = 3, K = 2, Q = 1):
+
+- super-positive 7+ R, weak-positive (game values, 2--6 R), semi-positive (2--6 R, less than game), negative
+
+1C
+    1D = negative or super-positive, any shape; or a balanced positive; or a hand that would rather ask
+    1H = 4+ !ss, or a balanced semi-positive
+    1S = 5+ !ds, or a balanced semi-positive without 4 !ss
+    1N = 5+ !hs, no 4 !ss or 5+ !cs
+    2C = 5+ !cs, unbalanced, no 4 card major
+    2D = 5+ !cs and 4+ !hs
+    2HS = three-suited, short !ss / !cs
+    2N = GF, 6 !cs, no singleton, 3--6 R
+    3x = other GF semi-balanced long suits
+
+- the 1!d catchall holds both the weakest and the strongest responders (as Revision Club's 1!d and our Weak Strong
+  Club 1!c--1!d--...): over 1!c--1!d opener rebids mostly at the one level (1N 17--20 balanced; 1!s natural, wide
+  ranging, forcing; 1!h natural or 21+ balanced) and responder relays with game values
+- interference over 1!c: over 1!h systems on (double = a 1!h response); over 1!d double = the strong 1!d response;
+  from 1!s up relays are off, two level TRANSFERS (cheapest two-level bid to the next suit), double takeout 5+,
+  jumps transfer preempts
+- after the response, relays continue while the opponents have taken at most two steps
+
+*** Ultra Club
+
+Dwayne Hoffman -- Larry Lowell (Ultra Club relay, 2007), with response frequencies on the card.
+
+1C
+    1D = 0--7 (47%)
+    1H = 8+, 4+ !ss, transfer (19%)
+    1S = 8+, 4+ !hs, transfer (14%)
+    1N = 11--14 balanced, or 15+
+    2C = 8+, one or both minors, no 4 card major
+    2D = 8--10 balanced
+    2HS = 8+, exactly 5M--3--3--2
+    2N = 15+ balanced
+    3CHD = 4--4--4--1 by singleton
+    3S = solid 6 card minor, no outside control
+    3N = solid 7 card suit
+
+- 4 card major transfer positives, with balanced hands split 8--10 (2!d) and 11--14 (1N)
+- over a double of 1!c: pass 0--4, redouble 5--7 with a major, 1!d 5--7 without, 1!h up systems on
+
+*** Extended Precision
+
+Roy Wilson's "Extended Precision" (precision-bridge.com): a club teacher's standard Precision, not new, but with one
+competitive idea worth keeping in view.
+
+1C
+    1D = 0--7
+    1HS = 5+, 8+
+    1N = semi-balanced, 8+
+    2CD = 5+ minor, 8+, no 4 card major
+    2HS = 6+, 5--8
+    2N = 5--5 majors or minors
+    3CD = 5+ minor, 16+, no 4 card major
+
+- over interference responder shows CONTROLS (A = 2, K = 1) with pass/double: over a one level overcall pass 0--1,
+  double 2, a bid 8+ hcp or 3+ controls; over a two level overcall pass 0--2, double penalty
+- over Mathe: their double (majors) is answered by 1N for the minors, their 1N (minors) by double for the majors
+- the 1!d opening's burden in a 5 card major Precision is answered by their own responding scheme ("ROOD")
+
+*** Meckwell and Other Notes from our Archive
+
+From our own earlier review notes (~/docs/bridge/bridge-bidding-systems-review-ARCHIVE.md, "strong 1c response
+goals"), not re-checked against current Meckwell cards.
+
+Meckwell (RM Precision): show the balanced range first, in case fourth hand bids and opener is flat too; otherwise
+transfer with a suit.
+
+1C
+    1D = 0--7
+    1H = 5+ !ss 8+, or 11--13 balanced
+    1S = 8+, transfer to !hs (1N to !cs, 2!c to !ds)
+    2D = 8--10 balanced ("Rodwell's best idea")
+    2H = 14+ balanced
+    2S = 8+, a short major: (41)44 or 04(54)
+    2N = 8+, 4--4--1--4
+    3C = any solid suit, 7 winners
+    3DH = 8+, 4--0--4--5 / 4--4--0--5
+    3S = 4--4--5--0, 8--10 (3N 11--13, 4!c 14+)
+
+"Meckwell Lite" is the Greco--Hampson shape: 1!h 8--11 without 5 !ss, 1!s 8+ 5+ !ss, 1N/2!c/2!d 12+ transfers to
+!cs/!ds/!hs, 2!h 14+ balanced, 2!s 12+ 4--4--4--1, 2N 12--13 balanced.
+
+A transfer Precision for third and fourth seat (BBO forum, "transfer precision in 3rd/4th"): 1!h 4+ !ss GF or 11--14
+balanced; 1!s 4+ !hs GF; 1N majors 5--4+ or 4--4--4--1 with a minor singleton; 2!c minors; 2!d 8--10 balanced; 2!h/2!s
+5M--3--3--2 / 6M--3--2--2 or a three-suiter; 2N 15+.
+
+An INVERTED structure (BBO forum, "strong 1c opening"), with its frequencies: 1!d = game force without 5--4--4--0
+(35%); 1!h = semi-positive, no unbalanced 5 card major (33%); 1!s = double negative (19%); 1N/2!c/2!d/2!h/2!s =
+semi-positives with 5--6 card majors; 2N/3x = game forcing 5--4--4--0 and solid suits. The game forcing hands keep
+the cheapest response and the relays, the weak hands are split three ways.
+
+Our own goals then, still open:
+
+- revision-style limited responses (quick to a part score), transfers (right-siding), or a quick range (8--11 / 12+):
+  12+ bids take more room than a 1!h 8--11, and fourth hand is less of a threat once the points are defined
+- 2!d 8--10 balanced lets opener declare more often; but a 1!h 8--11 already fills that generic role
+- after interference, not negative free bids: double 5+, new suit natural 8+, notrump GF with a stop (1N 8--11/16+,
+  2N 12--15), cue a takeout of 3+ suits stronger than double, jump cue a 4--4--4--1
+
+*** Popivanov Precision
+
+"Popivanov Precision" (bridgewithdan.com, 2021 pdf). Close to Askgaard--Konow's [Scandinavian Transfer
+Positives](#Scandinavian Transfer Positives): 1!h carries the spades or the strong balanced hand.
+
+1C
+    1D = 0--7
+    1H = 5+ !ss, 8+ GF; or 14+ balanced
+    1S = 8--13 balanced
+    1N = 5+ !hs, 8+ GF
+    2CD = 5+, 8+ GF
+    2H = 4--4--4--1, 7+ GF
+    2S = 5m--4--4--0, 7--10 GF
+    2N = solid suit
+    3x = 5--4--4--0 11+ by void
+
+- the positive starts at 8 hcp with an ace or king, or any 9; A+K (7 hcp) is also enough
+
+** Patterns
+
+- transfer positives are common: Zhang--Zhang, Askgaard--Konow, Kvangraven--Tundal, Sun--Cai, Kuo--So
+- the 8--13 balanced hand: natural 1N (Askgaard--Konow, Kvangraven--Tundal, Li--Zhang), a 1!s catchall (Zhang--Zhang,
+  Sun--Cai, Kuo--So), or Greco--Hampson's 1!h/2!h strength split
+- 14--15 balanced: 2!s or 2!h, or folded into the !s transfer
+- the 4--4--4--1 hands get two or three bids, by singleton colour or by strength
+- only Zamir--Toldeano copy Greco--Hampson's 8--11 1!h
+- the weak hands' strength split can come on the first round (De Roos--Arts 1!d/1!s) or the second (Rigal: after
+  1!c--1!d--1!h forcing, 1!s = 0--4 or 5--7 balanced, transfers 5--7 unbalanced): the second-round split gives
+  fourth hand a clean shot over a known negative but costs opener nothing when they stay out
+- a catchall 1!d holding both the weakest and the strongest responders: IMprecision, AEC, Revision Club
+- singleton-first relay structures (Auby-Ebenius, and the relay-after-positive pairs) grade strength in controls
+  rather than hcp
+
+** Simulating the Structures
+
+The constructive comparison (game and slam reached after each response) is the easy half. The hard half is fourth
+hand: a multi-meaning response (1!h = !ss or 14+ balanced, a 1!s catchall, a negative that may be game forcing) gives
+the opponents a cheap entry while opener does not yet know which hand responder holds. Questions to model:
+
+- how often fourth hand can enter over each response (an entry test like the band sims' over 1!d/2!d), and at what
+  level
+- opener's and responder's competitive decisions once they are in: how much a multi-meaning response costs compared
+  with a natural one that has already told the story (the band sims currently let responder decide as if the auction
+  were clean, see their model limits)
+- which hand declares: transfers right-side the strong hand, double dummy only partly sees it (the opening lead)
+- the preemptive value of high responses (2!s/2N/3x 4--4--4--1, 3M weak) against the room they cost opener
+
+*** The Opponents' Side
+
+The defender's theory is already in [Strong Club Defence Variants](alternatives.html#Strong_Club_Defence_Variants)
+(and what we play in [Opponents open Strong 1C](bidding-system.html#Opponents_open_Strong_1c)): over a strong 1!c the
+defenders expect not to own the hand, so they bid to obstruct, raise a found fit to the limit, and weigh giving away
+shape (the strong side usually declares) against taking room. Ambiguous two-suiters (Truscott, Whirlwind, majors or
+minors) are harder for an unprepared strong side but cap how high advancer can raise. Those defences are the obvious
+models for East-West in a simulation, direct over 1!c: natural, Mathe (X majors, 1N minors), majors focus,
+Truscott, Whirlwind.
+
+The same theory read from fourth seat, over our response:
+
+- after a pure negative (1!c--1!d 0--7, and more so a 0--4 split negative) fourth hand knows the strength is with the
+  opener only and the defenders may hold the balance: preempting is safe and the defence theory applies at full
+  force
+- after a response that may be weak or game forcing (De Roos--Arts' negatives, Revision's 1!d catchall) fourth
+  hand cannot tell whether their side is outgunned, so a preempt risks a penalty and a pass risks letting us
+  describe at leisure: the ambiguity defends as well as costs
+- after a multi-meaning positive (1!h = !ss or 14+ balanced, a 1!s catchall) the defenders know we hold game
+  values, so fourth hand bids only to obstruct or direct a lead, while opener has not yet learnt responder's hand
+  type: here the ambiguity costs us, the defenders' gain is our lost description
+- transfer positives leave the transfer suit for a cue and give fourth hand a double of an artificial bid (lead
+  directing) at no cost; several of the pairs above (Askgaard--Konow, Kvangraven--Tundal) keep transfers after
+  interference to win that back
+
+So a simulation of the structures needs East-West policies for both seats: second hand over 1!c (one of the
+defences above) and fourth hand over each response, with the entry level and the information fourth hand has
+(negative, ambiguous, known positive) driving how freely they bid.
+
+*** Choosing a Structure: Simulation and Memory
+
+The aim is a recommendation that weighs each structure's simulated IMPs against what it costs to remember and to
+play, favouring structures where the frequent auctions are easy even if a rare one gets harder.
+
+In brief (each part below opens with its verdict):
+
+- keep the Greco--Hampson positives and our 1!c--1!d majors-first continuations: no alternative structure clears its
+  extra memory
+- game forcing transfer positives are level with Greco--Hampson's (at most 1--2 ahead once the heart responses are
+  tidy); right-siding is worth about 0; the transfer structure without a negative is dropped
+- with our own opener our Weak Strong Club responses beat every structure tested
+- interference over the negative: our notes' plan (opener's takeout double, responder names a major or passes for
+  penalties) is best
+- second hand overcalling 1!h/1!s: our responses beat the negative double and the Precision ladders; the same
+  scheme holds over our 1!d, with an 8 hcp floor when we are vulnerable
+- right-siding: opener declaring pays when second hand overcalled, costs when fourth hand did
+- 1!c--(X) for the majors: our transfers kept
+
+**** The Method and the Memory Load
+
+Verdict: the sim scores IMPs and counts what each structure costs to remember; Greco--Hampson has the fewest
+multi-meaning responses (4% of hands) for its 10 meanings.
+
+The band sim c-struct (bridge-workbench band_sims/sc_c_struct.odin) supplies both halves:
+
+- IMPs: opener places the contract knowing the first response and their own hand (and, in the "+ask" variants, after
+  one more exchange in a clean auction); fourth hand enters over each response by what it can tell (known weak /
+  weak or game forcing / known positive), after which a multi-meaning response is not clarified and East-West
+  compete to par
+- memory and play: its --load table counts, per structure, the distinct response meanings, the rare ones (under 2%
+  of strong 1!c hands: memory spent on little), and the share of hands in a multi-meaning bid, a transfer, or an
+  artificial bid
+
+The load table over 114,000 strong 1!c hands (second hand silent):
+
+| structure | meanings | rare | multi-meaning | transfer | artificial | West can enter |
+| Greco--Hampson | 10 | 3 | 4% | 3% | 82% | 43% |
+| Traditional | 10 | 4 | 19% | 0% | 49% | 43% |
+| Zhang transfer | 10 | 3 | 31% | 20% | 80% | 43% |
+| Scandinavian | 10 | 2 | 12% | 19% | 53% | 43% |
+| Split negative | 12 | 4 | 66% | 9% | 84% | 31% |
+| Transfer 0+ | 11 | 1 | 88% | 91% | 9% | 30% |
+| Meckwell | 10 | 2 | 16% | 31% | 68% | 43% |
+| Rigal | 13 | 4 | 47% | 0% | 49% | 43% |
+| G--H, major-showing negative | 12 | 3 | 50% | 36% | 49% | 43% |
+
+- artificial includes the 1!d negative (47% of hands) wherever it is a pure negative
+- the counts are of the FIRST response only, as the sim models it; a structure's continuations (relays, transfers
+  after the negative) are a separate memory cost, still to be counted
+- the split negative and no-negative structures keep West out more often (31% / 30% against 43%) because a
+  response that may be weak or game forcing is a riskier one to bid over
+
+A recommendation then reads: a structure is worth adopting over Greco--Hampson if its IMP gain clears its extra
+memory, e.g. charging some fraction of an IMP per 100 boards for each extra meaning and each rare meaning, the
+fraction being the partnership's call.
+
+**** Response Structures Compared
+
+Verdict: nothing beats Greco--Hampson on the first response; with one more exchange, its positives plus our
+majors-first negative are best.
+
+The IMPs (December 2026, 60,000 strong 1!c boards a run, IMPs per 100 strong 1!c boards against plain
+Greco--Hampson; standard errors about 1--2.5, and separate runs differ by a few IMPs):
+
+- first response only (opener places the contract at once): nothing beats Greco--Hampson. Zhang and split negatives
+  are level within the noise; Rigal, Meckwell, Traditional, Scandinavian and transfer-without-negative lose 6--15
+  silent and 14--26 with fourth hand competing. Greco--Hampson's edge is on the 12--15 responder hands: 8--11 all go
+  through 1!h, so every 12+ positive shows its shape at once
+- with one more exchange after a weak response (the "+ask" variants), Greco--Hampson positives plus a 0--7 negative
+  that shows a 4+ major on the second round (hearts first, opener placing: our 1!c--1!d majors-first
+  continuations) is best silent (+46 against +27 for plain Greco--Hampson +ask, +31 for transfer-without-negative,
+  +37 for Rigal) and level with transfer-without-negative when fourth hand competes (+11 to +16 against +15 to +17)
+- what transfer-without-negative buys is the major surviving fourth hand's entry: our negative is bid over 43% of the
+  time and the major is then lost, the transfer responses (which also hold game forcing hands) only 30%. It pays
+  for that on the 12--15 hands, at 11 meanings, 88% of them multi-meaning
+- the 4-4 major found on the second round is worth more than any first-round structure change; the weak responder
+  with a 5+ major is the frequent auction where the gains are
+
+Recommendation: keep the Greco--Hampson positives and our 1!c--1!d majors-first continuations. No alternative clears
+its extra memory. The one open question is interference over the negative, where the major is lost.
+
+**** Transfer Positives Revisited
+
+Verdict: game forcing transfer positives on top of our negative are level with Greco--Hampson's, at most 1--2 IMPs
+ahead; the transfer structure without a negative is dropped.
+
+We keep Greco--Hampson for reasons outside the data too. Transfer positives have no standard write-up (Meckwell's
+notes, a short chapter in Precision Today and forum threads, each with its own continuations), so on top of a strong
+club that is already uncommon they would suit one partnership at most, while Greco--Hampson and Standard Modern or
+older Precision are close to standard. The model also charges nothing for bidding room: Zhang shows 12+ with 5
+!hs at 2!d (Greco--Hampson 1N) and 8--11 with !hs and a minor at 2N, so its 1--2 IMPs are an upper bound.
+
+Rerun 2026-12-12 with a strong only 1!c (60,000 boards, seed 777, fourth hand entering unless said, East-West
+competing to par, rule-based opening lead; IMPs per 100 strong 1!c boards, in the order neither, both, we not
+vulnerable and they are, we vulnerable and they not). The declarer now follows the method: a suit responder names
+naturally is responder's; a transfer's suit is opener's when fourth hand is silent and responder's when fourth hand
+has entered (opener does not complete, responder bids it); notrump and opener's own suits are opener's in every
+structure.
+
+- right-siding is worth about +1 with a double dummy lead and about 0 with the rule-based lead: most positives end
+  in notrump or opener's suit, which opener declares in every structure, and after fourth hand's entry both
+  structures leave responder's suit with responder
+- Zhang as first encoded (2N = 8+ with !hs and a minor, 2!d = 12+ !hs without one) lost 2.5 to 3.1 to
+  Greco--Hampson, all on the 12+ heart hands. With 2!d = any 12+ with 5 !hs and 2N only 8--11 with !hs and a minor
+  it gains +1.9 to +2.3; with our majors-first negative and the opener's double over interference, +1.1 to +2.2 on
+  Greco--Hampson with the same negative (one more exchange), +1.4 to +2.4 with fourth hand silent. That is within
+  about two standard errors, and the transfers' own costs (fourth hand's lead-directing double of the artificial
+  bid, opener's rebids a step higher over the 1!s catchall) are not modelled
+- transfer-without-negative led by 5 to 15 with one more exchange, all of it from responder's 0--7 hands with a 5+
+  major opposite 16--18. Without fourth hand's entry over the response it trails Greco--Hampson with our negative by
+  5 to 9 (+32 to +47 against +40 to +55), so its lead is the entry model's assumption that fourth hand bids over a
+  known negative 43% of the time and over a response that may be weak or strong only 30%; against light overcalls
+  it lost 26 to 43 (earlier run, opener declaring, double dummy lead). The model also tells opener weak or game
+  forcing at once, which the structure says only on the next round, so the missing game force costs nothing there.
+  Dropped
+- a negative that shows its longer major and whether it has 4 or 5+ cards (instead of 4+ !hs first): +9 to +11 with
+  one more exchange (+4 to +7 on the first response) when fourth hand is silent over the response; with fourth hand
+  entering about 0 with one more exchange and -3 to -4 on the first response (not isolated; the finer split leaves
+  fewer boards to train each group on)
+
+**** Our Own Weak Strong Club Responses
+
+Verdict: with our own opener our responses lead once there is one more exchange; the gain is the 4 card major
+positives opposite a 14--15 balanced opener.
+
+Our own Weak Strong Club 1!c responses (1!d 0--7 with the majors-first continuations, or 8--9 balanced without a 4
+card major; 1!h/1!s 8+ with 4+ cards; 1N/2!c minor transfers; 2!d/2!h balanced game forcing; 2!s minors; 2N 16--18)
+were run against the same structures with our own opener (14--15 or 21+ balanced, 16+ unbalanced; IMPs per 100
+strong 1!c boards against plain Greco--Hampson, December 2026). The model clarifies a multi-meaning bid on the next
+round for free, so each figure is given with and without opener learning whether a 1!h/1!s/1N/2!c positive is 8--11
+or 12+. With fourth hand competing, on the first response ours is -0 to -8 (-6 to -12 without the strength split),
+against -4 to -7 for Greco--Hampson with our majors-first negative and about 0 for Zhang; with one more exchange
+ours is best, +34 to +37 (+23 to +25), against +19 to +26 and +21 to +29. With fourth hand silent ours leads
+clearly: +35 to +43 on the first response (+31 to +39) and +83 to +100 with one more exchange (+69 to +86), against
++53 to +69 for Greco--Hampson with our negative. The gain is in the opener 14--18 row on responder's 8--15 hands:
+opposite a 14--15 balanced opener the 4 card major positives find the 4-4 fits that Greco--Hampson's 8--11 1!h
+catchall hides. We lose a little opposite a 22+ opener (-7 to -9). No change: nothing tested beats our responses
+with our opener. Encoding assumptions: balanced 12--15 hands with a 5 card major bid the major; the 3 level and
+higher jumps are folded into the other bids; opener's 7 card major upgrades are left out.
+
+**** Model Limits of c-struct
+
+Model limits: declarer is always opener except in the 2026-12-12 rerun (Transfer Positives Revisited), where it
+follows the method; only one extra exchange is modelled,
+the "+ask" exchange for the non-hybrid structures lets responder place the contract, and the continuations' own
+memory cost is not counted.
+
+**** Interference over the Negative
+
+Verdict: our notes' plan gains +12 to +17 over losing the major, at every vulnerability.
+
+Interference over the negative, simulated (fourth hand competing to par, IMPs per 100 strong 1!c boards; every
+plan bids above West's actual call: its longest 5+ suit at the cheapest level, a jump with 6+ and under 10 hcp,
+else a takeout double). Against the "major lost" plan, our notes' plan (opener bids as over their opening:
+takeout double, then responder names a 4 card major or passes for penalties; opener may also double for
+penalties) gains +12 to +17 at every vulnerability. Opener passing and leaving responder to bid the major freely
+gains less, +5 to +9, because it gives up the penalty pass. A double showing "a major" without saying which helps
+nothing. Against an aggressive West, not vulnerable (any 5 card suit with 3+ hcp, a 4 card major at the 1 level
+with 8+), our notes' plan gains +12 to +17. Split by responder's holding in West's suit, the gain divides between
+responder with 0--2 cards there (finding the major) and responder with 4+ (the penalty pass), each 30% to 65% of
+it; per board, 4+ small cards gain as much as 4+ cards with the ace, king or queen. The responder's trumps sit under the
+overcaller, so the gain is from length, not from honours a double dummy defence plays perfectly. Model limits: the
+double dummy defence still flatters penalty doubles, and East-West may run from one to their par contract.
+
+**** Second Hand Overcalls 1!h or 1!s
+
+Verdict: our responses kept; only a strong-only 1!c against light overcalls finds anything better (the negative
+double over 1!s; pass 0--7 and double 8+ when only they are vulnerable).
+
+Second hand overcalling 1!h or 1!s over our 1!c, tested and not adopted (IMPs per 100 boards of the auction; the
+overcaller's partner never bids, though East-West may compete to their par). Our responses beat both Precision
+ladders (pass 0--4 and double 5--7; pass 0--7 and double 8+) by 6 to 29, and beat the negative double over 1!h by 1 to 6. Two ways of giving responder's 8--9 hcp hand
+with no stop and nothing natural to bid a call instead of a pass were tried. A catch-all double gains 2 to 9 when we
+are vulnerable, about 0 at neither, and loses 6 over 1!s when only they are vulnerable; it also stops the double
+promising four cards in the other major, which opener's rebids and the competitive continuations rely on, and the
+model never lets the overcaller's partner raise. Natural 2!c/2!d forcing one round from 8+ hcp loses 1 to 6 at
+most vulnerabilities (gaining at most 2.5 when we are vulnerable), and that is before the lost transfers, which the
+model cannot value: the 8--9 hand does better passing and letting opener reopen, and the 11+ hands with a long minor
+show less than the game forcing transfer.
+
+With a strong only 1!c (16+ any shape, as in the Precision variant) the same responses still beat the negative
+double and both ladders over 1!h. Over 1!s they beat the negative double against sound overcalls (8+ hcp), but
+against light ones (4+ hcp) the negative double gains 2 to 14 at every vulnerability. Pass 0--7 and double 8+ gains
+15 to 17 against light overcalls only when they are vulnerable and we are not, all of it from penalties after
+opener's reopening double, which double dummy defence flatters.
+
+**** Over Our 1!d
+
+Verdict: the same scheme wins and the 1!c and 1!d trees stay parallel; an 8 hcp floor only when we are vulnerable.
+
+Over our 1!d (shared by both systems, 11--13 balanced or 11--15 unbalanced) the same response scheme beats the
+negative double over 1!h and 1!s at every vulnerability, against sound and light overcalls alike (by 0 to 23), so
+the 1!c and 1!d trees stay parallel. One difference was found: the light 6--7 hcp actions (1!s, the double and 1NT
+over 1!h; 2!d and 1NT over 1!s) lose when we are vulnerable. A floor of 8 hcp gains 8 to 10 over 1!h and 16 to 23
+over 1!s when we are vulnerable (floors of 7 and 9 gain less), is flat (0 to +2.5) at neither vulnerable, and
+loses up to 7 when only they are vulnerable, so the 8+ floor applies only when we are vulnerable. Opposite an
+11--15 opener the light call often goes down where defending 1!h or 1!s scores better; opposite the strong 1!c
+there is no such loss. Model limits: double dummy and East-West competing to par give the light call no credit
+for lead direction or obstruction, so the true margin is smaller.
+
+**** Who Should Declare after a Positive
+
+Verdict: opener declaring gains when second hand overcalled (a reason for transfers after 1!c--(1M)), loses when
+fourth hand overcalled; our natural 1!h/1!s positives lose nothing by it.
+
+Who should declare after a positive response, the gap in the c-struct model limits above, counted double dummy from both
+seats (IMPs per 100 boards, the better seat's par level in responder's suit and in notrump): opener declaring, as
+after a transfer, gains 15 to 33 when fourth hand is silent, and loses 31 to 81 when fourth hand overcalls,
+because the overcaller is then not on lead and their partner leads through to them; notrump loses most. Fourth
+hand overcalls about 29% of the time (a 5 card suit and 8+ hcp), so weighted together the side is worth 2 to 4 in
+the suit and 0 to -4 in notrump: transfer positives gain nothing from right-siding once the opponents compete, and
+our natural 1!h/1!s positives lose nothing by it. This counts only the declaring side, not the room a transfer
+gives fourth hand or the overcall's value as a lead director.
+When second hand overcalls 1!c instead (and responder still has a positive), the effect reverses and is larger:
+opener declaring gains 67 to 89 in the suit and 118 to 158 in notrump (44 to 60 and 76 to 101 with aggressive
+overcalls of 4+ hcp), because the overcaller is then on lead and the protected holding is the strong hand's.
+Second hand overcalls about 29% of the time. This backs responses that make opener declarer after 1!c--(1!h/1!s),
+as a declarer effect only (it assumes the overcall leaves responder's positive unchanged).
+With a rule-based opening lead in place of the double dummy one (5 million deals), both effects roughly double:
+second hand overcalling, opener declaring gains 116 to 123 in the suit and 244 to 257 in notrump when we are not
+vulnerable (138 to 147 and 293 to 307 when we are); fourth hand overcalling, it loses 69 to 92 in the suit and 166
+to 221 in notrump. With fourth hand silent the figures are unchanged.
+
+**** 1!c--(X) for the Majors
+
+Verdict: our transfers kept.
+
+Over 1!c--(X) showing both majors, the Precision ladders and Standard (natural 1!h/1!s, natural 2N) first looked
+better than our transfers by 3 to 11, but the model made opener declare in every method. With the declarer
+following the method (a strain responder names naturally is responder's), double dummy still gives the
+alternatives 0 to 9; with a rule-based opening lead our transfers win, by 8 to 14 against Standard and 0 to 12
+against the ladders (the doubler, with both majors, is on lead into opener). Kept.
+
+* 2D 9--12 Intermediate
+
+Under consideration, not decided. Tom and Jenni Carmichael (2024 Mixed USBC system summary form) play a strong 1!c
+with natural 2!c 9--15 and 2!d 9--12, both 6+ cards, and open every balanced 10 not vulnerable.
+Our 2!d opening is 10+--15 (good 10s only).
+
+Gains:
+
+- a 4 point range instead of 6: responder judges game more easily and 2!d is passable more often
+- the 9 counts open, which matters most not vulnerable
+
+Knock-on effects of moving 13--15 6+ !d hands into 1!d:
+
+- over 1!d--1M opener's natural rebids are taken: 2!d is the artificial good raise, 3!d the !d mini-splinter
+  raise, 2!c 5--4+ minors, 1N flat 11--13
+- 1!d--1M--2!d can stay the artificial raise, but a natural 3!d jump rebid would then displace the !d mini-splinter;
+  1!d holds the 4--4--1--4 three-suiters (no Precision 2!d), so raises short in !ds do happen
+- an "either minor" mini-splinter in the 2N rebid (the !c mini-splinter) with an ask would free 3!d, at a step's cost
+- or, as the hands are rare (6+ !ds, 13--15, no 5 card major), a 2!c or 1N rebid with a slight lie, blurring our
+  cleanest 1!d rebids
+- 1!d--1N and responder's own 2!d are unaffected
+
+Balanced 10s not vulnerable: 1!d would become 10--13 flat, widening the 1!d--1N/2N invitational ranges and the
+1!d--2m game forcing threshold (the philosophy's "would be fun, but unlikely"). In 3rd seat it costs little; or only
+at favourable vulnerability in 1st/2nd.
+
+Simulation (2026-12-08, d2-range in the workbench's band_sims, 50000 boards, seed 11, competing with the entry model
+and silent, all four vulnerabilities; IMPs per 100 boards of 6+ !d 9--15 hands against the notes' 10--15):
+
+- moving 13--15 into 1!d LOSES everywhere: 2!d 10--12 plus 1!d with 13--15 is -9 to -18 competing, -21 to -25 silent,
+  all from the 13--15 hands (13 counts the worst), even though the 1!d route was given a clean "13--15, 6+ !ds" rebid
+  that costs the other 1!d rebids nothing; the wide 2!d with the 2N enquiry handles the 13--15 hands better than
+  1!d (a weak responder passing 1!d, a misfit stuck in the 3!d jump)
+- opening the 9s and bad 10s (2!d 9--15) gains +18 to +22 competing, +38 to +56 silent; 9--12 with 1!d nets +9 to +19
+  only because its bottom gain outweighs its top loss. But this rests on the pass branch, which is biased towards
+  opening: after North passes, South may only play notrump or its own major, never North's !ds (as in the earlier
+  2!c/2!d range study, where opening every 10 was a small gain judged not sound)
+- 12 hcp hands: no difference between the ranges
+
+- the loss is the 1!d--1M--3!d jump opposite a responder with almost nothing (responding only to avoid passing
+  1!d): it sits with the 0--9 responders, nothing with 10+
+- a natural 1!d--1M--2!d rebid (13--15), 3!d kept for a good suit (2 of the top 3 honours, or 7+): no better (-10 to
+  -17 competing, -17 to -21 silent), as most 13--15 hands with 6+ !ds have a suit that good, so they still jump
+- always the natural 2!d rebid: about level (-2.6 to -4.8 competing, +1.8 to +4.9 silent; the 13s still lose, the
+  15s gain a little), and that is before counting the cost of 2!d no longer being the artificial good raise
+
+So the Carmichael 9--12 2!d is rejected for its top: keep 13--15 in 2!d. The bottom (9s, bad 10s) is unresolved
+until the pass branch lets the diamonds be played.
+
+* 1m--(1!h): Transfer to Notrump
+
+Research only, not adopted. After 1!c (14--15 balanced) or 1!d and a 1!h overcall, responder's 1!s would be a
+transfer to notrump so that opener declares it (as after 1!d--(X)), and the double would show 4 OR 5 spades instead
+of exactly 4 (with 1!s = 5). The same considerations apply after both openings.
+
+Simulation (2026-12-11, nt-xfer in the workbench's band_sims, 30000 boards per auction, seed 11, competing, all four
+vulnerabilities; responder 6--11 with 4 or 5 spades, or balanced with a heart stop in the 1N/2N ranges; West raises
+to 2!h with 3+ hearts and 5+ hcp, about a third of the spade hands, and jumps to 3!h with 4 hearts and 0--9;
+spades declared by whoever names them first). IMPs per 100 boards of the auction, transfer against current, in the
+order neither, both, we not vulnerable and they are, we vulnerable and they not:
+
+- 1!d--(1!h): +5.6, +9.5, +5.2, +10.6 double dummy; +6.1, +9.2, +5.5, +12.6 with a rule-based opening lead
+- 1!c--(1!h): +3.0, +6.9, +4.1, +5.1 double dummy; +8.9, +16.8, +11.4, +11.2 with the rule-based lead
+
+The gain is notrump declared by opener and the 5 spade hands when West passes (opener then declares the spades).
+The cost of not knowing 4 from 5 shows when West raises to 2!h (5 spade hands lose 0.07 to 0.46 IMPs a board), not
+over 3!h, because responder still has a second call to show the fifth spade.
+
+Opener with 3 spades after the double when West raises (IMPs a board against passing it out):
+
+- over 3!h opener passes and responder bids 3!s with 5: best at every vulnerability and strength (+0.4 to +1.4;
+  opener's 3!s or 4!s only draw level with 15+ hcp)
+- over 2!h opener with 14+ bids 2!s (+1.0 to +1.9 against +0.9 to +1.2 for passing), except when both sides are
+  vulnerable; with less, or both vulnerable, opener passes and responder bids 2!s with 5; opener's 3!s never
+
+Opener 14--15 with 2 spades when West raises: passing is best, with or without a heart stop. A double asking
+responder to bid notrump with a stop (3N with 10+ over 2!h, 8+ over 3!h; without a stop 5 spades bid spades and 4
+pass for penalties) loses 0 to 3 IMPs a board, and opener's own 3N loses 1 to 9 (level only over 3!h at neither
+with a stop); the values for game are rarely there (opener 14--15 and responder 6--11).
+
+The strong 1!c (16+ unbalanced or 21+ balanced; a later run of 60000 boards per auction, responder 6--10, 5!c/5!d
+allowed as contracts) gains most from the transfer: +14.4, +20.9, +18.0, +18.6 with the rule-based lead (the same
+run gives 1!d +3.1, +12.7, +6.8, +12.7 and the 14--15 1!c +7.1, +15.7, +14.5, +11.8).
+
+Opener 16+ with 2 spades when West raises, IMPs a board against passing it out, rule-based lead:
+
+- over 2!h, 16--17 with a heart stop: 2N, responder raising to 3N with 7+ (+0.6 to +2.8; with a 6+ minor +2.6
+  to +3.9), a touch ahead of 3N direct (0.0 to +2.0) and the double (+1.0 to +2.3; ahead only when we are not
+  vulnerable and they are); 18+ with a stop bids 3N (+2.3 to +6.7 at 18)
+- over 2!h with no stop and a 6+ minor: double, then 4 of the minor when responder has no stop and only 4 spades
+  (+1.9 to +3.1, against -0.2 to +1.7 for 4m direct and worse for 3N or 5m)
+- over 3!h with a 6+ minor: 3N with a stop (+3.1 to +4.9), 5 of the minor without one (+2.9 to +4.8, ahead of
+  doubling first, which keeps +1.2 to +3.3)
+- no stop and no 6+ minor: the double (about +1 at neither and when we are vulnerable and they are not, about 0
+  otherwise); 2N or 3N without a stop loses
+
+Model limits: West never bids or doubles over the artificial 1!s; our side never doubles West's raise for penalty
+except as above; responder's second spade bid ignores strength; after opener's double or 2N responder only bids
+notrump or spades or passes (never 4!d), on fixed point counts; a passed double is scored from West's undoubled
+result.

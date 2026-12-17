@@ -190,8 +190,8 @@ Examples:
 - 1N--2C--2M--3m--3x--4m. Was finding best game until 4m implied slam interest
 - 2N--3C--3D--4D. 4 level first time to show !ds, to even suggest !d slam try
 - 2N--3C--3S--4D. Same, first time to show !ds. 4H only way to slam try !ss
-- 1C--2D--3D--3x--4D. Similarly, game focussed opposite flat hand, until rebid 4m
-- 1C--2H--3m--3x--4m. Same, only responder stronger balanced.
+- 1C--2D--3D--3x--4D (weak strong club). Similarly, game focussed opposite flat hand, until rebid 4m
+- 1C--2H--3m--3x--4m (weak strong club). Same, only responder stronger balanced.
 - 1D--2D--2H--2S--2N--3DHS--3N--4D. When the limited flattish hand could have 1--3 !ds, asking rather than Minorwood better
 - 1M--2m--2N--4m. Again flattish opener, responder may want some indication of reject or accept
 
@@ -269,7 +269,7 @@ A less pressured flag bidding situation.
 - after rebidding own suit instead of flagging, unbid suit flags it and either Constrained or Auto RKB follows
   depending on steps free
 
-Very unlikely there would be 2 free suits to bid. Auctions such as 1C--2D--3D--3S--4C (!d + !s two suiter opposite
+Very unlikely there would be 2 free suits to bid. Auctions such as 1C--2D--3D--3S--4C (weak strong club, !d + !s two suiter opposite
 balanced GF) use either of the 2 free bids as implied cue bids because 3N is a natural possibility. Her 4C is an implied
 cue bid. The balanced hand has at most 3 !ds. TODO update implied cue bid policy. Maybe Baron best on example instead of 3D if had !cs.
 
@@ -864,9 +864,9 @@ It is not a quantitative minorwood situation - there was neither agreement, nor 
 
 Examples:
 
-- 1C--1H--3C--3D--4C - 4th suit 4S is RKB
-- 1C--1H--3D--3S--4D - 4S 2nd responder suit is RKB
-- 1C--1H--3C--3H--4C - 4D/4S control bids, no RKB
+- 1C--1H--3C--3D--4C (weak strong club) - 4th suit 4S is RKB
+- 1C--1H--3D--3S--4D (weak strong club) - 4S 2nd responder suit is RKB
+- 1C--1H--3C--3H--4C (weak strong club) - 4D/4S control bids, no RKB
 
 Note, the What is 4N [1 Minor by 1 Partner Each](#1 Minor by 1 Partner Each) specially covers the awkward case for both
 minors where one of the minor bids may not be forcing.
@@ -987,7 +987,7 @@ best 3 Major. The UNLIMITED hand triggers the ask.
 
 For minors (rare, hard to imagine double agreement sequences). 1D--2C--2D...not really.
 
-A 1C--1N--3C--3D--4D auction has the 1C opener (unlimited hand) bidding 4D, so double ask. The 1N--3D--4m--4m+1 auction
+A 1C--1N--3C--3D--4D auction (weak strong club) has the 1C opener (unlimited hand) bidding 4D, so double ask. The 1N--3D--4m--4m+1 auction
 is *known balanced* opposite 5--5+ hand, so 4m+1 can be double ask.
 
 **** Double Fit Examples
@@ -996,7 +996,7 @@ is *known balanced* opposite 5--5+ hand, so 4m+1 can be double ask.
 
 - 1C/1D--1S--2S--3C--4C. The 4C double agreement is by the limited hand, so 4D double ask...
 
-- 1C--1S--2D--2N--3C--3D--4D. Odwrotka, opener shows at least 5!s+4!ds. Unlimited hand double agrees at 4 level, so double ask...
+- 1C--1S--2D--2N--3C--3D--4D (weak strong club). Odwrotka, opener shows at least 5!s+4!ds. Unlimited hand double agrees at 4 level, so double ask...
 
 - 1D--1H--2H--3D--4D. Here 4m+1 by unlimited hand is signoff, so change rule to next free.
 
@@ -1039,7 +1039,7 @@ what about strong club, would a ~18/19-21 hand also never splinter but only EKB?
 
 **** Examples in Competition
 
-- 1C--(1S)--3H--(3S)--4S EKB unlimited, first support example
+- 1C--(1S)--3H--(3S)--4S (weak strong club) EKB unlimited, first support example
 - 2D--(3S)--X--4S control bid, NOT EKB, not unlimited enough (if 7/6--5 freak then cue bids fine)
 - 1H--(2S)--3C--(3S)--4S control bid, NOT EKB, again not unlimited enough
 
@@ -1266,7 +1266,7 @@ the way to game
   good enough for a 3S rebid (1 loser suit), but has extra in shape/strength e.g. AQJxxx x Kxx Axx with top range points
   and a 6 card suit
 - Only in a GF and major raised/agreed/set (not simple preference). Examples include 2/1 GF bids then raises,
-  1C--1H--1S--3S, Odwrotka responses showing 6+ cards, agreed major after FSF or 1N Stayman/Smolen and some after a 1!d
+  1C--1H--1S--3S (weak strong club), Odwrotka responses showing 6+ cards, agreed major after FSF or 1N Stayman/Smolen and some after a 1!d
   opening.
 - Most auctions where it's relevant are noted explicitly
 - After Jacoby 2N the 3N bid depends on the specific sequence
@@ -1324,7 +1324,7 @@ Often there is some sort of two tier splintering option. General approach is...
 
 *** Two Tier By Unlimited Strong Club
 
-E.g. 1C--1M--3M artificial vs. 1C--1M--4m
+E.g. 1C--1M--3M artificial vs. 1C--1M--4m (weak strong club)
 
 - lower splinter is hcp strength tiered to ~16--18, mild extras in some form, either singleton or void
 - higher splinter shows greater strength, ~19--21, either singleton or void

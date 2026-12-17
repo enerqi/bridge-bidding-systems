@@ -1,0 +1,1025 @@
+#+TITLE: 1C strong opening (Precision)
+
+* 1C Opening
+
+Strong only, chiefly as Greco--Hampson Precision (Dan Neill's 2019 write-up, itself close to Standard Modern
+Precision, with 1!c--1!h denying 5+ !ss and 1!c--1!s natural 8+).
+
+- 16+ unbalanced
+- 17+ balanced: [17--18 rebids 1N, 21--22 rebids 2N, 23+ via Kokish](#NT Ranges and Scheme Situations)
+- upgrade a one-suited 1M hand with 7+ cards and 7.5+ playing tricks (8+ with 6 cards, which needs 16+ hcp anyway),
+  counting the suit opposite a singleton with a normal break; see [1H Opening](#1H Opening)
+
+1C
+    (any) = [1!c interference](#1C Interference)
+    [1D](#1C--1D) negative 0--7 hcp
+    [1H](#1C--1H) 8--11 hcp, any hand without 5+ !ss (unless 5!ss--6 other), A+K is enough
+    [1S](#1C--1S) 8+ hcp, 5+ !ss
+    [1N](#1C--1N) 12+ hcp, 5+ !hs
+    [2C](#1C--2C) 12+ hcp, 5+ !cs
+    [2D](#1C--2D) 12+ hcp, 5+ !ds
+    [2H](#1C--2H) balanced 12--13 or 16+
+    [2S](#1C--2S) 12+ hcp, any 4--4--4--1
+    [2N](#1C--2N) 14--15 balanced
+    3x weak, 7 card suit headed by KQ or KJ10 and nothing outside
+    4x weak, 8 card suit headed by KQ or KJ10 and nothing outside
+
+Terms used below, as in the source:
+
+- relay: the cheapest bid, asking opener or responder to describe further
+- l/m/h short: shortness in the lower/middle/higher side suit (n = no shortness)
+- flag: agrees the suit as trumps, then cue bids
+- Woody: after a relay auction, once the relayed hand's exact shape is known, the relayer chooses the strain:
+  - 3M (if available) = natural flag, then cue bids
+  - 3N = to play
+  - 4!c = puppet to 4!d, then a natural NF slam try in any strain
+  - 4!d = puppet to 4!h, then a sign off in any strain
+  - 4!h/4!s/4N = RKC for partner's lower/middle/higher suit (usually there is a clear shortest one from the relays)
+  - 5!c+ = RKC responses, with partner's short suit as trumps (rare)
+  - if relays were available but not all used, bids are natural/to play, no Woody (e.g. 2!d--2N--3!c--4M)
+
+A passed responder (1!c in 3rd/4th seat) has different responses: see [1C by a Passed Hand](#1C by a Passed Hand).
+
+** 1C--1D
+
+Negative 0--7 hcp. The opener's rebids follow modern Precision, majors first.
+
+- opener's GF rebids opposite the negative (2!s, the 3 level jumps): roughly 10 playing tricks with a minor suit,
+  9 with a major, or around 22+ hcp
+
+1C--1D
+    P = 6(5)+ !ds minimum, when even 1N/2!d looks dangerous opposite a weak hand
+    1H = [natural, forcing one round, 4+ !hs, maybe a longer minor, unlimited](#1C--1D--1H)
+    1S = [natural, forcing one round, 4+ !ss, maybe a longer minor, unlimited](#1C--1D--1S)
+    1N = 17--18 balanced, 5M--3--3--2 may choose 1M or 1N, [NT system on](#1NT Opening)
+    2C = ~16--21, natural 6(5)+ !cs (5 only with 4 !ds), no 4 card major
+        2D = natural ~5--7 hcp, maybe !c support
+            P = minimum with !d tolerance
+            2H = artificial, F1, any 18--21 without a natural bid
+                2S = artificial, forcing, minimum, no fit
+                    2N = NF, to play
+                    3CD = NF, to play
+                2N = max, no fit
+                3C = max, !c fit
+                3D = max, 6+ !ds, no !c fit
+            2N = NF, minimum, NT suited e.g. (3--2)--2--6 3--3--1--6
+            3C = NF, minimum, 6+ !cs
+            3D = NF, invite, !d support, ~17--18
+        2H = natural ~5--7 hcp, maybe !c support
+            2S = artificial, F1, any 18--21 without 3 !hs
+                2N = NF, any minimum, no fit
+                    3CH = NF, to play
+                3C = max, !c fit
+                3H = max, 6+ !hs, no !c fit
+                3N = max, 5 !hs, no fit
+            2N = NF, minimum misfit e.g. 3--1--4--5
+            3C = NF, minimum, 6+ !cs
+            3H = NF, invite, 3 !hs
+            4H = to play
+        2S = natural ~5--7 hcp, maybe !c support
+            2N = NF, minimum misfit, 5!cs + 4!ds e.g. 1--3--4--5
+                3CDS = NF, to play
+            3C = NF, minimum, 6+ !cs
+                3S = NF, to play
+            3D = artificial, forcing one round, any 18--21 without 3 !ss
+                3H = artificial, any minimum, no fit
+                    3S = NF, to play
+                3S = max, 6+ !ss, no !c fit
+                3N = max, 5 !ss, no fit
+                4C = game force, !c fit
+            3S = NF, invite, 3 !ss
+            4S = to play
+        2N = natural invite
+        3C = natural invite
+        3DHS = ~6--7 good 2 honour 6 card suit / 1 honour 7 cards (not sound 7 card preempt)
+    2D = ~16--21, natural 6(5)+ !ds (5 only with 4+ !cs), no 4 card major
+        2H = natural ~5--7 hcp, maybe !d support
+            2S = artificial, F1, any 18--21 without 3 !hs
+                2N = NF, some minimum, no fit
+                    3DH = NF, to play
+                3D = max, !d fit
+                3H = max, 6+ !hs, no !d fit
+                3N = max, 5 !hs, no fit
+            2N = NF, minimum misfit e.g. 3--1--5--4
+            3C = NF, minimum, 4+ !cs (choice of minors)
+            3D = NF, minimum, 6+ !ds
+            3H = NF, invite, 3 !hs
+            4H = to play
+        2S = ~5--7 hcp, natural 5+ !ss
+            2N = artificial, F1, any 18--21 without 3 !ss
+                3C = artificial, any minimum, no fit
+                    3DS = NF, to play
+                3D = max, !d fit
+                3S = max, 6+ !ss, no !d fit
+                3N = max, 5 !ss, no fit
+            3C = NF, minimum, 4+ !cs (choice of minors)
+                3DS = NF, to play
+            3D = NF, minimum, 6+ !ds
+                3S = NF, to play
+            3S = NF, invite, 3 !ss
+            4S = to play
+        2N = natural invite
+        3C = NF, ~5--7 hcp, 6+ !cs, at most 2 !ds, opener judges on the !c holding
+        3D = invite, no 5+ card major
+        3HS = ~6--7 good 2 honour 6 card suit / 1 honour 7 cards (not sound 7 card preempt)
+    2H = [Kokish](#1C--1D--2H Kokish), either GF 5+ !hs without 4!ss OR GF 23+ balanced
+    2S = GF 5+ !ss
+        any = natural continuations, as after a natural strong 2!c--2!d--2!s
+    2N = [21--22 balanced NT](#2NT Opening)
+        any = [NT Scheme](#2NT Opening)
+    3C = 6+ !cs GF, maybe 4cM (a 5 card !c suit with 4cM starts with 1M)
+        3D = waiting/relay, most hands (lets the strong hand play 3N)
+            3HS = natural, 4 cards
+            3N = to play
+        3HS = natural 5+ cards
+        3N = uncommon, tenaces that want the lead coming round to them
+        4C = support
+    3D = 6+ !ds GF, no major
+        3HS = natural 5+ cards
+        3N = to play
+        4D = natural, forcing
+    3H = 6+ !ds GF, 4!hs (a 5 card !d suit with 4!hs starts with 1!h)
+        3S = artificial other major, good !h raise
+        3N = to play
+        4C = artificial, bad !d support
+        4D = good !d support, flags !ds
+        4H = fast arrival raise
+    3S = 6+ !ds GF, 4!ss (a 5 card !d suit with 4!ss starts with 1!s)
+        3N = to play
+        4C = artificial, bad !d support
+        4D = good !d support
+        4H = artificial other major, good !s raise
+        4S = fast arrival raise
+    3N = to play, long running minor based, some stops, no slam interest
+    4HS = long suit, ~8.5 PT minimum strong
+
+**** 1C--1D Interference
+
+1C--1D
+    (X) = showing !ds: treat as a natural overcall, as (1!h)/(1!s) below
+        XX = takeout double of !ds
+    (X) = majors, takeout or cards
+        P = tends to be 17--18 balanced without both majors well stopped
+        XX = takeout of the majors, or any very strong hand
+        1HS = natural 5+ cards
+        1N = 17--18 balanced, good stops in both majors, system on
+        2CD = 6(5)+ cards
+        2N = 21--22, system on
+    (1H)
+        P = 17--18 balanced without 2 stops, or a trap pass for !hs
+        1S = 5+ cards
+        1N = 17--18 with a double stop
+        2CD = 6(5)+ cards
+        2N = 21--22, system on
+    (1S)
+        P = generally a trap pass, or 17--18 balanced with 0--1 stop
+        1N = 17--18 with a double stop, system on
+        2CDH = 6(5)+ cards
+        2N = 21--22, system on
+    (1N) = artificial, e.g. majors
+        P = maybe a good or great hand waiting, a later X is takeout
+        2CDHS = natural in a suit not theirs
+    (2D) = random or multi
+        P = maybe a normal takeout double of whatever they show later (then X)
+        2N = 21--22, system on
+    (any) = other overcalls: as if they opened that suit as a preempt
+
+*** 1C--1D--1H
+
+1C--1D--1H
+    1S = 4+ !ss any strength, maybe 4/5 !ss with 3 !hs any strength, NF
+        P = 3 card support, bare minimum, nothing better, likely 3--5--3--2
+        1N = 1--4--4--4 or 1--4--(5--3), 16--20
+            2CD = sign off attempt (bidding again shows a maximum, a 3m raise 5 cards)
+            2H = 3 card sign off attempt
+            2S = sign off attempt
+            2N = invite, no 4 card minor, maybe 3 !hs
+            3CD = invite
+        2CD = 5!hs + 4+ minor, NF (with 3 !ss very minimum)
+            2N = invite
+            raise = invite
+            others = to play
+        2H = 6+ card suit (or an amazing 5), NF
+        2S = 3--4 card support, about 18
+        2N = like 1N but stronger, NF
+        3CD = 4!hs + 5 minor, GF
+        3H = invite, natural
+        3S = extras, 3--4 card support, NF
+        3N = to play, short !ss
+        4CD = splinter for !ss, 20+
+        4S = minimum, 6--4 picture jump
+    1N = 0--5, no 4 card major (nor 3 card !h support with 5--7)
+        2CD = 5--4+ either way, NF
+        2H = 6+ !hs to play, or 5--3--3--2 afraid of 1N
+            P = most hands
+            2S = 5--5 minors, maximum
+            3CD = long minor, maximum
+        2S = natural reverse, very strong, F1
+        2N = invite, does not want to give away information
+        3CD = 4!hs + 5+ minor, F1
+        3H = invite, 8.5 tricks
+        3S = 6!hs + 5!ss, NF
+        3N = to play, does not want to give away information
+        4H = to play
+    2C = 6--7, 0--2 !hs, 0--3 !ss
+        2D = artificial 16--17, denies 6+ !hs
+            2H = doubleton !h
+                2S = 4!ss + 4!hs unbalanced, NF
+                2N = 4!hs + 5 minor, NF
+                3CD = 4!hs + 6 minor, NF
+            2S = 3 !ss, short !hs, NF
+            2N = both minors, NF (3m = choice)
+            3CD = long minor, not the best suit
+        2H = 6+ !hs sign off attempt, maybe 4!ss
+        2S = natural GF reverse, or 4!ss + 4!hs unbalanced
+        2N = GF, no 5 card minor
+        3CD = 4+!hs + 5 minor, GF (with 4--5 often better to blast 3N)
+        3H = 6+ cards, GF
+        3S = 5!ss + 6!hs, GF
+        3N = to play, does not want to give away information
+    2D = 3 card !h support, 5--7, denies 4 !ss
+        2H = sign off attempt (responder makes one more natural call with a maximum)
+        2S = GF natural, all strains still in play
+        2N = GF looking for a 4 card minor (a later 3!h flags !hs), denies 4!ss
+        3CD = GF, 4!hs + 5+ minor
+        3H = strong invite, 5+ !hs
+        3S = splinter
+        4CD = splinter
+        3N = to play
+    2H = 0--4, 4 card support (natural game/slam tries)
+    2S = 6!ss + 3!hs, 5--7, NF
+    2N = maximum unbalanced, 4 card support
+        3C = relay for shortness (l/m/h), then sign off or cue bids
+        3H = sign off attempt, opener can go on with a maximum
+    3CD = 6+ cards, 5--7 with most of it in the suit, NF
+    3H = balanced 5--7 raise (3S/3N/4C/4D = n/l/m/h short slam try)
+    3S = any void splinter, maximum (3N asks l/m/h)
+    3N = 5 card support splinter in !ss, 5--7
+    4CD = 5 card support splinter, 5--7
+    4H = weak freak
+
+*** 1C--1D--1S
+
+1C--1D--1S
+    1N = 0--5, no 4 card support
+        2C = unbalanced !ss + !cs, NF (2D = to play), compare 2N
+        2D = unbalanced !ss + !ds, NF (had 5!ss + 4!ds), compare 2N
+        2H = 5+!ss + 4+!hs, NF
+        2S = 6+ !ss NF, or 5--3--3--2 afraid of 1N
+            P = most hands
+            3CD = short !ss, long minor, maximum, NF
+        2N = invite
+        3CD = 4!ss + 5 minor, GF
+        3H = 5!ss + 5!hs, extras, NF
+        3S = invite, 8.5 tricks
+    2C = 6--7, 0--2 !ss, maybe 5!hs
+        2D = artificial 16--17, denies 4!hs or 6!ss
+            2H = 5 !hs, NF
+                2S = about 5--1--(4--3)
+                2N = 4--1--4--4, NF
+                3CD = 4!ss + 5+ minor, to play
+            2S = doubleton !s, fewer than 5 !hs
+                2N = to play
+                3CD = 4!ss + 5+ minor, to play
+            2N = default, 4--4/5--3 minors (3m = 4+ cards, NF)
+            3CD = 6+ cards, not the most amazing suit
+        2H = 5+!ss + 4+!hs, F1
+        2S = 6+ !ss, sign off attempt
+        2N = GF, no 5 card minor
+        3C = 4+!ss + 5+!cs, GF
+        3D = 4+!ss + 5+!ds, GF
+        3H = 5--5 majors, GF
+        3S = 6+ !ss, GF
+        3N = to play, does not want to give away information
+    2D = 3 card !s support, 5--7
+        2H = 5+!ss + 4+!hs, F1, all strains still in play
+        2S = sign off attempt (responder makes one more call with a maximum)
+        2N = GF looking for a 4 card minor (a later 3!s flags !ss), denies 4!hs
+        3CD = GF, 4!ss + 5+ minor
+        3H = 5!ss + 5!hs, GF
+        3S = strong invite, 5+ !ss
+        3N = to play
+        4S = to play
+        4CDH = splinter
+        4N = RKC for !ss
+    2H = 6 !hs, maximum, denies 3 !ss, NF
+    2S = 0--4, 4 card support (natural game/slam tries)
+    2N = unbalanced 4 card support, maximum
+        3C = relay for shortness (l/m/h)
+        3S = sign off attempt, opener can raise with a maximum
+        4S = to play
+    3CD = 6+ cards, 5--7, most of the strength in the suit, NF
+    3H = 6!hs + 3!ss, invite
+    3S = balanced 5--7, 4 card support, NF (3N/4C/4D/4H = n/l/m/h short slam tries)
+    3N = any void splinter, maximum (4C asks l/m/h)
+    4CDH = 5 card support splinter, 5--7
+    4S = weak freak
+
+*** 1C--1D--2H Kokish
+
+1C--1D--2H
+    2S = relay
+        2N = GF, 23--25 balanced
+        3C = artificial, 6+!hs single suiter
+            3D = waiting, maybe 5!ss
+                3H = 7+ !hs
+                3S = 6--3 with 3!ss
+                3N = 6!hs with 1--2 !ss
+            3H = xx+ support, not the worst raise
+            3S = natural 6+!ss
+            4H = the worst !h raise
+        3D = natural 5+!hs + 4+!ds, denies 4!ss
+            3H = waiting
+                3S = 3 card !s suit
+            3S = natural 6+!ss
+            3N = to play
+                4C = 1--5--4--3 slam interest
+                4H = to play, long !hs
+            4C = artificial good !h raise
+            4D = !d support
+            4H = bad !h raise
+        3H = artificial, 5+!hs with 4+!cs, denies 4!ss
+            3S = 5+!ss
+            3N = to play
+            4C = support
+            4D = artificial good !h raise
+            4H = bad !h raise
+        3S = auto-splinter, extras, long good !hs
+        3N = 26--28 balanced
+        4CD = auto-splinter, extras, long good !hs
+
+** 1C--1H
+
+8--11 hcp, any hand without 5+ !ss (unless 5!ss with a 6 card suit), A+K is enough.
+
+1C--1H
+    1S = 5+ !ss, not 5--3--3--2 / 5--4--2--2
+        1N = waiting, maybe a balanced minimum with 3 card support, or a bad 5 card suit
+            2C = natural 5+!ss + 4+!cs
+                2DH = mild 5 card suit
+                2S = balanced 3 card support, minimum (one natural bid then cue bids)
+                2N = waiting, no !s fit (3C = 5 cards, 3D/3H = fragment, 3S = 6 cards)
+                3C = fit
+                3DH = splinter, 4+ !cs
+            2D = natural 5+!ss + 4+!ds
+                2H = mild 5 card suit
+                2S = balanced 3 card support, minimum, flags !ss (one natural bid then cue bids, or sign off)
+                2N = waiting, no fit
+                3CH = splinter, 4 card !d fit
+                3D = 4 card fit
+            2H = natural 5+!ss + 4+!hs
+                2S = balanced 3 card support, minimum (one natural bid then cue bids)
+                2N = waiting, maybe 2 !ss or 3 !hs
+                    3CD = fragment
+                    3H = 5--5
+                    3S = 6--4
+                3CD = 6+ bad cards
+                3H = 4+ !hs
+            2S = 6 card one suiter
+                2N = waiting, maybe xx in !ss
+                3CDH = 6+ bad cards
+                3S = flag, doubleton (or a minimum with 3 card support), cue bids
+            3CDH = 6!ss + 5 other
+            3S = solid !ss, sets the suit as trumps, cue bids
+        2CD = 6+ cards or a good 5, maybe !s fit (continue as after 1!s--2!d, 2/1)
+            2N = promises no shape, maybe just angling for 3N
+        2H = 6+ cards or a good 5, maybe !s fit (continue as after 1!s--2!h, 2/1)
+        2S = balanced 3 card raise maximum, or any 4 card raise (2N/3C/3D/3H = n/l/m/h short); with an unbalanced
+          3 card raise bid the side 5+ suit first
+        2N = 4+ !ss with a side singleton, 2+ controls (relay asks l/m/h short)
+        3CDH = great 7+ card suit (side suits can no longer be trumps)
+        3S = 4+ !ss with a side singleton, 1 control (relay asks l/m/h short)
+        3N = minimum void splinter, at most 1 control (relay asks l/m/h short)
+        4CDH = void splinter, 2+ controls
+    1N = 17--18 (or 24+) balanced/semi-balanced, maybe 5M--3--3--2 or 5M--4--2--2
+        2C = Puppet Stayman
+            2D = no 5 card major, maybe a 4 card major
+                2H = 4!ss, not 4!hs
+                    2S = fit (then steps 1--4 = n/l/m/h short with some slam interest, game = to play)
+                    2N = no fit, a sharp hand amenable to a magic slam
+                        3C = 4!ss + 5+!cs unbalanced
+                        3D = asks: 5 cards l/h short, 6 cards l/h short
+                        3H = 4!ss + 6!ds, l short
+                        3S = 4!ss + 6!ds, h short
+                        3N = no slam
+                    3N = no fit, bad for any slam
+                2S = 4!hs, not 4!ss
+                    2N = no fit, a sharp hand amenable to a magic slam (continuations as above)
+                    3C = fit (then steps 1--4 = n/l/m/h short with some slam interest, game = to play)
+                2N = 6+ !cs, no 4 card major (relay encourages, asks to bid the shortness)
+                3C = 6+ !ds, no 4 card major (relay encourages, asks to bid the shortness)
+                3D = 4--4 majors
+                3HS = Smolen
+                3N = no interest in a 4 card major
+            2HS = 5 cards (2N = interest in a 4 card minor)
+            3N = to play opposite a passed hand, no major, limits the information revealed
+        2D = 5+ !hs
+            2H = any hand
+                2S = 5!hs + 4 other, no void: after the full shape is shown, Woody
+                    2N = relay
+                        3C = 4 !cs (3D asks: 3H = 3--5--1--4, 3S = 1--5--3--4, 3N = 2--5--2--4 or a singleton honour)
+                        3D = 4 !ds (3H asks: 3S = 3--5--4--1, 3N = 1--5--4--3 or 2--5--4--2 or a singleton honour)
+                        3H = 4--5--3--1
+                        3S = 4--5--1--3
+                        3N = 4--5--2--2 or a singleton honour
+                2N = 6+ !hs, maybe a side suit
+                    3C = relay
+                        3D = 4+ !cs
+                        3H = 4+ !ds
+                        3S = 4+ !ss
+                        3N = 6!hs one suiter
+                        4CD = cue bid with 7 !hs
+                        4H = 7 !hs, minimum
+                    3H = flag, no interest in the side 4 card suit
+                3CD = 5!hs + 5 minor
+                3H = 4--5--4--0 (then Woody)
+                3S = 4--5--0--4 (then Woody)
+                3N = choice of games
+            4H = fine opposite a passed hand, slam most likely impossible
+        2H = 3 suiters (except 4--5--(0--4))
+            2S = relay: after the shape is complete, Woody
+                2N = short minor (3C = relay: 4--4--4--1 / 4--4--1--4 / 4--4--5--0 / 4--4--0--5)
+                3C = short !hs (3D = relay: 4--1--4--4 / 4--0--4--5 / 4--0--5--4)
+                3D/3H/3S/3N = short !ss: 1--4--4--4 / 0--4--4--5 / 0--4--5--4 / 0--5--4--4
+        2S = 6+ !cs, no interest in partner's 5 card major (relay asks to bid the shortness)
+        2N = 6+ !ds, no interest in partner's 5 card major (relay asks to bid the shortness)
+        3C = 5+--4+ minors (3D asks l/h short)
+        3D = 6!ds + 5!ss
+        3H = 6!hs + 5!ss
+        3S = 6!cs + 5!ss
+        3N = to play, no interest in a 4 or 5 card major
+    2C = natural 5+ cards, probably not balanced
+        2D = relay, promises a 4 card major, maybe 5 !ds
+            2H = 4+ !hs
+                2S = natural, usually 4!ss with no !d stop or fit, maybe 6!ds + 5!ss
+                2N = 4!ss balanced, !d stop
+                3C = 4!ss + !c fit
+                3D = 4!ss + 5!ds, no !c fit
+                3H = flags !hs, cue bids
+                3S = splinter for !hs
+                4CD = splinter for !hs
+            2S = 4+ !ss
+                2N = 4!hs balanced, !d stop
+                3C = 4!hs + !c fit
+                3D = 4!hs + 5!ds, no !c fit
+                3H = 6!ds + 5!hs
+                3S = flags !ss, cue bids
+            2N = natural, usually 6 !cs balanced (3D = 5 cards)
+            3C = 7+ !cs one suiter (3D = 5 cards)
+            3D = 5+!cs + 4+!ds, !cs longer
+            3HS = splinter, 6--3--3--1
+        2H = 5+ !hs, natural continuations (3S/4D = splinter for !hs)
+        2S = 5+ !ds one suiter, no !c fit
+            2N = waiting (3C = Hx)
+            3C = good 6+ card suit
+            3D = fit
+            3HS = 6!cs + 5 major
+            3N = to play
+        2N = natural, no good fit, no 4 card major or 5 !ds
+        3C = raise, no 4 card major
+        3D = 5+!ds + 3!cs, no 4 card major (3M = semi-natural, flags !cs)
+        3HS = splinter raise, 4 card fit
+    2D = natural 5+ cards, probably not balanced
+        2H = relay, promises a 4 card major, maybe 5+ !cs
+            2S = artificial, shows a 4 card major
+                2N = balanced with a 4 card major
+                    3C = 4!hs + 5+!ds
+                    3D = 4!ss + 5+!ds
+                3C = 5+!cs + 4 card major, no !d fit
+                3D = 5+!cs + 3!ds + 4 card major
+                3H = 6!cs + 5!hs
+                3S = 6!cs + 5!ss
+            2N = 6+ !ds, waiting, no 4 card major
+            3C = 5!ds + 5!cs
+            3D = good 6 card suit or most 7 card suits, no 4 card major
+            3HS = 6!ds + 5 major
+        2S = 5+ !hs
+            2N = waiting, no !h fit (natural continuations)
+            3C = 5!ds + 5!cs
+            3D = great !ds
+            3H = fit
+            3S = 6!ds + 5!ss
+        2N = natural, good for declaring, no 4 card major or good fit
+        3C = natural, no 4 card major
+        3D = !d fit, no 4 card major
+        3HS = splinter !d raise, 4+ card fit
+    2H = 6+ !hs, or 5!hs + 5 minor, or 5!hs with a void (4--5--4--0 / 4--5--0--4)
+        2S = relay
+            2N = 4+ !cs (6--4 or 5--5): 3C relay, 3D = 5--5, 3H = 6--4
+            3C = 4+ !ds (6--4 or 5--5): 3D relay, 3H = 5--5, 3S = 6--4
+            3D = 6+ !hs one suiter, or with 4+ !ss
+                3H = !h fit, maybe still !ss (3S = 4 card !s suit, 4m cue bid for !hs)
+                3S = 4 !ss, no !h fit
+                    3N = 6!hs, NF
+                    4C = good !h rebid
+                    4D = good !s raise
+                    4HS = weaker
+                3N = no major interest (4m = long !hs, cue bid)
+            3H/3S/3N/4C = 5!hs with a void: l/m/h void NF / h void forcing
+        2N = !h fit
+            3C = relay, asks the shortness (n/l/m/h)
+            3D/3H/3S = l/m/h short
+            3N/4H = suggestion to play
+            4CD = void splinter
+        3C = 6+ !cs
+        3D = 6+ !ds
+        3H = 6!cs + 5!ss
+        3S = 6!ds + 5!ss
+        3N = minimum void splinter in !ss
+        4CD = minimum void splinter
+        4H = balanced raise, bad slam cards
+    2S = any 4--4--4--1 (see [1C--2S](#1C--2S))
+    2N = 21--23 balanced/semi-balanced ([2N opening system on](#2NT Opening))
+    3C = 5!hs + 4!cs + (3--1) (3D relay: 3--5--1--4 / 1--5--3--4 extras / 1--5--3--4 minimum)
+    3D = 5!hs + 4!ds + (3--1) (3H relay: 3--5--4--1 / 1--5--4--3 NF / 1--5--4--3 forcing)
+    3HS = 5!hs + 4!ss + (3--1), then Woody
+    4HS = to play, very minimum, long good suit
+
+** 1C--1S
+
+5+ !ss, 8+ hcp.
+
+1C--1S
+    1N = 16--18 (or 24+) waiting, balanced or roughly 3 suited short !ss, maybe 3 card support
+        2C = 8--11
+            2D = relay
+                2H = 5!ss + 4 other: after the shape is relayed out, Woody
+                    2S = relay
+                        2N = 5!ss + 4!cs without 4!hs
+                            3C = relay (3D = 5--3--1--4, 3H = 5--1--3--4, 3S = 5--2--2--4 or a singleton honour, 3N = 5--0--4--4)
+                        3C = 5!ss + 4!ds, no void
+                            3D = relay (3H = 5--3--4--1, 3S = 5--1--4--3, 3N = 5--2--4--2 or a singleton honour)
+                        3D = 5!ss + 4!hs, l short (3H = relay: 3S = 5--4--3--1, 3N = 5--4--4--0)
+                        3H = 5--4--1--3
+                        3S = 5--4--2--2 or a singleton honour
+                        3N = 5--4--0--4
+                2S = 6+ !ss, maybe a side suit
+                    2N = relay
+                        3C = side 4 card suit (3D = relay: 3H/3S/3N = 4!cs/4!ds/4!hs)
+                        3D = 6+ card one suiter
+                            3H = singleton !s, punt
+                            3S = flags !ss, 2+ !ss (cue bids)
+                            3N = to play, even opposite 7 cards
+                        3H = 6!ss + 5!cs
+                        3S = 6!ss + 5!ds
+                        3N = 6!ss + 5!hs
+                        4C = 6--6
+                2N = 5--3--3--2, 10--11
+                3C = 5!ss + 5!cs (3D = !c fit asks l/h short, 3H = the same with !s fit)
+                3D = 5!ss + 5!ds (3H = !d fit asks l/h short, 3S = the same with !s fit)
+                3H = 5!ss + 5!hs (4C = !h fit asks l/h short, 4D = !s fit asks l/h short)
+                3S = solid !ss, almost all the strength in the suit, sets the suit as trumps
+                3N = 5--3--3--2, 8--9
+        2D = 12+, 5!ss + 4 other: after the shape is relayed out, Woody
+            2H = relay
+                2S = 5!ss + 4!cs without 4!hs
+                    2N = relay (3C = 5--3--1--4, 3D = 5--1--3--4, 3H = 5--2--2--4 or a singleton honour, 3S = 5--0--4--4 extras, 3N = 5--0--4--4 minimum)
+                2N = 5!ss + 4!ds, no void
+                    3C = relay (3D = 5--3--4--1, 3H = 5--1--4--3, 3S/3N = 5--2--4--2 or a singleton honour, extras/minimum)
+                3C = 5--4--3--1
+                3D = 5--4--1--3
+                3H = 5--4--2--2 (or 5--4--(3--1) with a singleton honour)
+                3S = 5--4--4--0
+                3N = 5--4--0--4, NF
+                4C = 5--4--0--4, forcing
+        2H = 6+ !ss, extras, maybe a side suit
+            2S = relay
+                2N = 6!ss + 4 other (3C = relay: 3D = 4!cs, 3H = 4!ds, 3S = 4!hs)
+                3C = one suiter (3D = stall, 3S = flag, 3N = strong suggestion to play)
+                3D = 6!ss + 5!cs
+                3H = 6!ss + 5!ds
+                3S = 6!ss + 5!hs
+                4CDH = 6--6
+        2S = undefined
+        2N = 5--3--3--2, 14+
+        3CDH = 12+, 5!ss + 5 other (as the 8--11 continuations above)
+        3S = 12+, solid !ss, sets the suit as trumps, cue bids
+        3N = 5--3--3--2, 12--13
+    2C = 5+ !hs, maybe 3 card !s fit
+        2D = doubleton !s, says nothing else
+            2H = doubleton !h, maybe 6 !hs but catering to partner having 7 !ss
+                2S = 6+ !ss, flags !ss (one natural bid, then cue bids)
+                2N = 5 !ss, no 5 card minor (3H = flags !hs)
+                3CD = 5!ss + 5 minor (3H = flags !hs, the other 3 level bid flags the minor)
+            2S = flags !ss (one natural bid, then cue bids)
+            2N = no 5 card minor, short !ss, interest in a 4 card minor, maybe 6 !hs
+            3CD = 5!hs + 5 minor, short !ss
+            3H = flags !hs
+            3S = splinter for !hs
+            4CD = splinter for !hs
+            3N = short !ss, minimum, strong suggestion to play
+        2H = 3 card !h fit
+            2S = 3 card !s fit (in case partner has 6+ !ss)
+            2N = 5!hs + 4 minor (looking for a 4 card minor fit, else !hs are trumps)
+            3CD = 5!hs + 5 minor (can agree the minor)
+            3H = flags !hs
+            3S = any minimum singleton splinter for !hs, 6+ !hs (3N asks l/m/h)
+            3N/4C/4D = minimum void splinter for !hs, 6+ !hs (3N = !ss)
+        2S = 6+ !ss, short !hs (natural continuations)
+        2N = 5 !ss, short !hs, no 5 card minor
+        3CD = 5 !ss, short !hs, 5 card minor
+        3H = 4 card fit (cue bids)
+        3S = great !ss, sets !ss as trumps
+        3N = minimum singleton splinter, 4 card !h fit (4C asks l/h)
+        4CD = minimum void splinter, 4 card !h fit
+    2D = 6+ !ds usually, maybe 3 card !s fit: proceed as after a 1!s--2!d 2/1 GF
+    2H = 6+ !cs usually, maybe 3 card !s fit
+        2S = 6+ !ss
+        2N = waiting
+        3C = fit
+        3D = 5!ss + 5!ds
+        3H = 5!ss + 5!hs
+        3S = great 7+ card suit
+    2S = 4+ card fit, extras (continue as after a 1M--2N raise, stepped down one)
+    2N = 21--23 balanced
+    3CDH = solid suit, sets trumps
+    3S = 4 !ss balanced, 17--18
+    3N = any minimum 4 card fit splinter raise (4C asks l/m/h)
+    4CDH = minimum 4 card fit void raise
+
+** 1C--1N
+
+5+ !hs, 12+ hcp.
+
+1C--1N
+    2C = 5 !cs or balanced
+        2D = artificial, 5!hs + 4 other: after the shape is completely known, Woody
+            2H = relay
+                2S = 4 !cs, denies 4 !ss
+                    3C = relay (3D = 3--5--1--4, 3H = 1--5--3--4, 3S = 2--5--2--4 or a singleton honour, 3N/4C = 0--5--4--4 minimum/extras)
+                2N = 4 !ds, no void
+                    3C = relay (3D = 3--5--4--1, 3H = 1--5--4--3, 3S/3N = 2--5--4--2 or a singleton honour extras/minimum)
+                3D = 4!ss + 5!hs, short !cs
+                    3H = relay (3S = 4--5--3--1, 3N = 4--5--4--0 minimum, 4C = 4--5--4--0 extras)
+                3H = 4--5--1--3
+                3S = 4--5--2--2 (or a singleton honour)
+                3N = 4--5--0--4 minimum
+                4C = 4--5--0--4 extras
+            2N = including 4--2--2--5
+        2H = 6+ !hs, maybe a side suit (natural continuations)
+        2S = undefined
+        2N = 5!hs--3--3--2
+        3CD = 5!hs + 5 minor
+        3H = solid !hs, sets !hs as trumps, cue bids
+    2D = 5+ !ds, maybe a fit: proceed as after a 1!h--2!d 2/1 GF
+    2H = 6+ !cs
+        2S = natural
+        2N = waiting
+        3C = fit
+        3D = 5!hs + 5!ds
+        3H = great !h suit
+        3S = 6!hs + 5!ss
+    2S = 5+ !ss
+        2N = waiting
+        3CD = 5!hs + 5 minor
+        3H = great !h suit
+        3S = flags !ss (cue bids)
+        4CD = splinter, 4 card !s fit
+    2N = 4+ card !h raise: continue as after a 1M--2N raise
+    3CD = solid suit, sets trumps
+    3S = solid suit, sets trumps
+    3H = 4--1--4--4, 19+ (Woody)
+    3N = 4--1--4--4, 16--18 (Woody)
+    4CD = minimum void splinter, 4 card !h fit
+
+** 1C--2C
+
+5+ !cs, 12+ values.
+
+1C--2C
+    2DHS = 5+ cards, natural
+    jump = splinter
+    2N = waiting, maybe a fit with a 4 card major (3C = 4+ !ds, 3D = 4+ !hs, 3H = 4+ !ss, 3S = 6+ !cs)
+    3C = 4+ card fit, no 4 card major (responder bids the shortness)
+    3DHS = solid suit, sets the suit as trumps
+    3N = 4--4--4--1, 16--18 (Woody)
+
+** 1C--2D
+
+5+ !ds, 12+ values.
+
+1C--2D
+    2HS = 5+ cards, natural
+    jump = splinter
+    2N = waiting, maybe a !d fit with a 4 card major (3C = 6+ !ds, 3D = 4+ !hs, 3H = 4+ !ss, 3S = !cs)
+    3C = 5+ !cs, maybe a 4 card major
+    3D = 4+ card fit, no major (responder bids the shortness)
+    3HS = sets the suit as trumps
+    3N = 4--4--1--4, 16--18 (Woody)
+    4C = void splinter for !ds
+
+** 1C--2H
+
+Balanced 12--13 or 16+, no 5 card suit. The 16+ hand slam forces after opener signs off.
+
+1C--2H
+    2S = 5+ !ss, flexible, asks for support
+        2N = doubleton support, asks for a side suit
+            3C/3D/3H = 4+ !cs/!ds/!hs
+            3N = 5--3--3--2 to play opposite 12--13
+        3C = 3 card !s fit, asks for a side suit
+            3D/3H/3S = 4+ !cs/!ds/!hs
+            3N = 5--3--3--2 to play or quantitative opposite 12--13
+        3D = 4 card fit
+            3H = any void (relay asks l/m/h)
+            3N/4C/4D = singleton splinter l/m/h
+            4S = balanced, sign off opposite 12--13
+    2N = 5+ !hs, flexible, asks for support
+        3C = doubleton support, asks for a side suit
+            3D/3H/3S = 4+ !cs/!ds/!ss
+            3N = 5--3--3--2 to play opposite 12--13
+        3D = 3 card !h fit, asks for a side suit
+            3H/3S/4C = 4+ !cs/!ds/!ss
+            3N = 5--3--3--2 to play or quantitative opposite 12--13
+        3H = 4 card fit
+            3S = any void (relay asks l/m/h)
+            3N/4C/4D = singleton splinter l/m/h
+            4H = balanced, sign off opposite 12--13
+    3C = Stayman as over a 2N opening, but a club rebid is natural and does not promise a 4 card major
+    3D = 6+ !ds, sets !ds as trumps
+    3H = 6+ !hs, sets !hs as trumps
+    3S = 6+ !ss, sets !ss as trumps
+    3N = to play opposite 12--13
+    4C = 5--5 minors, short !hs
+    4D = 5--5 minors, short !ss
+
+** 1C--2S
+
+12+, any 4--4--4--1: use Woody once the shape and strength are known (3N is always the weakest).
+
+1C--2S
+    2N = relay
+        3C = 4--4--4--1, or 4--1--4--4 minimum
+            3D = relay
+                3H = 4--4--4--1, 14+
+                3S = 4--4--4--1, 12--13
+                3N = 4--1--4--4, 12--13
+        3D = 4--4--1--4 any strength (3H relay: 3S = 14--15, 3N = 12--13, 4C = 16+)
+        3H = 4--1--4--4, 14+ (3S relay: 3N = 14--15, 4C = 16+)
+        3S = 1--4--4--4, 14+
+        3N = 1--4--4--4, 12--13
+
+** 1C--2N
+
+14--15 balanced: continue as over a [2N opening](#2NT Opening) (3N is non-forcing by both sides).
+
+** 1C by a Passed Hand
+
+Third and fourth seat: responder is a passed hand.
+
+1C
+    1H = balanced/semi-balanced 8--10, maybe 5M--3--3--2 or 5M--4--3--1 angling to right-side notrump
+        1S = 5+ !ss: as by an unpassed hand, except a 2m reply is just 5 cards and the 4 card fit is really 4+
+        1N = waiting, 18--19 or 24+ (17--18 in 3rd NV)
+            2C = Puppet Stayman
+            others = as if partner had opened 1N
+        2C = natural
+            2D = waiting, does not promise a 4 card major, maybe a fit
+            2H = 5+ !hs (mild shape)
+            2S = 5+ !ss (mild shape)
+            2N = good for declaring, maybe 5 !ds, no 4 card major
+            3C = 4 card fit, no 4 card major
+            jump = 4 card fit splinter
+            3N = 4--4--4--1
+        2D = natural
+            2H = waiting with a 4 card major (proceed as by an unpassed hand)
+            2S = 5 !hs (mild shape)
+            2N = 5 !ss (mild shape)
+            3C = punt, no 4+ card major, typically balanced
+            3D = fit, no 4 card major
+            3HS = 4 card fit splinter
+            3N = 4--4--1--4
+        2H = 6+ !hs, or 5!hs + 5 minor, or 5!hs with a void: system on, except
+            3C = 5!ss + 4!cs, short !hs
+            3D = 5!ss + 4!ds, short !hs
+        2S = 4--4--4--1 types as normal ([1C--2S](#1C--2S))
+        2N = 22--23, 21--22 in 3rd NV (the ladder of [NT Ranges](#NT Ranges and Scheme Situations))
+        3x = 5!hs + 4--3--1 types as normal
+        3N = to play
+        4HS = to play
+    1S = 5+ !ss GF, tends not to be 5--3--3--2 or 5--4--3--1 (those may bid 1!h to right-side), system on as unpassed
+        4S = to play, common since partner is limited
+    1N = 5+ !hs GF, tends not to be 5--3--3--2 or 5--4--3--1 (those may bid 1!h to right-side), system on, except a
+      2!c rebid may be 6+ !cs
+        2H = sets the suit (one natural bid, then cue bids)
+    2C = 6+ !cs GF
+    2D = 6+ !ds GF
+    2HS = 6 cards, 3--5 hcp, everything in the suit, too flawed for a weak two
+    3CD = 7 cards, 3--5 hcp, everything in the suit, too flawed for a 3 level preempt
+
+** 1C Interference
+
+*** Partner could be 0 (we opened 1!c and they overcalled at once, or partner showed the negative)
+
+- no force at any level
+- X = takeout by opener, even with a correctable minimum, to cater for a trap pass
+  - simple suit = natural (opener's cue bid is quite strong but not GF)
+  - 1N = 4--5 natural in response
+    - a later 2 level suit = flexible takeout, 5 card suit, no extras
+  - 2N = scramble, or weak !ds in response to an OBAR (they bid and raise) double
+  - 3D = constructive in response to an OBAR double
+  - after the trap is revealed, X = penalty of a run, but the trap does not promise any strength
+  - opener's X of a pass/correct bid assumes that is their suit, so takeout (or one of the suits)
+- opener's free 1N is normal with stops (system on)
+- opener's free 1M = 5+ cards, not right for a flexible double (a jump raise = invite, 3+ card fit)
+- opener's free 2+ level non-jump bid suggests a good hand or 6+ cards
+- opener's free jump shift is natural invitational, long good suit, NF
+- opener's free 2N (jump or not) is 21--22
+- responder's out of nowhere 3N later means a penalty pass the first time
+- responder's free raise = 4--5 with about 3 card support
+- responder's free new suit = natural NF 5--7
+- responder's jump shift = semi-positive, decent 6 card suit
+- responder's free cue bid is 6--7, like a 2N stall, maybe no stop
+- a cue bid is Michaels (by responder too if opener has passed)
+- if opener passes and it comes back to the weak/trap hand, X of their raise is takeout
+
+*** Partner is 6--7 (or 8+ balanced without a stop)
+
+- X = takeout by both sides, a simple advance of the double is to play, NF
+  - either hand can correct after partner's advance, natural, not promising extras, just catering for a penalty
+- opener's suit bid is F1, even at the 3 level (but NF if rebid next round); at the 1/2 level opener's major is 4+ cards
+- OBAR at the 2--3 level: X = takeout by both sides
+- no forcing pass below the 4 level
+- opener's simple notrump is NF, system on as if opened
+- opener's jump to 2N is GF, wide range 18+
+
+*** Partner is 8+
+
+- at 3!s or higher, with no fit yet: Pass-Double-Inversion (PDI)
+  - variation: pass then pulling to partner's suit is *weaker* than a direct bid
+  - if partner has bid a suit:
+    - P = wants partner to double with most hands
+      - X = as requested
+        - P = to penalise
+        - pull to a new suit = 5 card suit, usually a 2 suiter without a fit, flexible
+        - pull to partner's suit = weak competitive raise
+      - not doubling = would pull a penalty double, so pretty distributional
+    - X = optional raise of partner's suit, fine to sit if partner wants to
+    - new suit = 6+ card one suiter
+    - raise partner = better raise than pass then pull
+    - 4N = RKC for partner's suit
+  - if nobody has bid a suit: as above, but X = takeout (pass then pull of a double is a flexible 5 card suit), 4N = 5--5
+    lower suits usually
+- at 3!h or below, with no fit yet: takeout OBAR by both sides
+- if responder is the balanced 8--11:
+  - opener's pass requests a double, then pulls with a flexible hand
+  - opener's X = takeout
+  - we can stop in 3m or 4m if we keep running/pulling from notrump
+- if the opponents show a 2 suiter, we can bid either suit naturally (ignore their suits)
+
+*** Direct interference
+
+1C
+    (X) = majors, cards or random
+        P = 0--4
+        XX = 8+, no better call (1D = waiting like Stayman, 1M = 5+ cards)
+        1D = 5--7, artificial
+        1H = natural GF
+        1S = natural GF, system on as [1!c--1!s](#1C--1S)
+        2C = 5+ !cs GF
+        2D = 5+ !ds GF
+        any = either of their majors may be bid naturally at any time
+    (1D)
+        P = weak or trap
+        X = 5--7 any
+            1HS = 4+ cards F1 (may rebid 2!c later, either suit may be longer)
+        1H = 5+ !hs GF, natural continuations
+        1S = 5+ !ss GF, system on as [1!c--1!s](#1C--1S)
+        1N = balanced/semi-balanced with a stop, 8--11 or 14+
+        2C = 5+ !cs GF
+        2D = GF balanced, no stop
+        2N = 12--13 balanced with a stop (continue as over [1!c--2N](#1C--2N))
+        3D = 4--4--1--4 / 4--4--0--5 GF
+    (1H)
+        P = weak or trap
+        X = 6--7 any
+        1S = 5+ !ss GF, system on as [1!c--1!s](#1C--1S)
+        1N = 8--11 or 14+, balanced/semi-balanced with a stop
+        2C = 5+ !cs GF
+            2D = 5+ !ds
+            2H = waiting
+            2S = 5+ !ss
+            2N = natural, stop
+            3C = fit, no 4 card major
+        2D = 5+ !ds GF
+            2H = waiting
+        2H = 8+ balanced, no stop
+        2S = long good suit, 5--7 hcp
+        3CD = long good suit, 5--7 hcp
+        2N = 12--13 balanced with a stop
+    (1S)
+        P = weak or trap
+        X = 6--7, artificial
+        1N = 8--11 or 14+ balanced with a stop, forcing to 3N or 3m/4m
+        2CDH = 5+ cards GF
+        2S = balanced 8+, no stop, forcing to game or 4m
+        2N = 12--13 balanced with a stop
+        3CDH = long good suit, 5--7 NF
+        3S = 1--4--4--4 / 0--4--(5--4) GF
+    (1N) = artificial, no suit or 2 suits known (also an artificial (1!d)/(1!h)/(1!s))
+        P = weak, or a trap pass for one or both of their suits when they have shown 2
+        1N = 8--11 or 14+, balanced, good for declaring
+        2C = 8+, no better call (2D = waiting like Stayman)
+        any = a cheap new suit is 5+ cards GF, a jump shift a long good suit 5--7 NF
+    (2C) = natural
+        P = weak or trap
+        X = 6--7, or 8+ balanced without a stop
+        2D = 5+ !ds GF
+        2H = 5+ !hs GF
+        2S = 5+ !ss GF
+        2N = 8+ balanced with a stop
+        3C = 4--4--4--1 / 4--4--5--0 GF
+        jump = long good suit, 5--7 NF
+    (2D) = natural
+        X = 6--7, or 8+ balanced without a stop
+        2H = 5+ !hs GF
+        2S = 5+ !ss GF
+        3C = 5+ !cs GF with a 4 card major (3D asks for the major)
+        3D = 6+ !cs, no 4 card major
+        jump = long good suit, 5--7 NF
+    (2D) = random or multi
+        P = weak, or a trap for one suit if they show one 6+ card major
+        X = 6--7 any
+        2H = 5+ !hs GF
+        2S = 5+ !ss GF
+        2N = 8+ balanced/semi-balanced
+        3C = 6+ !cs GF (3D = natural or waiting)
+        3D = 6+ !ds GF
+        jump = long good suit, 5--7 NF
+    (2H)
+        P = weak or trap
+        X = 6--7, or 8+ without a 5 card suit or a stop
+        2N = 8+ balanced/semi-balanced with a stop
+        3C = GF natural
+        3D = GF natural
+        3H = 4--1--4--4 / 4--0--(5--4) GF
+        jump = long good suit, 5--7 NF
+    (2S)
+        P = weak or trap
+        X = 6--7, or balanced/semi-balanced without a 5 card suit or a stop
+        2N = 8+ balanced/semi-balanced with a stop
+        3CDH = natural GF
+        3S = 1--4--4--4 / 0--4--(5--4) GF
+        jump = long good suit, 5--7 NF
+    (3C) = natural
+        X = general GF (a later 4!c cue bid = 4--4--4--1 extras)
+        3DHS = 5+ cards GF
+        3N = GF, stop, not necessarily balanced
+        jump = long good suit, 5--7 NF
+    (3D)
+        X = general GF, wrong for 3N
+        3HS = 5+ cards GF
+        3N = GF, stop, not necessarily balanced
+        4C = 6+ cards GF
+    (3HS)
+        X = general GF, maybe 5--5 minors (bid 4N later), strongly suggests no stop
+        3N = lots of hands with a stop
+        any = new suit natural GF
+    (4x) = we are in a forcing pass, but X = takeout by both sides
+
+**** Direct interference: alternative
+
+The weak-strong club's natural responses over (1!d) and (1!h), with opener always 16+. Over (X), (1!s), the weak
+twos and the other calls the [direct interference](#Direct interference) rows above stand. Opener's rebids are natural.
+
+1C
+    (1D) (simulated: scored 1--15 IMPs per 100 boards better than the Greco-Hampson rows at every vulnerability, but only 1--7 against light overcalls, in a model that does not value game forcing room or how disruptive real overcalls are; the gain is mostly 8--10 counts with a 4 card major)
+        P = weak, or a trap with !ds
+        X = negative, 8+ hcp, 4--4/5--4 majors
+        1HS = natural 4+ cards, 6+ hcp, F1 (a later new suit is GF)
+        1N = natural 6--9 with a stop
+        2C = 5+ !cs, 10+ hcp, F1
+        2D = GF, no better call
+        2HS = 5--7, sound weak two
+        3CHS = preempt
+    (1H) (simulated: scored 0--11 IMPs per 100 boards better than the Greco-Hampson rows at every vulnerability, against normal and light overcalls, least when only they are vulnerable, in a model that does not value game forcing room or how disruptive real overcalls are)
+        P = weak, or a trap with !hs
+        X = exactly 4 !ss, 6+ hcp
+        1S = 5 !ss, not 6, 6+ hcp
+        1N = natural 6--9 with a stop
+        2C = !d transfer, 5+ !ds, GF
+        2D = 5+ !cs, GF
+        2H = 6+ !ss transfer, wide range
+        2S = stop ask, invite plus, no better call
+        2N = natural invite with a stop, about 10 hcp
+        3CD = preempt, sound semi-constructive
+        3N = natural, 11--14
+
+**** 2N over 2DHS interference by 4th hand
+
+When responder has shown a positive and 4th hand bids at the 2 level, opener's 2N is natural, treated as over their
+weak two opening.
+
+**** Opener's rebids over 2 level interference after a positive
+
+As in [Opener's Good-Bad 2N Rebid in Competition](#Opener's Good-Bad 2N Rebid in Competition).
+
+1C--(P)--2D--(2H) 2!d = 5+ !ds 12+, GF: no good-bad 2N needed, bid as over an uncontested 1!c--2!d
+    P = forcing, nothing clear to say (partner's X is then takeout)
+    X = penalty
+    2S = natural 5+ cards
+    2N = natural, !h stop, waiting
+    3C = natural 5+ cards, maybe a 4 card major
+    3D = !d fit (then cue bids)
+    3H = general force, asks for a !h stop
+    3S = solid suit, sets trumps

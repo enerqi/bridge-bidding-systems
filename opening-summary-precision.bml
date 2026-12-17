@@ -1,0 +1,28 @@
+#+TITLE: Uncontested Openings Summary (Precision)
+#+DESCRIPTION: This initial section provides a guide to the basics responses without going into much detail about following auctions.
+
+* Overview
+
+- Precision strong 1!c (Greco--Hampson), 5 Card Majors, 14--16 NT, Intermediate 2!c/2!d, Weak 2!h/2!s
+- [System Philosophy](#System Philosophy)
+- Pages generated from [BML source notes](https://github.com/enerqi/bridge-bidding-systems)
+- [Alternative/Variant System Notes](alternatives.html) for things tried/considered but not included
+
+* Uncontested Openings Summary
+
+
+1C [Strong Club](#1C Opening):
+      - 16+ unbalanced
+      - 17+ balanced: 17--18 rebids 1N, 21--22 rebids 2N, 23+ via [Kokish](#1C--1D--2H Kokish)
+  (any) = [1!c interference](#1C Interference)
+  [1D](#1C--1D) negative 0--7 hcp
+  [1H](#1C--1H) 8--11 hcp, any hand without 5+ !ss (unless 5!ss--6 other)
+  [1S](#1C--1S) 8+ hcp, 5+ !ss
+  [1N](#1C--1N) 12+ hcp, 5+ !hs
+  [2C](#1C--2C) 12+ hcp, 5+ !cs
+  [2D](#1C--2D) 12+ hcp, 5+ !ds
+  [2H](#1C--2H) balanced 12--13 or 16+, no 5 card suit
+  [2S](#1C--2S) 12+ hcp, any 4--4--4--1
+  [2N](#1C--2N) 14--15 balanced
+  3x weak, 7 card suit headed by KQ or KJ10 and nothing outside
+  4x weak, 8 card suit headed by KQ or KJ10 and nothing outside

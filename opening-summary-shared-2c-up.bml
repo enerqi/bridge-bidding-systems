@@ -1,0 +1,71 @@
+#+TITLE: Uncontested Openings Summary, 2C and up
+#+DESCRIPTION: The openings both systems share, after 1NT.
+
+2C [10+--15 hcp, 6+ card !c suit](#2C Intermediate Opening)
+  (any) = [interference defence](#2C Interference)
+  2D = [enquiry, many invite+ hands](#2D enquiry)
+  2HS = natural, NF, ~7--10 hcp, not good invite
+  2N = puppet, !c preempt OR some 5--5 GF
+  2N = (passed hand) natural invite ~10 hcp
+  3C = 6+ !ds, invite plus, maybe good !c support, no major showable
+  3C = (passed hand) preempt
+  3D = 6+ !hs, invite plus OR 6!h + 4!s GF, maybe good !c support
+  3H = 6+ !ss, invite plus, maybe good !c support
+  3S = 6!s + 4!h GF
+  3DHS = (passed hand) fit jump
+  3N = to play, opener can bid on with lots shape and strength
+  4C = mixed, not purely obstructive, opener can raise with good shape + extras
+  4D = Redwood [RKB](#RKB 4N) for !cs
+  4HS = to play (passed hand = fit jump), opener can bid on with super fit and controls
+  4N = quantitative (2!d enquiry often more informative though)
+  5C = to play
+
+2D [10+--15 hcp, 6+ card !d suit](#2D Intermediate Opening), not with 5!h/!s
+  (any) = [interference defence](#2D Intermediate Interference)
+  2H = natural, F1, 4+ !hs
+  2S = natural, F1, 4+ !ss, shorter !hs
+  2N = !d support or tolerance, constructive invite plus, no major interest
+  3C = natural, GF, 6+ suit
+  3D = preempt
+  3H = natural major, GF, 6+ suit
+  3S = natural major, GF, 6+ suit
+  3N = to play
+  4C = [Q-Minorwood](#Q-Minorwood), 1 level lower than normal (similar to Crosswood)
+  4D = mixed, not purely obstructive, opener can raise with good shape + extras
+  4HS = to play
+  4N = N/A, (quantitative in theory)
+  5CD = to play
+
+2H [5+ good (NV) / 6+ (VUL) card weak two](#2HS Weak Openings) ~6--10 1st/2nd maybe 4!ss, Undisciplined ~5--11 3rd, ~10--13 4th
+  2S = forcing
+  2N = [Length/Strength ASK (NV)](#NV 1st/2nd 5 or 6 card Extension), or [Vinny Ask (VUL)](#2H Opening Responses)
+  3CD = forcing
+  3H = obstructive
+  3S = natural, GF, (passed hands fit jump)
+  3N = to play, non-correctable
+  4C = [Preempt RKB](#Preempt RKB)
+  4D = natural, GF, (passed hands fit jump)
+  4HS = to play
+  5CD = to play
+
+2S [5+ good (NV) / 6+ (VUL) card weak two](#2HS Weak Openings) ~6--10 1st/2nd maybe 4!hs, Undisciplined 5--11 3rd, 10--13 4th
+  2N = [Length/Strength ASK (NV)](#NV 1st/2nd 5 or 6 card Extension), or [Vinny Ask (VUL)](#2H Opening Responses)
+  3CDH = forcing
+  3S = obstructive
+  3N = to play, non-correctable
+  4C = [Preempt RKB](#Preempt RKB)
+  4DH = natural, GF, (passed hands fit jump)
+  4S = to play
+  5CD = to play
+
+2N [19--20 NT](#2NT Opening)
+3C [preempt, position/vulnerability dependent, max 1 outside A/K](#3CD Openings)
+3D [constructive minor preempt](#3CD Openings)
+3HS [preempt, max 1 outside A/K](#3HS Openings)
+3N  [1st/2nd good 4HS preempt semi-solid+ with 2 or 3 KC, 3rd/4th to play](#3N Opening)
+4CD [preempt, distributional with side singleton/void](#4CD Openings)
+4HS [preempt, not 3N strength in 1st/2nd, max 1 outside A/K](#4H 4S 5C 5D Openings)
+4N  [1st/2nd good 5C/5D preempt (8.5)9 tricks solid or semi-solid + side Ace, 3rd both minors ~6--15 hcp](#4N Opening)
+5CD [preempt, not 4N strength in 1st/2nd](#4H 4S 5C 5D Openings)
+5HS 11 tricks in hand, missing 2 trump honours
+5N 11 tricks, raise 1 level higher for each A or K or Q you hold

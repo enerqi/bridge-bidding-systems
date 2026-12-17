@@ -17,7 +17,8 @@ Other bids:
 - A maximum 6--5 minors can be supported by 1!d or the 2!c/2!d openings, experiment
 - Open [2!d](#2D Intermediate Opening) with a 7!d--4!h/!s hand
 - Improvise with 8!d--4!h/!s, probably best to open higher with 2!d expecting competition. It's a very rare 1:2211 frequency anyway.
-- [Open 1!c](#1C Weak Strong) with any 14--15 weak NT like hand, including many 5--4--2--2 five card !c/!d hands
+- Open any 14--15 weak NT like hand, including many 5--4--2--2 five card !c/!d hands, with the system's
+  [14--15 balanced opening](#Uncontested Openings Summary), not 1!d
 - Open [1!h](#1H Opening) or [1!s](#1S Opening) with an 11--13 hcp 5--3--3--2 major, unless willing to pretend it is a 4 card suit
 - Open [1!h](#1H Opening) or [1!s](#1S Opening) with a 9--10 hcp 6!d and 5 card !h/!s hand and bid like a 5--5 hand (2!d rebid, never a jump or reverse); with 11+ open 1!d and reverse
 
@@ -713,7 +714,7 @@ Invitational plus.
         X = decents !ds, lead directing, inviting support
 
 1D--(1H)
-    X = 4!ss exactly ~6+ hcp, *system on* without further interference
+    X = 4!ss exactly ~6+ hcp, 8+ when we are vulnerable, *system on* without further interference (simulated: an 8+ floor when we are vulnerable gains 8 to 10 IMPs per 100)
         1S = 3 card support (unbal or dislike NT)
         1N = natural, Two Way NMF continuations
         2D = [good !s raise](#1D--1S--2D)
@@ -726,7 +727,7 @@ Invitational plus.
             X = 4 !ss, ~14--15 support
             3S = competitive
             4C = both minors
-    1S = natural, 5!ss, not 6, adjusted system on without interference
+    1S = natural, 5!ss, not 6, ~6+ hcp, 8+ when we are vulnerable, adjusted system on without interference
         2D = good 3 card raise
         2H = cue 4 card raise, no shortage
         2S = 3 cards, weakest raise
@@ -766,7 +767,7 @@ Invitational plus.
             3S = various competitive types
         (3x) = natural interference
             X = penalty (new suit 3 level)
-    1N = natural, up to 11 hcp
+    1N = natural, ~6--11 hcp, 8--11 when we are vulnerable
         2S = 6--5 hand
         3C = 5--5+ minors, maximum
     2C = !d transfer, good 8+ hcp
@@ -828,7 +829,7 @@ Invitational plus.
         1N = natural, usual Two Way NMF continuations
         2D = [good !h raise](#1D--1H--2D)
         2H = [normal !h raise](#1D--1H--2H)
-    1N = natural, up to 11 hcp
+    1N = natural, ~6--11 hcp, 8--11 when we are vulnerable (simulated: an 8+ floor when we are vulnerable gains 16 to 23 IMPs per 100)
         2H = 6--5 hand
         3C = 5--5+ minors, maximum
     2C = !d transfer, 5+ !ds, good 8+
@@ -846,7 +847,7 @@ Invitational plus.
             3C = no responder stop, NF
             4C = no, GF minors
         2N = misfit, minimum, some stops
-    2D = 5+ !hs, wide range weak to mild invite
+    2D = 5+ !hs, wide range weak (5+ hcp; 8+ when we are vulnerable) to mild invite
         (2S) = competition
             X = medium raise
             2N = !c mini-splinter
@@ -1103,7 +1104,7 @@ By responder example:
   AQ 1.5, KQ 1, Kx 0.5). Partner will often have more than a singleton, so the count is cautious on purpose. Examples
   of the suit opposite a singleton: AKQJxx 6, AKJ10xx 5.3, AKQxxx 5, KQJ10xx 5, AKxxxx 4, AK10xxxx 6, Q109xxxx 4.4
 - one-suited means at most a bad 4 card side suit (Q10xx or worse; Kxxx/Axxx/QJxx are worth showing as a 6--4)
-- upgrade to a strong [1!c](#1C Weak Strong) with a one-suiter of 7+ cards and 7.5+ PT (8+ PT with 6 cards, which needs
+- upgrade to a strong [1!c](#1C Opening) with a one-suiter of 7+ cards and 7.5+ PT (8+ PT with 6 cards, which needs
   16+ hcp anyway)
 - otherwise a one-suiter with 6.5+ PT whose suit loses at most one trick opposite a singleton opens 1!h and jumps to 3!h
   over 1!s or 1N
@@ -2234,7 +2235,7 @@ at the 3 level.
 
 - rule 19, but can downgrade some 10 hcp hands
 - a 5!s and a 6 card side suit opens 1!s only at 9--10 hcp, then bids like a 5--5 (no jump rebid)
-- one-suiters upgrade to [1!c](#1C Weak Strong) or jump to 3!s over 1N on playing tricks as in [1H Opening](#1H Opening):
+- one-suiters upgrade to [1!c](#1C Opening) or jump to 3!s over 1N on playing tricks as in [1H Opening](#1H Opening):
   7+ cards and 7.5+ PT upgrade, 6.5+ PT with the suit losing at most one trick opposite a singleton jumps
 
 1S = 10+--15, 5 card Major

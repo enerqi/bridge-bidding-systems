@@ -1,0 +1,42 @@
+#+TITLE: Precision Strong Club Contract Bridge System
+
+#INCLUDE opening-summary-precision.bml
+#INCLUDE opening-summary-shared.bml
+#INCLUDE opening-summary-1nt-precision.bml
+#INCLUDE opening-summary-shared-2c-up.bml
+#INCLUDE precision-1c.bml
+#INCLUDE uncontested-bidding.bml
+#INCLUDE nt-ranges-precision.bml
+#INCLUDE nt-bidding.bml
+#INCLUDE 2club-opening.bml
+#INCLUDE 2diamond-opening.bml
+#INCLUDE 2level-preempts.bml
+#INCLUDE 2n-opening.bml
+#INCLUDE high-openings.bml
+#INCLUDE competitive-bidding.bml
+#INCLUDE slam-bidding.bml
+
+* System Philosophy
+
+The same system as the [Weak Strong Club](bidding-system.html) with the 1!c opening swapped for a strong only 1!c,
+chiefly as Greco--Hampson Precision, and the notrump ladder moved to suit it. Every other opening, 1!d and the
+intermediate 2!d included, is unchanged.
+
+#INCLUDE philosophy-shared.bml
+
+- A strong only 1!c (16+ unbalanced, 17+ balanced) makes constructive bidding over 1!c easy and relay friendly:
+  responder's positives are game forcing and opener's hand is never the weak notrump. The cost is that the opponents
+  can bid destructively over 1!c with no risk of meeting a weak hand.
+- A 14--16 1NT takes the balanced hands the weak strong 1!c held (14--15) plus 16, so 1!d stays the 11--13 flat and
+  the unbalanced 11--15 types, as in the weak strong club. The balanced ladder continues 1!c--1!d--1N 17--18,
+  2N 19--20, 1!c--1!d--2N 21--22 and Kokish 23+, a point higher in 3rd seat VUL and 4th seat.
+- Open 1N often and offshape: a 5 card major, a 6 card minor, a singleton honour.
+
+The details of this system were initially taken from the *Revision Club* (v4.0 by John Montgomery) system, but with
+some minor and notable changes. The 1!d and especially 2!d intermediate openings are influenced by *IMPrecision* (Adam
+Meyerson) with the rest of the 1!h through 4!s openings initially taken from Revision Club. 1N over a 1HS opening is
+"semi" forcing instead of forcing as in Revision. The competitive bids are influenced by Mat Nilsland's "Competitive
+Bids The Scanian Way" book. Revision Club's own 1!c is strong only; here its detail follows *Greco--Hampson Precision* (Dan Neill's 2019
+write-up).
+
+#INCLUDE carding.bml

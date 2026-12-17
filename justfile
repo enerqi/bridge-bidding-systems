@@ -170,10 +170,12 @@ publish DEST=web_root: bml
 
     PUBLISHED = [
     	"bidding-system.html",
+    	"precision-club.html",
     	"scanian-natural.html",
     	"squad-system.html",
     	"youth-improvements.html",
     	"alternatives.html",
+    	"system-research.html",
     	"weak-strong-club.bboalert",
     	"bml.css",
     ]

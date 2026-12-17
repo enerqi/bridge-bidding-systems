@@ -392,9 +392,6 @@ E.g. (1C)--1!s--(P)--2!h--(X)
 1D--(2C)--X--(3C)
     X = 4 cards both majors, extras
 
-1C--(1D)--X--(2D)
-    X = 4 cards both majors, good weak NT OR prelude to forcing with strong !c hand
-
 ** Opener's Good-Bad 2N Rebid in Competition
 
 - After (2DHS) in 4th by the opposition (RHS of opener), 2N shows strong support or a weaker other suit.
@@ -424,19 +421,8 @@ E.g. (1C)--1!s--(P)--2!h--(X)
     3CD = maximum, natural, 5--5 minors
     3S = GF, shortage
 
-1C--(P)--1H--(2S)
-    2N = strong !h support without !s shortage, or more minimal 16--19 minor holding
-    3H = invitational, probably weak NT
-    3S = GF, shortage
+After a 1!c opening see each system's own examples in its [1C Interference](#1C Interference) chapter.
 
-1C--(P)--2D--(2H)
-    X = penalty
-    2S = strong, natural
-    2N = minimum strong !cs
-    3C = sound strong !cs
-    3H = general force
-
-[Example after 1D opening](#2N over 2DHS interference by 4th hand)
 
 ** Opener's Good-Bad 2N Rebid After Major NF
 
@@ -444,8 +430,7 @@ E.g. (1C)--1!s--(P)--2!h--(X)
 
 Main examples:
 
-- 1C--(X)--2HS weak 5--7
-- 1C--(1D)--2HS weak 5--7
+- weak 2 level responses to a 1!c opening in competition, where the system has them (see [1C Interference](#1C Interference))
 - 2C--(any)--2HS NF
 - 2D--(any)--2HS NF
 - iff playing weak jump shifts in competition: 1DHS--(overcall/X)--WJS
@@ -552,15 +537,10 @@ RE-READ NEXT
 - Freely bid new suits (not live supported) at the 4 level by the opponents typically has a penalty emphasis unless it's
   the initial overcall in which case it's negative up to 4H. Doubles of 4th hand up to 4H are max support after 1DHS
   opening.
-- Special annoyance 1C--(4x) is treated like 1N--(4x) values/negative-ish
-- Special annoyance 1C then 4th bids 4x such as 1C--(P)--1N--(4D) are "penalty", assuming opener has a NT hand and
-  punishing. Penalty maybe made with a less distributional strong hand. As with any 4x preempt partner may still
-  "cooperatively" bid something else with a very distributional hand
+- 4 level interference over our 1!c opening: see each system's [1C Interference](#1C Interference)
 
 Live auction 4x pressure examples:
 
-- 1C--(P)--1D--4x 1C bidder treats as 4x opener
-- 1C--(2H)--3x--(4H) then double from 1C bidder is general values without good support for any shown suit
 - 1D--(1H)--X--(4H) as we play support doubles to 4H this should be good values for 1D plus 3 card support
 - 1S--(2C)--2S--(4C) max values cooperative
 - 1S--(2D)--3D--(4D) as partner is basically inviting, this is good values with a defensive hand
@@ -586,9 +566,9 @@ Blanket rules apply up to 2!s - if not sure above 2!s assume penalty (others pla
 5. our side made a penalty double or penalty pass
 6. the bid doubled was artificial
 7. partner preempts
-8. our side are in a GF (1!h/!s + 2/1, 1!c--2!d/2!h)
-9. our side invites 3N or better (1!c--1N/2!c minor transfers 8+, 1!c--2!s)
-10. our side limits hand with no major (1!c--1N/2!c is no major OR maybe major but already in a GF)
+8. our side are in a GF (1!h/!s + 2/1, a game forcing 1!c response)
+9. our side invites 3N or better (an invitational or better 1!c response)
+10. our side limits hand with no major (a 1!c response that denies a major, or one already in a GF)
 11. a passed hand doubles their solo rebid, (1H)--P--(P)--X--(2H)--X
 12. our side does a takeout double then doubles a 2 level+ different suit or 2NT+ (so not a responsive double)
 
@@ -835,14 +815,7 @@ Examples:
 1N--(P)--2D--(P)--2H--(P)--P--(X)
     XX = opener has 3 card support
 
-1C--(P)--1S--(P)--2S--(P)--P--(X)
-    XX = 5 card weak NT hand
-
-1C--(P)--1S--(P)--2S--(X)
-    XX = responder now shows 5 cards, inviting opener to compete 3!s
-
-1C--(P)--1H--(P)--1S--(P)--2S--(X)
-    XX = opener has 5 cards
+After a weak strong 1!c see [1C Interference](#1C Interference).
 
 ** Handling doubles of FSF OR our stopper ask
 
@@ -904,7 +877,7 @@ A double is *Lightner* by default, assuming you think they bid confidently
 Show majors, especially !s and bid to limit. Pass then later bid unusual NT if really want
 to show !c+!d.
 
-With limited strength may want to hide distribution information and just bid the major (not 1N / 2N overcalls).
+With less than 12 hcp hide the distribution and just bid the major (not 1N / 2N overcalls), except when they are vulnerable and we are not.
 
 (1C)--
     X = !s 4 cards + 5/6 card minor.
@@ -932,7 +905,7 @@ With limited strength may want to hide distribution information and just bid the
         2N = 4 card support, constructive game invite
       (X)
         XX = 2 card support, part score competition interest at 2 level if partner has 6
-    1N = 5!s + 5 other
+    1N = 5!s + 5 other, 12+ hcp, any strength when they are vulnerable and we are not (simulated: below 12 hcp bidding the spades alone gains at the other vulnerabilities; when only they are vulnerable the light two-suiter gains once their bidding can go wrong)
       (P)
         2C = escape ask
         2D = escape !d/!h or single !d suiter
@@ -943,7 +916,7 @@ With limited strength may want to hide distribution information and just bid the
     2x = natural, 6 cards normally
       2y = FNJ implications
       2N = invitational
-    2N = 5!h + !c/!d
+    2N = 5!h + !c/!d, 12+ hcp, any strength when they are vulnerable and we are not (simulated: as 1N)
       3C = escape ask
       3DS = natural
 
@@ -2210,7 +2183,8 @@ Hand strength guide:
 - 2!c!d!h!s are basically natural direct pressure bids
 
 (1N) = Strong NT
-    X = majors OR some extra strong overcall
+    P = includes 16--18 hcp hands with no suit to show, hoping partner balances if they stop in 1N (simulated: pass beats doubling by 0.5--1.3 IMPs a board on these hands at three vulnerabilities and is level when only we are vulnerable; doubling them also costs the majors double ~0.3--0.6 IMPs a board, and a 4--4 2!c/2!d with a minor and a major loses everywhere)
+    X = majors OR some extra strong overcall, which may be a 19+ hand with no suit
         2CD = (lowest minor available) longer major ask
     2C = !cs and a major
         2D = major ask

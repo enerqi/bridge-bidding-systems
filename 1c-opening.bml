@@ -1,6 +1,6 @@
 #+TITLE: 1C weak strong opening
 
-* 1C Weak Strong
+* 1C Opening
 
 - 14--15 balanced / semi-balanced (5-4-2-2), 5--3--3--2 maybe 5 card !h/!s
 - 16+ unbalanced
@@ -680,7 +680,7 @@ Continuations are very similar to a modern precision majors first rebid style.
             2x = competitive
         3C = 3+ card support, reasonable game chance
         NT = stop, no penalty interest
-        X = penalty
+        X = penalty, 4+ of their suit only when they are vulnerable and we are not, otherwise 5+ (simulated: 5+ gains when we are vulnerable and they are not and at neither, 4+ gains when only they are vulnerable, level at both; a cooperative double loses)
 
 
 ** 1C--2C
@@ -784,7 +784,7 @@ Continuations are very similar to a modern precision majors first rebid style.
             2x = competitive
         3D = 3+ card support, reasonable game chance
         NT = stop, no penalty interest
-        X = penalty
+        X = penalty, 4+ of their suit only when they are vulnerable and we are not, otherwise 5+ (simulated: 5+ gains when we are vulnerable and they are not and at neither, 4+ gains when only they are vulnerable, level at both; a cooperative double loses)
 
 ** 1C--2D
 
@@ -843,7 +843,7 @@ Continuations are very similar to a modern precision majors first rebid style.
     (bid)
         Pass = weak, nothing to say
             X = takeout by responder up to 3!s
-        X = penalty, similar to over a weak two which we assume
+        X = cooperative, 3+ of their suit or values with nothing else to say; when we are vulnerable and they are not, penalty with 4+ instead (simulated: the cooperative double gains most when only they are vulnerable and loses when only we are)
         2N = system on, some stop
         other = system on
 
@@ -1007,6 +1007,13 @@ When responder shows a weak hand such as the following and the opponents interfe
 ...opener essentially bids as if the opponents opened the bidding, so our same defences to their opening bids,
 except we know that the opener will be strong 16+.
 
+After 1C--1D--(any), opener's takeout double asks for responder's 4 card major, and responder bids it even with
+0--4 hcp, or passes for penalties with 4+ cards in their suit. Responder's trumps sit under the overcaller, so
+length matters more than honours. The major is what interference over the negative takes away, and it is only
+worth finding if it is named: a call that shows "a major" without saying which does not help opener place the
+contract. Opener passing and leaving responder to bid the major freely does worse, because it gives up the
+penalty pass.
+
 Where transfers are used after interference, it is completed with 2--3 card support and raised
 one more with 4+ card support. The weak NT hand may also bid 1NT with 2--3 card support and good stops.
 Strong hands may break transfers in more interesting ways...
@@ -1024,6 +1031,8 @@ Compared to the [1D opening interference](#1D interference):
 - In competition after (X)/(1!d) the 1 level major responses to 1C are 6+ hcp, so system is off; over (1!h)/(1!s) the
   double and 1!s keep system on without further interference
 - System remains on over 1D as the values don't really change and opener is limited
+- Over 1D--(1!h)/(1!s), when we are vulnerable, responder's light actions (double, 1!s, 1NT, the 2!d heart transfer)
+  need 8+ hcp instead of 6+: opposite a limited opener the light call loses; details in the system research notes
 - support doubles/redoubles by opener maybe weak iff we have the higher ranked suit (so we could compete and win the 2
   level or force the opponents to bid to the 3 level)
 
@@ -1331,7 +1340,7 @@ Compared to the [1D opening interference](#1D interference):
     3D = invitational good 6 card suit
 
 1C--(2DHS)
-    P = not good or < GF with penalty pass in opponents suit
+    P = not good or < GF with penalty pass in opponents suit, and over (2!h)/(2!s) also 10+ with 4+ of their suit unless we are vulnerable and they are not (simulated: waiting for opener's reopening double beats 3N or the cue, most when only they are vulnerable; a double with the trump stack does worse)
         (P) = nothing further by advancer
             X = takeout, strong, again Lebensohl continuations
             others = natural, strong, defend as if opened weak two
@@ -1464,6 +1473,25 @@ System on, with 2N the limit plus raise.
 
 Treated as weak two opening, so natural ~16--19
 
+**** Opener's rebids over 2 level interference after a positive
+
+As in [Opener's Good-Bad 2N Rebid in Competition](#Opener's Good-Bad 2N Rebid in Competition).
+
+1C--(1D)--X--(2D)
+    X = 4 cards both majors, good weak NT OR prelude to forcing with strong !c hand
+
+1C--(P)--1H--(2S) 1!h = 8+ with 4+ !hs
+    2N = strong !h support without !s shortage, or more minimal 16--19 minor holding
+    3H = invitational, probably weak NT
+    3S = GF, shortage
+
+1C--(P)--2D--(2H) 2!d = balanced GF 10--13
+    X = penalty
+    2S = strong, natural
+    2N = minimum strong !cs
+    3C = sound strong !cs
+    3H = general force
+
 
 **** Suit bid where opener can only support responder at 3+ level, e.g:
 
@@ -1567,6 +1595,26 @@ After 3CDHS bid as if partner opened a preempt, e.g.
 See [3HS opening interference](#3HS Openings)
 
 For the 3N/4CDHS responses it should be easy to place the contract or slam try or X for penalty.
+
+** 4 level interference
+
+- 1C--(4x) is treated like 1N--(4x) values/negative-ish
+- 1C then 4th bids 4x such as 1C--(P)--1N--(4D) are "penalty", assuming opener has a NT hand and
+  punishing. Penalty maybe made with a less distributional strong hand. As with any 4x preempt partner may still
+  "cooperatively" bid something else with a very distributional hand
+- 1C--(P)--1D--4x 1C bidder treats as 4x opener
+- 1C--(2H)--3x--(4H) then double from 1C bidder is general values without good support for any shown suit
+
+** Extra trump redoubles after 1C
+
+1C--(P)--1S--(P)--2S--(P)--P--(X)
+    XX = 5 card weak NT hand
+
+1C--(P)--1S--(P)--2S--(X)
+    XX = responder now shows 5 cards, inviting opener to compete 3!s
+
+1C--(P)--1H--(P)--1S--(P)--2S--(X)
+    XX = opener has 5 cards
 
 ** 4th Interferes after Responder Negative
 

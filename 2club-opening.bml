@@ -5,10 +5,11 @@
 2!c = 10+--15 hcp, 6+ card !c suit. Maybe lead directing 5 card !c suit in 3rd.
 
 - good 10 hcp only, working honours
-- By judgement, open 1!c with 5--4--2--2, 5!c + 4 card major and 14--15.
-- By judgement, Open 1!c with 6--3--2--2 semi-balanced max without 2/3 top honours
-- Open 1!d with 5--4--2--2 and both minors, by judgement possibly 1!c with honours in the doubletons and (13)--15.
-- By judgement, Open 1NT with 5--4--2--2, 5!c + 4 card major and 16 hcp, possibly with 17--18 as well.
+- By judgement, treat a 14+ hcp 5--4--2--2 (5!c + 4 card major) as balanced and open it in the system's notrump
+  ladder ([NT Ranges](#NT Ranges and Scheme Situations)).
+- By judgement, treat a 6--3--2--2 semi-balanced 14--15 without 2/3 top honours as balanced the same way
+- Open 1!d with 5--4--2--2 and both minors, by judgement possibly as balanced with honours in the doubletons and
+  (13)--15.
 - Open 1!d with 5!c and a two or three suiter without a 5 card major
 - 6!c and 5!d (probably a maximum) may choose to open 1!d to use the extra bidding space
 - 6!c and 5!h/!s too weak for 2!c (9, poor 10) may open 1!h/1!s and bid like a 5--5 hand (2!c rebid, never a jump)
